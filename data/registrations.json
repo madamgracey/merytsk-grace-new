@@ -10740,6 +10740,23 @@
       "paymentId": "mt_1797104412692_682f95ff8c549167",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T19:40:13.993Z"
+    },
+    {
+      "id": "cfc4acd1-39c1-43ee-955e-f93037b9b763",
+      "firstName": "Lebeni",
+      "lastName": "Tokpomi",
+      "fullName": "Lebeni Tokpomi",
+      "email": "emmapop684@gmail.com",
+      "phone": "+23407078194827",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Maur123",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$8c2876b6beb54d11798af19497b8367d$1886904f2ad96ea85c03abffc4b54df2ee613906c06abad7eff5f4e0bb1289ab013b96fdc7feee6e19ecbc46cf565d9906d20bb83483d6200f294156edd1ff39",
+      "registrationTokenHash": "6e947e40a231d1ca9a95c8d4ca64c3b0596297c3b8dbba931ee29f5b3048f7ab",
+      "status": "pending",
+      "createdAt": "2026-12-12T19:59:05.849Z",
+      "expiresAt": 1797191945849
     }
   ]
 }
