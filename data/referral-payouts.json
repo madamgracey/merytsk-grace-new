@@ -206,8 +206,9 @@
       "bank": "OPay",
       "accountNumber": "7074361564",
       "accountName": "Owolabi Boluwatife ajoke",
-      "status": "Pending",
-      "createdAt": "2026-12-12T14:10:27.334Z"
+      "status": "Approved",
+      "createdAt": "2026-12-12T14:10:27.334Z",
+      "processedAt": "2026-12-12T21:01:30.585Z"
     },
     {
       "id": "MTP_1797092174504_a86c87fc",
