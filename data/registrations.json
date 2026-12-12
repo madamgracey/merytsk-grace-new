@@ -10655,6 +10655,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T17:27:27.612Z",
       "expiresAt": 1797182847612
+    },
+    {
+      "id": "4ef4263f-73a1-4cfd-9587-6cb62002ed5d",
+      "firstName": "Anike",
+      "lastName": "Olamide",
+      "fullName": "Anike Olamide",
+      "email": "janetbabatunde226@gmail.com",
+      "phone": "+23408108165065",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "anike",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$5edcfb94f5f593084e0af7627531787e$51fe2bcaa3c66d4fcba5e1854e78b3df826745928b997996e50e1e51757ae64f04e1c1eec62ee9d744bf294ca94bffd3dd8ffd0126f755540907f1ad81f56d59",
+      "registrationTokenHash": "677c1a08b3857ae8e0d31ab4251a73dab228aaa7fa20e8603f14fba87d041fc7",
+      "status": "pending",
+      "createdAt": "2026-12-12T18:26:38.463Z",
+      "expiresAt": 1797186398463
     }
   ]
 }
