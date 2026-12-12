@@ -10676,6 +10676,23 @@
       "paymentId": "mt_1797100387878_613229d453e7db3a",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T18:33:09.245Z"
+    },
+    {
+      "id": "bdecd088-9d32-4f8a-8619-907634c98c9a",
+      "firstName": "Ola",
+      "lastName": "Shola",
+      "fullName": "Ola Shola",
+      "email": "sholajosiah24@gmail.com",
+      "phone": "+23408167051660",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "sholamoney",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$58074360364e551746bd02b97f826c19$a5181582c2390b94257ebc952a3d9a1738c0e3b2dba513da9c6026149fd286f8ffd919a37d881232f9ca78162f7e3051b047c0cbab304cb2fe06711d499b94fa",
+      "registrationTokenHash": "644a03a9f94f7e3952f72d4d055e713c65632f2b54cd8e8702179732553ba599",
+      "status": "pending",
+      "createdAt": "2026-12-12T19:34:24.263Z",
+      "expiresAt": 1797190464263
     }
   ]
 }
