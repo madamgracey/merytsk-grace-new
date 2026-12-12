@@ -10803,6 +10803,23 @@
       "paymentId": "mt_1797112129470_6a43bae23ddfe0d5",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T21:48:51.118Z"
+    },
+    {
+      "id": "2fe8ac9a-2ed2-4081-a0cf-d020ef8ce935",
+      "firstName": "Favour",
+      "lastName": "Ekechi",
+      "fullName": "Favour Ekechi",
+      "email": "favourekechi2020@gmail.com",
+      "phone": "+23408128890876",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Chiamaka",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$3073b83bca7366c66b047d5e915e853b$b638cc549f02d1a3ec2c3926f96fb4f23e731b46d825aa77357f2b0678fb87e571fcc23d57e9747cbb15420282fbab8be3684ae35cef7acef0212366a1e2e008",
+      "registrationTokenHash": "3bf792e92d985e440dabcf64fd2c7175440058a27f25ba0968f12ea3c6efd81b",
+      "status": "pending",
+      "createdAt": "2026-12-12T22:23:30.835Z",
+      "expiresAt": 1797200610835
     }
   ]
 }
