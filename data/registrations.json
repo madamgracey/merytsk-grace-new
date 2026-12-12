@@ -10672,10 +10672,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-12T18:26:38.463Z",
       "expiresAt": 1797186398463,
-      "selectedPackage": "trial",
-      "paymentId": "mt_1797100160460_4792916b1028cb28",
+      "selectedPackage": "director",
+      "paymentId": "mt_1797100387878_613229d453e7db3a",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-12T18:29:21.475Z"
+      "updatedAt": "2026-12-12T18:33:09.245Z"
     }
   ]
 }
