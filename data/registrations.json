@@ -10888,6 +10888,23 @@
       "paymentId": "mt_1797134315223_26697e7671ecc491",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T03:58:37.064Z"
+    },
+    {
+      "id": "ebe1f314-82a9-4e5c-b783-08f62facfcbd",
+      "firstName": "Joel",
+      "lastName": "Ann",
+      "fullName": "Joel Ann",
+      "email": "123joababy@gmail.com",
+      "phone": "+23408038231506",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "joel",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$3f6e6c620fe680511196eef24c130913$63662596679d3f856228b3fa6cba69ed6d73c60c3af2647690f79e3e96cbaa82204211cadb09edad32e87cdc345c5dee302b4a4938d488c5273c577a12f560e5",
+      "registrationTokenHash": "dff282be3cffd1d34892d8629703a5b6e638fd1b59eae05e67e64f4cb3b2e30d",
+      "status": "pending",
+      "createdAt": "2026-12-13T05:39:58.265Z",
+      "expiresAt": 1797226798265
     }
   ]
 }
