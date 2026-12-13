@@ -11911,6 +11911,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T17:22:08.208Z",
       "expiresAt": 1797268928208
+    },
+    {
+      "id": "8a535e88-0570-4b07-8f78-6eece635509e",
+      "firstName": "Ogi",
+      "lastName": "Prosper",
+      "fullName": "Ogi Prosper",
+      "email": "ogiprosper784@gmail.com",
+      "phone": "+23407034684596",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "OGQuinto",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$1c28c8ffc869bc9da2dd8303fd6db1cd$fdc57f5f8888c341039a1b2a0cf6ea054ddc75e364d2212e46d7e1f4890b8eb3bbd44a250be18245fc91ab9b7de541fa0ad6afc4f2b9d359a6c781deee87475f",
+      "registrationTokenHash": "75488a633c410b333fc52f8268671c4b55be80c780368b06121279a338e0fa48",
+      "status": "pending",
+      "createdAt": "2026-12-13T17:46:17.468Z",
+      "expiresAt": 1797270377468
     }
   ]
 }
