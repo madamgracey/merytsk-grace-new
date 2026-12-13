@@ -11271,6 +11271,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T09:28:23.411Z",
       "expiresAt": 1797240503411
+    },
+    {
+      "id": "ba565383-58f3-4c7a-8913-d886d412bad5",
+      "firstName": "Temi",
+      "lastName": "Olabisi",
+      "fullName": "Temi Olabisi",
+      "email": "olabisibello159@gmail.com",
+      "phone": "+23407082724973",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Temmy123",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$fe65283455d564e699cf6313f627453e$43dfbe8b9dccf3a5be099be15b467044eaea693126d97ccbd07ac637f19e9812020268107e41d4906d91bbaea65d637dda5f92979382611156a20d4a9a363756",
+      "registrationTokenHash": "b693a9249852737297836b268945744ebff438978f90f7ba6406195eb56b927a",
+      "status": "pending",
+      "createdAt": "2026-12-13T09:29:23.039Z",
+      "expiresAt": 1797240563039
     }
   ]
 }
