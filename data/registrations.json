@@ -12034,6 +12034,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T20:56:09.199Z",
       "expiresAt": 1797281769199
+    },
+    {
+      "id": "b2cd37d1-f73a-4369-aaac-5c4502fb1fbc",
+      "firstName": "Victoria",
+      "lastName": "Ijabor",
+      "fullName": "Victoria Ijabor",
+      "email": "jbunmi391@gmail.com",
+      "phone": "+23408023114141",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "veekie",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$b4485484569e025692c3c090b2e803dd$dd5044f35f716d93b6f318720e707297398c49915a3cc3c43b66857cd8e5d518d89496b977d6cd5aa25b0601d83f3c932d6a7a2342b1da5b61cfdf9ea239efdd",
+      "registrationTokenHash": "6287b10d923f1388d4be87c429d1868d0dda735ca32dde7b70522a7142f62a23",
+      "status": "pending",
+      "createdAt": "2026-12-13T21:04:45.076Z",
+      "expiresAt": 1797282285076
     }
   ]
 }
