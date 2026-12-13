@@ -16394,6 +16394,36 @@
       "createdAt": "2026-12-13T09:19:32.249Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-13T09:49:32.000Z"
+    },
+    {
+      "id": "mt_1797153625985_6079a5b9124247cf",
+      "registrationId": "684786c7-2a46-4adc-b68c-08a670ef3a63",
+      "reference": "mt_1797153625986_09cf9e5e5c",
+      "customerName": "Ade Nike",
+      "firstName": "Ade",
+      "lastName": "Nike",
+      "email": "oyindamolaadekunle139@gmail.com",
+      "phone": "+23407085203374",
+      "username": "Ade",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e35162f162a75c5630ae902ab38023ea$62ebd5c4bc4913a562ff755e547745aeec6ada55e76e2218af78e6ae12f508058ff8c19d869998661a4b0fa3e07ceb6ec3f20d71eef9e56d9f123becc8bfb6fc",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2316789242",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "21bb0aefe6bb14c741b6ddce372293f7ea32a884d85575f3ff84a944bb21a6e2",
+      "activation": true,
+      "createdAt": "2026-12-13T09:20:27.275Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-13T09:50:27.000Z"
     }
   ]
 }
