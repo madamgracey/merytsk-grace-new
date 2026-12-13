@@ -12051,6 +12051,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T21:04:45.076Z",
       "expiresAt": 1797282285076
+    },
+    {
+      "id": "d6ac022a-016f-4e32-b241-0902247783ff",
+      "firstName": "Lima",
+      "lastName": "Oyin",
+      "fullName": "Lima Oyin",
+      "email": "agboolaalimot28@gmail.com",
+      "phone": "+23408028988135",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Limabb",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$d4f6a63ac4e0ea6cd400a9b40b0d85b8$c94c983a9ff96cd75ea517c984d5aa68719fbe6e4d60f7af08d5ad4cd940d36976b6929b88fff91e3e2039cd46d0186b7f129cf69750ad085a83adea91594466",
+      "registrationTokenHash": "5fccb3d96ecf7b409ab57d0422458b91bc5417c73d08691a16b1974e6223d08a",
+      "status": "pending",
+      "createdAt": "2026-12-13T21:29:53.458Z",
+      "expiresAt": 1797283793458
     }
   ]
 }
