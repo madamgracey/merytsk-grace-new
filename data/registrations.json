@@ -11714,10 +11714,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-13T13:16:29.949Z",
       "expiresAt": 1797254189949,
-      "selectedPackage": "trial",
-      "paymentId": "mt_1797167825025_fec87d56e8863358",
+      "selectedPackage": "creator",
+      "paymentId": "mt_1797167844635_ef875ed1b7f1687c",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-13T13:17:06.708Z"
+      "updatedAt": "2026-12-13T13:17:25.556Z"
     }
   ]
 }
