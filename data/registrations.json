@@ -11794,6 +11794,23 @@
       "paymentId": "mt_1797172417886_a90deb4e6399bae5",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T14:33:39.331Z"
+    },
+    {
+      "id": "52dc9dd3-bc86-4a67-bf6f-92737611b79b",
+      "firstName": "emily",
+      "lastName": "ridd",
+      "fullName": "emily ridd",
+      "email": "emily.ridd01@gmail.com",
+      "phone": "+23413102724618",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "em",
+      "referredBy": "",
+      "passwordHash": "scrypt$cc2a4851e70cd3f1d09a5a30b0a3b2c2$86cb1a31f39540ef386524b6dca9634b28abc83f73705531582b0ae0f7214ba60290cdda6698303023c86127582d8bfe11d01f9fd2feda2bd91300689f000333",
+      "registrationTokenHash": "d4e304e18d8c648ab3ecae9d15712851a1840ce58bcb1bc9bf70d35c3e0210f4",
+      "status": "pending",
+      "createdAt": "2026-12-13T14:37:58.086Z",
+      "expiresAt": 1797259078086
     }
   ]
 }
