@@ -12144,6 +12144,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T21:55:27.049Z",
       "expiresAt": 1797285327049
+    },
+    {
+      "id": "ffdfe60a-39a1-4505-b847-ed9c375d002c",
+      "firstName": "Precious",
+      "lastName": "Precious",
+      "fullName": "Precious Precious",
+      "email": "precious.samuel.xo50@gmail.com",
+      "phone": "+23409160670814",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Nira",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$e57060de4a6962a67b45cd1b4a34f7d5$4ce69a7fe7a23f0a98319c5035bddb08d10269f8564d7285f9bf82d3b4d5f542abe28db46cb6c5401612ad3df95419a323cf0148dfcf988d2d1c96a59bd9af37",
+      "registrationTokenHash": "a50dcc9b7d40a819ee43600ff08ea986210e7a4d318ecf7c6bacd9d4c86c14b8",
+      "status": "pending",
+      "createdAt": "2026-12-13T23:49:03.301Z",
+      "expiresAt": 1797292143301
     }
   ]
 }
