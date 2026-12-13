@@ -1405,12 +1405,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "dab9297c426da342f0ed31724041f30e4a146a545d1e41a714b65c8e9b6e1898",
       "activation": true,
       "createdAt": "2026-12-10T22:24:42.431Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-10T22:54:41.000Z"
+      "activationExpiresAt": "2026-12-10T22:54:41.000Z",
+      "supersededAt": "2026-12-13T11:10:55.438Z"
     },
     {
       "id": "mt_1796941485410_36b449b9c521d435",
@@ -16862,6 +16863,36 @@
       "createdAt": "2026-12-13T11:07:45.141Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-13T11:37:44.000Z"
+    },
+    {
+      "id": "mt_1797160254419_a74e9d5a27e76de3",
+      "registrationId": "0c482af8-565e-434a-87e0-a35dda0255ef",
+      "reference": "mt_1797160254419_f2bf9d123b",
+      "customerName": "Alimot Ayinde",
+      "firstName": "Alimot",
+      "lastName": "Ayinde",
+      "email": "ayindealimot041@gmail.com",
+      "phone": "+23407042127584",
+      "username": "Ayindealim",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$f8b1ec92916e727df25ce1a22a90db1a$19f9176aa0f62143aeb1df2da79d98731c4b0ff7d71696313d06c5297e9726dd42318571cc0be4a9f0f5fc76820d489fca9803a315636c772baf7a4e688c7172",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3021776732",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "53b4141d34be8a0f9f4a2a04882a6d5748dafc446da46e763eb192edb65929a8",
+      "activation": true,
+      "createdAt": "2026-12-13T11:10:55.438Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-13T11:40:55.000Z"
     }
   ]
 }
