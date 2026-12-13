@@ -11428,6 +11428,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T10:00:38.444Z",
       "expiresAt": 1797242438444
+    },
+    {
+      "id": "938920a3-38ce-437a-b96e-706ecc54c068",
+      "firstName": "Daniel",
+      "lastName": "David",
+      "fullName": "Daniel David",
+      "email": "richesdavid525@gmail.com",
+      "phone": "+23407017237970",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "David",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$6a1b465d3067ee052e1a1474772c8cb1$59ff784c4af5e5c6fb2aad7fb0201b85f77811aef9652c12de1da3778f78842629310f4f8f8d579f9c2352572d6d4fa86ef4b152ff84f0bad09fce4e8bb99a5c",
+      "registrationTokenHash": "bc12f58e104baf00116bacdb549224d8ee8077f9263dce9068b152f2fa345f30",
+      "status": "pending",
+      "createdAt": "2026-12-13T10:00:58.156Z",
+      "expiresAt": 1797242458156
     }
   ]
 }
