@@ -1819,6 +1819,26 @@
       "referredBy": "Queen01",
       "createdAt": "2026-12-13T11:24:44.890Z",
       "activatedAt": "2026-12-13T11:37:15.941Z"
+    },
+    {
+      "id": "mt_user_1797162360112_57b5da9c7044",
+      "firstName": "Esther",
+      "lastName": "Ajoke",
+      "fullName": "Esther Ajoke",
+      "name": "Esther Ajoke",
+      "email": "aade89805@gmail.com",
+      "phone": "+23407058214462",
+      "username": "Kekere979",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d13ff373200c83d96d385772149887ed$18286d7cbd5d6df0564b21e9a470f49dbb343ad4ef8ef5cb3045b8107ce17dc7650739c72e94535cc5fb18100e46ca2dddfc3a8642f6045f847847c4b333b4e9",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797162312062_a0d93b47a9a74512",
+      "referredBy": "netife",
+      "createdAt": "2026-12-13T11:44:53.687Z",
+      "activatedAt": "2026-12-13T11:46:00.112Z"
     }
   ]
 }
