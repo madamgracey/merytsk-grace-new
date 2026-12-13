@@ -11555,6 +11555,23 @@
       "paymentId": "mt_1797160063905_6260f11244e0217a",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T11:07:45.141Z"
+    },
+    {
+      "id": "0c482af8-565e-434a-87e0-a35dda0255ef",
+      "firstName": "Alimot",
+      "lastName": "Ayinde",
+      "fullName": "Alimot Ayinde",
+      "email": "ayindealimot041@gmail.com",
+      "phone": "+23407042127584",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ayindealim",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$f8b1ec92916e727df25ce1a22a90db1a$19f9176aa0f62143aeb1df2da79d98731c4b0ff7d71696313d06c5297e9726dd42318571cc0be4a9f0f5fc76820d489fca9803a315636c772baf7a4e688c7172",
+      "registrationTokenHash": "6de18f6b513d293f8cacbb4ec94b7fddf160eee3be6a732e7cb9ff0482c92d6a",
+      "status": "pending",
+      "createdAt": "2026-12-13T11:10:42.219Z",
+      "expiresAt": 1797246642219
     }
   ]
 }
