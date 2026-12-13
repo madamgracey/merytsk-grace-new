@@ -2531,10 +2531,26 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-13T19:03:44.909Z"
+        },
+        {
+          "id": "earn_upload_1797188627938_vfjx2xdiew",
+          "reference": "upload_2026-12-13_2",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-13T19:03:49.179Z"
+        },
+        {
+          "id": "earn_upload_1797188633196_lt5rpr0om5",
+          "reference": "upload_2026-12-13_3",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-13T19:03:54.708Z"
         }
       ],
-      "total": 11830,
-      "updatedAt": "2026-12-13T19:03:44.909Z"
+      "total": 14010,
+      "updatedAt": "2026-12-13T19:03:54.708Z"
     },
     "mt_user_1796991530667_e6a362045587": {
       "transactions": [
