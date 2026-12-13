@@ -11718,6 +11718,23 @@
       "paymentId": "mt_1797167844635_ef875ed1b7f1687c",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T13:17:25.556Z"
+    },
+    {
+      "id": "87941f0d-2f54-44da-97f4-33492c43b1ce",
+      "firstName": "Habibat",
+      "lastName": "Opeyemi",
+      "fullName": "Habibat Opeyemi",
+      "email": "habibatafolayan996@gmail.com",
+      "phone": "+23409019859368",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "beebah",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$f22367f18e95f6cf64a0306c72463b18$44fa43dd242bbff8c007b73faa5b99531fae6366961e6f7c21124a280c4ff589181e09681c130208a1c1b88e8735b973cbe1df5bac1f5d80fee84303e2bc66fb",
+      "registrationTokenHash": "5439a30c97bab0789b8844a27f49433bc41b2c5e74afbd80cda9c4963bc0f0e9",
+      "status": "pending",
+      "createdAt": "2026-12-13T13:46:52.387Z",
+      "expiresAt": 1797256012387
     }
   ]
 }
