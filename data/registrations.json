@@ -11735,6 +11735,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T13:46:52.387Z",
       "expiresAt": 1797256012387
+    },
+    {
+      "id": "a4c30b06-9120-4e74-8421-a65dbe3e074d",
+      "firstName": "Mmesomachukwu",
+      "lastName": "Royal",
+      "fullName": "Mmesomachukwu Royal",
+      "email": "anasteciammesoma2@gmail.com",
+      "phone": "+23409077559570",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "mmesoma",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$41868eb32594c980a537b33b228780bd$b7c40f72ea59bfc67a61c66e2cebd45eedb1192b6d7ca6d6034f081b468b24f932fd5bd51773c7511c52dae7ce95ad45fe36b14c748fb1535e1eff0f2f3f98a1",
+      "registrationTokenHash": "cd53bbbb808b302f945d3f4433b1c39458dfbb616bac597b2505338f1bc30757",
+      "status": "pending",
+      "createdAt": "2026-12-13T14:13:59.326Z",
+      "expiresAt": 1797257639326
     }
   ]
 }
