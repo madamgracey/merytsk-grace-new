@@ -12127,6 +12127,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T21:47:25.845Z",
       "expiresAt": 1797284845845
+    },
+    {
+      "id": "59c04bdf-57d5-4442-be18-d670d47bcace",
+      "firstName": "Bolu",
+      "lastName": "Tife",
+      "fullName": "Bolu Tife",
+      "email": "b4383316@gmail.com",
+      "phone": "+23407079021320",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Tife12",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$93a4ef7d487834d27174c32bb35d53f7$fa89b3dd566e99066f2ba12ac2016c69ff37c521ec6be85658b80a4715003eb137f804cd60befe6546fa6a232e785304dace8964f3fe441fb779aac975b7e4bd",
+      "registrationTokenHash": "0b2484625a700a410ab55ee7ceb5239ad04d95c15455a09cb69de3f23d5f03db",
+      "status": "pending",
+      "createdAt": "2026-12-13T21:55:27.049Z",
+      "expiresAt": 1797285327049
     }
   ]
 }
