@@ -1839,6 +1839,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-13T11:44:53.687Z",
       "activatedAt": "2026-12-13T11:46:00.112Z"
+    },
+    {
+      "id": "mt_user_1797166738039_44a40778d82e",
+      "firstName": "Onah",
+      "lastName": "Jennifer",
+      "fullName": "Onah Jennifer",
+      "name": "Onah Jennifer",
+      "email": "onahjennifer13@gmail.com",
+      "phone": "+23409068100605",
+      "username": "ykjennifer",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e62788328f48b830cf6e235a71809e85$11692b95f504d68735cc1acb872fa57fbce47472afbdc339637f3ee0da6e362a6d578655d4cc2212095abbb4eb3191671b2fe6fbba124a16c9a4929321b65e3d",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797166670278_a4c88fb4e71835b3",
+      "referredBy": "netife",
+      "createdAt": "2026-12-13T12:57:21.901Z",
+      "activatedAt": "2026-12-13T12:58:58.039Z"
     }
   ]
 }
