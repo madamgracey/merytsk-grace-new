@@ -11513,6 +11513,23 @@
       "paymentId": "mt_1797158104588_00c87a14393c606b",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T10:35:07.354Z"
+    },
+    {
+      "id": "7e4eb556-4163-4c98-9a6c-fb8838d40684",
+      "firstName": "Adeoye",
+      "lastName": "Adeshewa",
+      "fullName": "Adeoye Adeshewa",
+      "email": "adeshewaadeoye09@gmail.com",
+      "phone": "+23407078455292",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "shewa",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$1eec7ee61d729998df323f8b918a5994$ee62d3923017832ee2311c49d12a0e4cae648fb36a6bafb9d402d0599ca4bfde4200dcb6ca3748c0fcb063199bc717c78aa8943502cbabf6708e4de07b3cc124",
+      "registrationTokenHash": "ca323e4a11174a91a4fbbc1f83fde6d4051df136b795d581feafefbff15d0a54",
+      "status": "pending",
+      "createdAt": "2026-12-13T11:04:32.386Z",
+      "expiresAt": 1797246272386
     }
   ]
 }
