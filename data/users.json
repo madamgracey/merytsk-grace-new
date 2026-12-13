@@ -1859,6 +1859,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-13T12:57:21.901Z",
       "activatedAt": "2026-12-13T12:58:58.039Z"
+    },
+    {
+      "id": "mt_user_1797173714542_42f0fa9fd94d",
+      "firstName": "Charles",
+      "lastName": "Precious",
+      "fullName": "Charles Precious",
+      "name": "Charles Precious",
+      "email": "preshy9012@icloud.com",
+      "phone": "+23409134769550",
+      "username": "Mimilife",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$438ae0f14e1604594797bdcdd6d6262e$63d56f8970f433ca9bddd2b8b0f1f105d25e5662e8973c091277f0c9536f911a687beb1f4e2f19245d0fa57aa3a1233205599de24fa7dbb08bf6ea16964b6550",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797173556461_0f0b60c36ee83f66",
+      "referredBy": "netife",
+      "createdAt": "2026-12-13T14:41:16.989Z",
+      "activatedAt": "2026-12-13T14:55:14.542Z"
     }
   ]
 }
