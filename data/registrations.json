@@ -10860,9 +10860,13 @@
       "referredBy": "Ewatomi234",
       "passwordHash": "scrypt$5d4b5ff71c845688194fc938a98743aa$f36dd3afab5b402187ead6873a3bb5f9b1a07c058348459fb39360896aecfd677049130e3f80a81a310e9b7bbd55515ba411ac269d5d55d218ddc86c6e6cf587",
       "registrationTokenHash": "d75951c6b74bb1141c460dfa74b337bb0c7ad1c8623402f0914c5f1dd9eddcd3",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-13T01:59:06.196Z",
-      "expiresAt": 1797213546196
+      "expiresAt": 1797213546196,
+      "selectedPackage": "creator",
+      "paymentId": "mt_1797127187972_b40e9102f38bb073",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-13T01:59:49.335Z"
     }
   ]
 }
