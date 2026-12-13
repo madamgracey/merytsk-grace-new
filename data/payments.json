@@ -16978,7 +16978,6 @@
       "username": "Kekere979",
       "country": "Nigeria",
       "countryCode": "+234",
-      "passwordHash": "scrypt$d13ff373200c83d96d385772149887ed$18286d7cbd5d6df0564b21e9a470f49dbb343ad4ef8ef5cb3045b8107ce17dc7650739c72e94535cc5fb18100e46ca2dddfc3a8642f6045f847847c4b333b4e9",
       "packageId": "director",
       "amount": 10500,
       "amountKobo": 1050000,
@@ -16989,12 +16988,18 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1010000,
-      "status": "pending",
+      "status": "approved",
       "statusTokenHash": "1b7144ed7969f47f52155e741b6581396cb1b4a1134499205866b85fc245fbf6",
       "activation": true,
       "createdAt": "2026-12-13T11:45:13.454Z",
-      "processedAt": null,
-      "activationExpiresAt": "2026-12-13T12:15:13.000Z"
+      "processedAt": "2026-12-13T11:46:00.112Z",
+      "activationExpiresAt": "2026-12-13T12:15:13.000Z",
+      "webhookVerified": true,
+      "webhookEvent": "charge.success",
+      "webhookReceivedAt": "2026-12-13T11:45:59.943Z",
+      "webhookMode": "live",
+      "webhookAmountKobo": 1050000,
+      "webhookCurrency": "NGN"
     }
   ]
 }
