@@ -11335,6 +11335,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T09:46:40.329Z",
       "expiresAt": 1797241600329
+    },
+    {
+      "id": "4dc86050-8a97-4502-95f7-41b55cd1e406",
+      "firstName": "Akinbo",
+      "lastName": "Wuraola",
+      "fullName": "Akinbo Wuraola",
+      "email": "olurotimiakinbo@gmail.com",
+      "phone": "+23407064738445",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Akinbo26",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$991c1ae29354a3e2dc9bc31e7f1ea264$046ef06c2ad43249497f29cc4b3b56af12d88ad3bce7fbf161f0a50e71b7217095d80cb485895c5fb1a27375273a07f10a302d6352a28590a1d9fe49f983c12e",
+      "registrationTokenHash": "f81b2f2fd3df2f09586fa1df59c37f481134df90c624ede5c4d10fa15b4052c6",
+      "status": "pending",
+      "createdAt": "2026-12-13T09:48:07.800Z",
+      "expiresAt": 1797241687800
     }
   ]
 }
