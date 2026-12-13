@@ -16273,6 +16273,36 @@
       "createdAt": "2026-12-13T07:32:52.849Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-13T08:02:52.000Z"
+    },
+    {
+      "id": "mt_1797147805728_2521ce184bac25d3",
+      "registrationId": "ff9e5447-3629-45ee-97a1-eead25d3d7a5",
+      "reference": "mt_1797147805728_04e0d9a70b",
+      "customerName": "Eric Amagwu",
+      "firstName": "Eric",
+      "lastName": "Amagwu",
+      "email": "amagwueric12@gmail.com",
+      "phone": "+23408131947697",
+      "username": "amagwueric",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$7d58327b71e4627e7ba48dc65418ec4e$4c5ffa831d2da121d0b8682c100bd36483af62e9d3c5d055eb42d89619c0cc655a3bd631469082db3fd6a67ca6beaa53de8d65f5ad101255bf11ff34745d08b9",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0047570014",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "35bf3b7eff9abf5f05399fed86dcc96dfe666c55284f766c602dedf3c46d5d6b",
+      "activation": true,
+      "createdAt": "2026-12-13T07:43:27.553Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-13T08:13:27.000Z"
     }
   ]
 }
