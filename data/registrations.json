@@ -11067,6 +11067,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T08:32:45.452Z",
       "expiresAt": 1797237165452
+    },
+    {
+      "id": "075ca4bf-ef7e-4b9f-9a6f-ab1d60d0ffc7",
+      "firstName": "Lateef",
+      "lastName": "Irewole",
+      "fullName": "Lateef Irewole",
+      "email": "lateefirewole@gmail.com",
+      "phone": "+23407042292248",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Jazzy",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$312ad376aed470ac360cb6903f72ff32$29f4171d3ad99aa20f0603cf18943b899feb92eefdd2584ca575571e12c06da1e0d849ecb2152348b86312458bb20237e9ecfb9010698f79b8290e1f6c807260",
+      "registrationTokenHash": "674028e984ea2ce6ab0320ec84c850cbb844b4293a37fcd0a5fcee4c66a874d3",
+      "status": "pending",
+      "createdAt": "2026-12-13T08:44:24.914Z",
+      "expiresAt": 1797237864914
     }
   ]
 }
