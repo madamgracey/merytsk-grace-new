@@ -11491,6 +11491,23 @@
       "paymentId": "mt_1797157640955_d6d8c009f04489c6",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T10:27:25.043Z"
+    },
+    {
+      "id": "7089eeb3-6a54-4b40-8168-04ec14035abe",
+      "firstName": "Oketuyi",
+      "lastName": "Oyindamola",
+      "fullName": "Oketuyi Oyindamola",
+      "email": "oketuyioyindamola@gmail.com",
+      "phone": "+23408126786227",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Oyindamola",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$8a5ef0ea7ef4f3ea6963c2993e69158d$4e57f10b3bbcc12ed5dd179af2af9d12091df0ae4a74397bf1a044b4df6a6a64d7b7a0cf3ff80ce0bb014f507f7341ef04a5a0681e4ff0a154dc8545f4425a7a",
+      "registrationTokenHash": "9bce0a7211ccbee48b82f10856c0b995842051c57ae0f29d9dcee19ea04abd6a",
+      "status": "pending",
+      "createdAt": "2026-12-13T10:34:47.886Z",
+      "expiresAt": 1797244487886
     }
   ]
 }
