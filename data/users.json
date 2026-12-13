@@ -1719,6 +1719,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-13T06:53:27.065Z",
       "activatedAt": "2026-12-13T07:01:10.969Z"
+    },
+    {
+      "id": "mt_user_1797153911455_1f3175b78c13",
+      "firstName": "Favor",
+      "lastName": "Grace",
+      "fullName": "Favor Grace",
+      "name": "Favor Grace",
+      "email": "gracefavour022@gmail.com",
+      "phone": "+23409065831687",
+      "username": "Imie",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$71a818ffa1965490dcadfcab1b843367$6f24b8afab7b211e6f9719c79be16d05f99c61909b13f1a148e9ebee4030eeeaa476af2d5cf3ae454e304f3c0a912004360b24049a306ebd40e895df73588677",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797153807458_3568ca181a60d702",
+      "referredBy": "netife",
+      "createdAt": "2026-12-13T09:19:23.425Z",
+      "activatedAt": "2026-12-13T09:25:11.455Z"
     }
   ]
 }
