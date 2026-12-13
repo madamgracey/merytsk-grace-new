@@ -11833,6 +11833,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T14:52:37.763Z",
       "activatedAt": "2026-12-13T14:55:14.542Z"
+    },
+    {
+      "id": "64c34fed-4104-4231-a434-1e7f71205e21",
+      "firstName": "Latifah",
+      "lastName": "Lawal",
+      "fullName": "Latifah Lawal",
+      "email": "shukuratlawal40@gmail.com",
+      "phone": "+23409018453471",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "shukuratla",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$07dd6301d431387070ed7305f8c10648$872ee357e92b184884c82ab0c73277b9fa1ea44f3b0dacae8d602cabf23d836b3a4961233247d3d57850246ce3d0fb6ee4956f0ad809cb94a2e0ffc330dbeadb",
+      "registrationTokenHash": "3e8e7e9469650555199f23e2ecb7bfdc71ea0bd36340c45c7ba2e0257f537dfd",
+      "status": "pending",
+      "createdAt": "2026-12-13T15:14:01.141Z",
+      "expiresAt": 1797261241141
     }
   ]
 }
