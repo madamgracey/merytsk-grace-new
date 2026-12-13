@@ -17151,12 +17151,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "fa0866ba1bc2405e0d3b2a0dd74654cf931a39abc27a9502bb71ba5034f403c1",
       "activation": true,
       "createdAt": "2026-12-13T14:32:53.541Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-13T15:02:53.000Z"
+      "activationExpiresAt": "2026-12-13T15:02:53.000Z",
+      "supersededAt": "2026-12-13T14:33:42.441Z"
     },
     {
       "id": "mt_1797172417886_a90deb4e6399bae5",
@@ -17187,6 +17188,36 @@
       "createdAt": "2026-12-13T14:33:39.331Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-13T15:03:39.000Z"
+    },
+    {
+      "id": "mt_1797172421504_9f399880220844b3",
+      "registrationId": "205ff33e-543f-4bc5-9d20-5facb68b8b13",
+      "reference": "mt_1797172421504_15c81b015f",
+      "customerName": "Favor Marvellous",
+      "firstName": "Favor",
+      "lastName": "Marvellous",
+      "email": "adesewaolawoyin568@gmail.com",
+      "phone": "+23409039191080",
+      "username": "K",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9c8ab3d529c8c2f4ad0569ad0ef96f2a$64eee39e11707b9f135a0b05220e24af4251a46910f547dc887ed281a71710b63d7859ebbb21526aed9497de02f26488b911c87b18c9c1dfa3460510bef11e72",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3593888734",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "ec8df4f81707625a389a175493bb8da6ff2d1addd3a5217d6bfbc3c8f27c6099",
+      "activation": true,
+      "createdAt": "2026-12-13T14:33:42.441Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-13T15:03:42.000Z"
     }
   ]
 }
