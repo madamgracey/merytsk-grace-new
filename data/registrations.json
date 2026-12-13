@@ -11254,6 +11254,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T09:21:01.362Z",
       "expiresAt": 1797240061362
+    },
+    {
+      "id": "99597945-3747-4f9a-bf6c-2faa2e0dd5e7",
+      "firstName": "Muideen",
+      "lastName": "Qoweeyah",
+      "fullName": "Muideen Qoweeyah",
+      "email": "qowiyatmuideen@gmail.com",
+      "phone": "+23408130132367",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Araoluwa",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$2f593b518dc4e44daa874d941b23d163$6b63487c084451b5ae7c0df7f0c4b8c9f11498e86052d22ce7e8ea95678dc81a658ae214efd29ea16b14951aea16ebc6bd95d6cb99d8f5546c8562c993a67262",
+      "registrationTokenHash": "da914667440ba876c4f05941f3e034087d57845570ccad992cefef12bd462e80",
+      "status": "pending",
+      "createdAt": "2026-12-13T09:28:23.411Z",
+      "expiresAt": 1797240503411
     }
   ]
 }
