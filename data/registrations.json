@@ -10905,6 +10905,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T05:39:58.265Z",
       "expiresAt": 1797226798265
+    },
+    {
+      "id": "d9c894e4-3679-40e5-932b-7c003b38c01b",
+      "firstName": "Darasimi",
+      "lastName": "Olamide",
+      "fullName": "Darasimi Olamide",
+      "email": "olamideoluwadarasimi295@gmail.com",
+      "phone": "+23407041249247",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ajokeade12",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$eb2da8d759a3ef7bf740e66848ac371c$76fd5cfcac571f21006f9d6d1840725a81f7a79a57dc4c314e8d17e0bccb1444b9a14fd96bf7e1633e47da8a17ece51b97352f6f1631865f18beceff06f6d65d",
+      "registrationTokenHash": "ee29994a1abc591d0a8254de3f6fea38b526019acec4943a2352965af93c964a",
+      "status": "pending",
+      "createdAt": "2026-12-13T06:43:05.413Z",
+      "expiresAt": 1797230585413
     }
   ]
 }
