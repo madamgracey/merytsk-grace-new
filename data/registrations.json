@@ -10970,6 +10970,23 @@
       "paymentId": "mt_1797145505522_16055d78e45f4246",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T07:05:06.970Z"
+    },
+    {
+      "id": "b24991b7-e552-4ff1-9d8c-a4ab3857a302",
+      "firstName": "Mmesoma",
+      "lastName": "Precious",
+      "fullName": "Mmesoma Precious",
+      "email": "ugbajan74@gmail.com",
+      "phone": "+23408061171897",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "bella",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$137ac15a8f4ae98b86c9e7680f2e2fac$cfb68905b46ccbc215629f7c49c201367704ca792922bf7b8c2728c4dcbd6c0a2b71df0fe32b8560f21365c2df494cc847b5d92761647a0b4680ebee7f8f6323",
+      "registrationTokenHash": "3335fb127de09cad75a86a799c612156f5cfc2996a5abfa502b0e7e0ce8eb9c4",
+      "status": "pending",
+      "createdAt": "2026-12-13T07:32:17.987Z",
+      "expiresAt": 1797233537987
     }
   ]
 }
