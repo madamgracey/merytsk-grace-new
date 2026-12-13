@@ -1919,6 +1919,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-13T17:05:25.559Z",
       "activatedAt": "2026-12-13T17:14:18.398Z"
+    },
+    {
+      "id": "mt_user_1797206155785_75ccd865a9b7",
+      "firstName": "Precious",
+      "lastName": "Precious",
+      "fullName": "Precious Precious",
+      "name": "Precious Precious",
+      "email": "precious.samuel.xo50@gmail.com",
+      "phone": "+23409160670814",
+      "username": "Nira",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e57060de4a6962a67b45cd1b4a34f7d5$4ce69a7fe7a23f0a98319c5035bddb08d10269f8564d7285f9bf82d3b4d5f542abe28db46cb6c5401612ad3df95419a323cf0148dfcf988d2d1c96a59bd9af37",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797205748310_a2efd636f9b9e1d8",
+      "referredBy": "netife",
+      "createdAt": "2026-12-13T23:49:03.301Z",
+      "activatedAt": "2026-12-13T23:55:55.785Z"
     }
   ]
 }
