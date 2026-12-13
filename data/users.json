@@ -1779,6 +1779,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-13T10:27:14.241Z",
       "activatedAt": "2026-12-13T10:43:02.511Z"
+    },
+    {
+      "id": "mt_user_1797160526089_bfb1740a2bba",
+      "firstName": "Alimot",
+      "lastName": "Ayinde",
+      "fullName": "Alimot Ayinde",
+      "name": "Alimot Ayinde",
+      "email": "ayindealimot041@gmail.com",
+      "phone": "+23407042127584",
+      "username": "Ayindealim",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$f8b1ec92916e727df25ce1a22a90db1a$19f9176aa0f62143aeb1df2da79d98731c4b0ff7d71696313d06c5297e9726dd42318571cc0be4a9f0f5fc76820d489fca9803a315636c772baf7a4e688c7172",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797160254419_a74e9d5a27e76de3",
+      "referredBy": "netife",
+      "createdAt": "2026-12-13T11:10:42.219Z",
+      "activatedAt": "2026-12-13T11:15:26.089Z"
     }
   ]
 }
