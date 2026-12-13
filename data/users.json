@@ -1879,6 +1879,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-13T14:41:16.989Z",
       "activatedAt": "2026-12-13T14:55:14.542Z"
+    },
+    {
+      "id": "mt_user_1797176990139_1efc6c9ac353",
+      "firstName": "Joy",
+      "lastName": "Ogunmodede",
+      "fullName": "Joy Ogunmodede",
+      "name": "Joy Ogunmodede",
+      "email": "ogunmodedejoy27@gmail.com",
+      "phone": "+23407042754924",
+      "username": "Olajumoke",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$8512f1512195c4130bacddb23eada06f$7669c82db231b8ba3a289720f56460a38745df257cce3fa8676a67ea3794cdc074955f4c5548a2f87c53be86fa742c3568fcc5a1622860d64963c471422e4901",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797176074030_76217170b3cf622c",
+      "referredBy": "netife",
+      "createdAt": "2026-12-13T15:32:52.812Z",
+      "activatedAt": "2026-12-13T15:49:50.139Z"
     }
   ]
 }
