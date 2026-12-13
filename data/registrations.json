@@ -11949,6 +11949,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T18:05:18.750Z",
       "expiresAt": 1797271518750
+    },
+    {
+      "id": "5e463e19-fb57-406c-b06b-bf21cb340ba8",
+      "firstName": "Ayomide",
+      "lastName": "Oyeniran",
+      "fullName": "Ayomide Oyeniran",
+      "email": "oyenirana575@gmail.com",
+      "phone": "+23407079556230",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "oyenirana5",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$94624c10f7857c7a537c2b8c45fee9ef$516cbc9349623c24000a26c2e0b6d7885cd35029355da567e7854d1724f9647772b2f4265697157654bab47849a6a74b27389923bcb26d65c19c475a31bebbd5",
+      "registrationTokenHash": "fdfaf91e5284bb0a76d82daf5fd31d84ec30a2e621f496b59a5575fb6259b8af",
+      "status": "pending",
+      "createdAt": "2026-12-13T18:21:18.978Z",
+      "expiresAt": 1797272478978
     }
   ]
 }
