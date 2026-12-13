@@ -11983,6 +11983,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T18:53:41.174Z",
       "expiresAt": 1797274421174
+    },
+    {
+      "id": "986c4517-6043-4d17-8c2b-1a6bd8f0ba65",
+      "firstName": "Sunday",
+      "lastName": "Mercy",
+      "fullName": "Sunday Mercy",
+      "email": "onyeogomercy7@gmail.com",
+      "phone": "+23409157460198",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "EdoPrinces",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$6c29edad89622c01e5fa175bfe9810f4$be257447c6bd2c089098d242530c3ed4c00b887a08d6e7c4f3b800859747f50f8938bf9ba509e587185e52122f3602c8c43226506d25775d483636d7b3241e9c",
+      "registrationTokenHash": "5e8bb74ff9afac03e0b598c0de6bf8f1c1c1fbea88a8533f0fabb0a09e3656d2",
+      "status": "pending",
+      "createdAt": "2026-12-13T19:33:39.263Z",
+      "expiresAt": 1797276819263
     }
   ]
 }
