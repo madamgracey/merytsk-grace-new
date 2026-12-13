@@ -11139,6 +11139,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T09:19:08.691Z",
       "expiresAt": 1797239948691
+    },
+    {
+      "id": "270d5d9d-b748-4923-8d9b-02f155971612",
+      "firstName": "Favor",
+      "lastName": "Grace",
+      "fullName": "Favor Grace",
+      "email": "gracefavour022@gmail.com",
+      "phone": "+23409065831687",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Imie",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$71a818ffa1965490dcadfcab1b843367$6f24b8afab7b211e6f9719c79be16d05f99c61909b13f1a148e9ebee4030eeeaa476af2d5cf3ae454e304f3c0a912004360b24049a306ebd40e895df73588677",
+      "registrationTokenHash": "2deb506d9ed8840dbe6fa83c9a5564244ac6369d219107751622a2b8b90e9266",
+      "status": "pending",
+      "createdAt": "2026-12-13T09:19:23.425Z",
+      "expiresAt": 1797239963425
     }
   ]
 }
