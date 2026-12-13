@@ -11752,6 +11752,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T14:13:59.326Z",
       "expiresAt": 1797257639326
+    },
+    {
+      "id": "205ff33e-543f-4bc5-9d20-5facb68b8b13",
+      "firstName": "Favor",
+      "lastName": "Marvellous",
+      "fullName": "Favor Marvellous",
+      "email": "adesewaolawoyin568@gmail.com",
+      "phone": "+23409039191080",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "K",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$9c8ab3d529c8c2f4ad0569ad0ef96f2a$64eee39e11707b9f135a0b05220e24af4251a46910f547dc887ed281a71710b63d7859ebbb21526aed9497de02f26488b911c87b18c9c1dfa3460510bef11e72",
+      "registrationTokenHash": "567179e463d54931096f8aa0ea852b6a580cfae7fe8838a778d76b248376531d",
+      "status": "pending",
+      "createdAt": "2026-12-13T14:31:57.883Z",
+      "expiresAt": 1797258717883
     }
   ]
 }
