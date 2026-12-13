@@ -11654,6 +11654,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T12:24:15.269Z",
       "expiresAt": 1797251055269
+    },
+    {
+      "id": "0eaa8930-ad67-476e-8dce-3e803b30e54c",
+      "firstName": "Prosper",
+      "lastName": "Favour",
+      "fullName": "Prosper Favour",
+      "email": "prosperfavour364@gmail.com",
+      "phone": "+23407078607595",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "awesome",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$7833c27459743ba6f43ab18ae250e55f$89df0a89e9715112449a42d37e2145f63bc20bd2f87057cf19221ae1cd102fb2fa0a697221487bc1791f8299c75f92e335cb7a2d8571c0cd9c0f9924b5d52a8e",
+      "registrationTokenHash": "7c504f5cb1037b48d0c17c3560b20b02f0e762f6bd50af6c4049c4b376c39e43",
+      "status": "pending",
+      "createdAt": "2026-12-13T12:34:11.217Z",
+      "expiresAt": 1797251651217
     }
   ]
 }
