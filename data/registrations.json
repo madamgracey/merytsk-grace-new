@@ -11637,6 +11637,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T12:22:44.855Z",
       "expiresAt": 1797250964855
+    },
+    {
+      "id": "aa278672-52f9-4364-b55e-7d0ef34c5bac",
+      "firstName": "Saheed",
+      "lastName": "Ibrahim",
+      "fullName": "Saheed Ibrahim",
+      "email": "saheedibrahim223@gmail.com",
+      "phone": "+23409137310222",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ibrahimjr",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$1a4f6d0a320930808205b399d22abd3a$7619ad992c292cb239d3c95107a875de11184b78ba6059c46e7e7561594779eeeae1ed559b10113d8d9853d26e1b2d38fd6521959dfb30ef8a5d3536d511aefb",
+      "registrationTokenHash": "cf25e55d3cc5103445a0646544246ba668efa0550f0018db5d63797a129cd48e",
+      "status": "pending",
+      "createdAt": "2026-12-13T12:24:15.269Z",
+      "expiresAt": 1797251055269
     }
   ]
 }
