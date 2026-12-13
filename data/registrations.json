@@ -11215,6 +11215,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T09:20:11.863Z",
       "expiresAt": 1797240011863
+    },
+    {
+      "id": "91463144-d42b-40bc-a894-fe835bfc20b2",
+      "firstName": "Favour",
+      "lastName": "Eruke",
+      "fullName": "Favour Eruke",
+      "email": "melodyfave44@gmail.com",
+      "phone": "+23408155753520",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mey123",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$e3599e2c0f7e186f5e3dfdb03f03bf4b$31ba76942ac7b82560eb3f9763720b8c24a84fde13c73b213b75efa7e279729a98f439ab50c8c0c621fa097281b44fea2321d083ed83603efcb71759359683c2",
+      "registrationTokenHash": "ccfe894be91361fe6a447632dc49dacf10e37d7ebc65a7f3278ce2776d9d7954",
+      "status": "pending",
+      "createdAt": "2026-12-13T09:20:36.991Z",
+      "expiresAt": 1797240036991
     }
   ]
 }
