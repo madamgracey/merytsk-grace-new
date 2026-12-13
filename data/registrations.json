@@ -11050,6 +11050,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T08:13:54.936Z",
       "expiresAt": 1797236034936
+    },
+    {
+      "id": "c5744c73-8e15-4854-bbd0-fba0bc2f2733",
+      "firstName": "Oluyide",
+      "lastName": "Bright",
+      "fullName": "Oluyide Bright",
+      "email": "brightoluyide@gmail.com",
+      "phone": "+23408111935790",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Xbox",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$966b0563f10cebce455964861b7133d1$0490aa6f6517f84b3c4ae3ea893e5299c5950b26cb4550ea0759eb4637a08ee40ab96cb37ebeaaa7a306907f88a3b075dcc0a05272f0249d37f3237a600c2be2",
+      "registrationTokenHash": "8937114524fd2dacb120c60038a113b052c2668f330cb2e1bf02a5edaf42b72d",
+      "status": "pending",
+      "createdAt": "2026-12-13T08:32:45.452Z",
+      "expiresAt": 1797237165452
     }
   ]
 }
