@@ -10949,6 +10949,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T07:00:27.787Z",
       "activatedAt": "2026-12-13T07:01:10.969Z"
+    },
+    {
+      "id": "1dfac134-2535-46c6-969d-56e60bc1a5ad",
+      "firstName": "Praise",
+      "lastName": "Gabriel",
+      "fullName": "Praise Gabriel",
+      "email": "oghenefejiropraisegabriel58@gmail.com",
+      "phone": "+23408054456887",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "praise22",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$91785b10d42f20d31f35c80a4a915f58$bc31fe3b28f3f4e0e7efb5c5bcb7b10773021ef793dfb16b5779d32e29b8e797fc58c295e14275c5a978fc2a761e656dc66b1515d8d0ff3d4a8aa80f93388c0d",
+      "registrationTokenHash": "b39a71e853fbb817b018bf1ab1e9f3b1be55e5fd9e4f7fda79ec4bcf391ed274",
+      "status": "pending",
+      "createdAt": "2026-12-13T07:04:09.699Z",
+      "expiresAt": 1797231849699
     }
   ]
 }
