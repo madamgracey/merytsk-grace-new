@@ -5049,10 +5049,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-13T15:56:44.087Z"
+        },
+        {
+          "id": "earn_upload_1797177430779_215nhgrzok",
+          "reference": "upload_2026-12-13_3",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-13T15:57:13.650Z"
         }
       ],
-      "total": 3230,
-      "updatedAt": "2026-12-13T15:56:44.087Z"
+      "total": 4320,
+      "updatedAt": "2026-12-13T15:57:13.650Z"
     }
   }
 }
