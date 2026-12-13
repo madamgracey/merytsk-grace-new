@@ -16333,6 +16333,36 @@
       "createdAt": "2026-12-13T07:55:20.774Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-13T08:25:20.000Z"
+    },
+    {
+      "id": "mt_1797152292254_4e690861a53b2f74",
+      "registrationId": "b5c5136c-2bd6-410a-897e-e1216da3e748",
+      "reference": "mt_1797152292254_2d7f75c690",
+      "customerName": "Chiwurunaya Best",
+      "firstName": "Chiwurunaya",
+      "lastName": "Best",
+      "email": "chiwurunaya@gmail.com",
+      "phone": "+23408103679181",
+      "username": "Best",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e495579378422a868a235f51f1bc6996$145f3c971040b5316e2c1f100ae04d856842dcb27f8bac60f7576b8721d9fcf13d6022fd7ba6ee86b8cd33ec21b67a652e5f9959cab5cb5e90754f74596df6c3",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0965866060",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "1008007d777433566cead502be24084927c1fd02a16afbd93c1864b595d4d04f",
+      "activation": true,
+      "createdAt": "2026-12-13T08:58:13.518Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-13T09:28:13.000Z"
     }
   ]
 }
