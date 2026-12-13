@@ -4385,10 +4385,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-13T07:03:08.503Z"
+        },
+        {
+          "id": "earn_upload_1797145678225_ldvcpbcfuk",
+          "reference": "upload_2026-12-13_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-13T07:07:59.320Z"
         }
       ],
-      "total": 1050,
-      "updatedAt": "2026-12-13T07:03:08.503Z"
+      "total": 2140,
+      "updatedAt": "2026-12-13T07:07:59.320Z"
     }
   }
 }
