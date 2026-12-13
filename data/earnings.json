@@ -5277,10 +5277,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-13T20:35:40.849Z"
+        },
+        {
+          "id": "earn_upload_1797194151211_5czgobrajz",
+          "reference": "upload_2026-12-13_3",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-13T20:35:51.799Z"
         }
       ],
-      "total": 4280,
-      "updatedAt": "2026-12-13T20:35:40.849Z"
+      "total": 5370,
+      "updatedAt": "2026-12-13T20:35:51.799Z"
     }
   }
 }
