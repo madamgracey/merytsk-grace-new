@@ -1899,6 +1899,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-13T15:32:52.812Z",
       "activatedAt": "2026-12-13T15:49:50.139Z"
+    },
+    {
+      "id": "mt_user_1797182058398_2c49813000a7",
+      "firstName": "Mariam",
+      "lastName": "Bukola",
+      "fullName": "Mariam Bukola",
+      "name": "Mariam Bukola",
+      "email": "mariambukola0207@gmail.com",
+      "phone": "+23409031673480",
+      "username": "Marsah",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6eecf9b701086e48c66080c3da2f5890$0b31f8f4e75fec95352ac941a8d357c5916967ccb328626e8531abf5a87b404a6bf43731c2b7165985c6554fa13d94839df94b15fc703c7e91f909803182ac72",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797181892711_a44b429465f052f4",
+      "referredBy": "netife",
+      "createdAt": "2026-12-13T17:05:25.559Z",
+      "activatedAt": "2026-12-13T17:14:18.398Z"
     }
   ]
 }
