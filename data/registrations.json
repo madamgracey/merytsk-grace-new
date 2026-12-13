@@ -11136,9 +11136,13 @@
       "referredBy": "netife",
       "passwordHash": "scrypt$e35162f162a75c5630ae902ab38023ea$62ebd5c4bc4913a562ff755e547745aeec6ada55e76e2218af78e6ae12f508058ff8c19d869998661a4b0fa3e07ceb6ec3f20d71eef9e56d9f123becc8bfb6fc",
       "registrationTokenHash": "af8e734240a05d962da0379b0f3b0bd2ca5b9a103a209bba5e6a5509a8ca9ed9",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-13T09:19:08.691Z",
-      "expiresAt": 1797239948691
+      "expiresAt": 1797239948691,
+      "selectedPackage": "trial",
+      "paymentId": "mt_1797153625985_6079a5b9124247cf",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-13T09:20:27.275Z"
     },
     {
       "id": "270d5d9d-b748-4923-8d9b-02f155971612",
@@ -11194,6 +11198,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T09:20:10.684Z",
       "expiresAt": 1797240010684
+    },
+    {
+      "id": "118b0e49-2b04-4724-a6cc-0c1136f97b13",
+      "firstName": "Favour",
+      "lastName": "Eruke",
+      "fullName": "Favour Eruke",
+      "email": "favoriteruke@gmail.com",
+      "phone": "+23408155753520",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mey123",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$3d3b10767cf8ac2474cb0ea8dee86f9b$3d9abed2777516979a2fc4323cc8893eecd16df1ce7d8e5171e7d0d134c2c3ce80bc0cc3665de57abfb4a724a4b1b3f6d939e378b77238e8fec56551fd63b477",
+      "registrationTokenHash": "85d87f05193868cbb4408d12017e8e7ae3eb5c11896f5eeff76164af9306e45b",
+      "status": "pending",
+      "createdAt": "2026-12-13T09:20:11.863Z",
+      "expiresAt": 1797240011863
     }
   ]
 }
