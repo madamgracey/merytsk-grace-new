@@ -4955,10 +4955,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-13T12:47:16.262Z"
+        },
+        {
+          "id": "earn_upload_1797166145531_bin3lkaqle",
+          "reference": "upload_2026-12-13_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-13T12:49:06.103Z"
         }
       ],
-      "total": 2100,
-      "updatedAt": "2026-12-13T12:47:16.262Z"
+      "total": 3190,
+      "updatedAt": "2026-12-13T12:49:06.103Z"
     }
   }
 }
