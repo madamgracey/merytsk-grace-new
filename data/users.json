@@ -1679,6 +1679,26 @@
       "referredBy": "Queen01",
       "createdAt": "2026-12-12T23:28:18.960Z",
       "activatedAt": "2026-12-12T23:29:25.461Z"
+    },
+    {
+      "id": "mt_user_1797144366108_bc5b7eeb25fb",
+      "firstName": "Darasimi",
+      "lastName": "Olamide",
+      "fullName": "Darasimi Olamide",
+      "name": "Darasimi Olamide",
+      "email": "olamideoluwadarasimi295@gmail.com",
+      "phone": "+23407041249247",
+      "username": "Ajokeade12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$eb2da8d759a3ef7bf740e66848ac371c$76fd5cfcac571f21006f9d6d1840725a81f7a79a57dc4c314e8d17e0bccb1444b9a14fd96bf7e1633e47da8a17ece51b97352f6f1631865f18beceff06f6d65d",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797144191324_c4ca02da8a0ed46c",
+      "referredBy": "netife",
+      "createdAt": "2026-12-13T06:43:05.413Z",
+      "activatedAt": "2026-12-13T06:46:06.108Z"
     }
   ]
 }
