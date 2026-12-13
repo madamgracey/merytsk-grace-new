@@ -739,10 +739,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-13T19:03:48.207Z"
+        },
+        {
+          "id": "earn_upload_1797188637776_m9lziwcw8a",
+          "reference": "upload_2026-12-13_2",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-13T19:03:58.315Z"
         }
       ],
-      "total": 9650,
-      "updatedAt": "2026-12-13T19:03:48.207Z"
+      "total": 10740,
+      "updatedAt": "2026-12-13T19:03:58.315Z"
     },
     "mt_user_1796979016142_baaee627a5c4": {
       "transactions": [
@@ -2547,10 +2555,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-13T19:03:54.708Z"
+        },
+        {
+          "id": "earn_recommendation_1797188636965_irls1uvlvg",
+          "reference": "recommendation_2026-12-13_2026-12-13-product-26-119",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-13T19:03:58.218Z"
         }
       ],
-      "total": 14010,
-      "updatedAt": "2026-12-13T19:03:54.708Z"
+      "total": 15060,
+      "updatedAt": "2026-12-13T19:03:58.218Z"
     },
     "mt_user_1796991530667_e6a362045587": {
       "transactions": [
