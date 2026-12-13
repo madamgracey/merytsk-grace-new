@@ -11697,6 +11697,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T12:57:51.528Z",
       "activatedAt": "2026-12-13T12:58:58.039Z"
+    },
+    {
+      "id": "c205f521-dadf-4d50-94e8-23c4d16e4b1f",
+      "firstName": "Oladele",
+      "lastName": "Christianah",
+      "fullName": "Oladele Christianah",
+      "email": "christyola33@gmail.com",
+      "phone": "+23409069081000",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ademibayo0",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$49346a22b5cf9cf659b49fd18e6afd9e$9e890a70fcda5211b056a1eac7112f3d4c74c5825cf0236a5d606a36198ce0e53e5ee6dec8d546da8fdb73944279a9aa0083169a508c53bc03fc6f17787d22ad",
+      "registrationTokenHash": "f2c46ad8d74d7304640ecb72227a0b1e3ad0dc0857d66411d011db1ab601ce18",
+      "status": "pending",
+      "createdAt": "2026-12-13T13:16:29.949Z",
+      "expiresAt": 1797254189949
     }
   ]
 }
