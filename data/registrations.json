@@ -11122,6 +11122,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T09:16:13.219Z",
       "expiresAt": 1797239773219
+    },
+    {
+      "id": "684786c7-2a46-4adc-b68c-08a670ef3a63",
+      "firstName": "Ade",
+      "lastName": "Nike",
+      "fullName": "Ade Nike",
+      "email": "oyindamolaadekunle139@gmail.com",
+      "phone": "+23407085203374",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ade",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$e35162f162a75c5630ae902ab38023ea$62ebd5c4bc4913a562ff755e547745aeec6ada55e76e2218af78e6ae12f508058ff8c19d869998661a4b0fa3e07ceb6ec3f20d71eef9e56d9f123becc8bfb6fc",
+      "registrationTokenHash": "af8e734240a05d962da0379b0f3b0bd2ca5b9a103a209bba5e6a5509a8ca9ed9",
+      "status": "pending",
+      "createdAt": "2026-12-13T09:19:08.691Z",
+      "expiresAt": 1797239948691
     }
   ]
 }
