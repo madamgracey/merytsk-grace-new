@@ -16887,7 +16887,7 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1010000,
-      "status": "pending",
+      "status": "expired",
       "statusTokenHash": "53b4141d34be8a0f9f4a2a04882a6d5748dafc446da46e763eb192edb65929a8",
       "activation": true,
       "createdAt": "2026-12-13T11:10:55.438Z",
@@ -16898,7 +16898,8 @@
       "webhookReceivedAt": "2026-12-13T11:15:24.678Z",
       "webhookMode": "live",
       "webhookAmountKobo": 1050000,
-      "webhookCurrency": "NGN"
+      "webhookCurrency": "NGN",
+      "expiredAt": "2026-12-13T11:51:30.861Z"
     },
     {
       "id": "mt_1797161568510_92f4fc97d5fabef6",
