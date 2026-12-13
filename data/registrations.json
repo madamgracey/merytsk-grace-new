@@ -11966,6 +11966,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T18:21:18.978Z",
       "expiresAt": 1797272478978
+    },
+    {
+      "id": "65af5324-3f74-4ea8-8440-187b9c561467",
+      "firstName": "Favour",
+      "lastName": "Chukwu",
+      "fullName": "Favour Chukwu",
+      "email": "fc1962078@gmail.com",
+      "phone": "+23408101394075",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Joyce555",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$be88d75792bbf96870bae7a559f8f9bf$9ca8a68ad8a8c315aa0f549ad168ec92da8b678c1a816c34fffa596ef03a7783d4aa46e463909675bace87db757cc0f606503a8807ecd76fd5d8983301c0aabc",
+      "registrationTokenHash": "8e95a3ed292d7c44100e61df6608b92eb10fc4aae01c3c08d1fcd6778f03a3ec",
+      "status": "pending",
+      "createdAt": "2026-12-13T18:53:41.174Z",
+      "expiresAt": 1797274421174
     }
   ]
 }
