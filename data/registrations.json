@@ -11232,6 +11232,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T09:20:36.991Z",
       "expiresAt": 1797240036991
+    },
+    {
+      "id": "ca07abc0-64d4-4b62-ac67-ff6642363503",
+      "firstName": "Adewale",
+      "lastName": "Success",
+      "fullName": "Adewale Success",
+      "email": "adewalesuccess2007@gmail.com",
+      "phone": "+23407047914050",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "missosas",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$cee83d3035687ea5e517e42f7af2e0b2$cae29edf627e161dd6909a4e0a4d4fe7a8c7ab7bbb8ab08bad84a85153d6d8922c9f94f1d4efc45b902722f658e370ceae63e87b25c5c3ee48b85297a1794d3d",
+      "registrationTokenHash": "fd90bef773e34daf36e2e370cdebd4327cdc509566958bdd02217426b427b1d3",
+      "status": "pending",
+      "createdAt": "2026-12-13T09:21:01.362Z",
+      "expiresAt": 1797240061362
     }
   ]
 }
