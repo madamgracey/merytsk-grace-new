@@ -11390,6 +11390,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T09:55:14.049Z",
       "expiresAt": 1797242114049
+    },
+    {
+      "id": "15c855db-598f-4c2e-a59a-4e8c9938223c",
+      "firstName": "Gabriel",
+      "lastName": "Priye",
+      "fullName": "Gabriel Priye",
+      "email": "priyegabriel795@gmail.com",
+      "phone": "+23408161319495",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "preye",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$ce1bbbb4af9faab43b47203c03817ec3$abd6db99fa524e93818a34b820631280702ac67752541aa313ad7cf0d6f9304ced714b3070eaa09f694b24b4482a7ef84f6604ffc456f30511ce9942f3e40c51",
+      "registrationTokenHash": "501e2d27118fee90e0731efe2de8df66a8eb8c670641c4570147b57a79c88e16",
+      "status": "pending",
+      "createdAt": "2026-12-13T09:56:59.202Z",
+      "expiresAt": 1797242219202
     }
   ]
 }
