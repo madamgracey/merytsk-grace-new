@@ -11620,6 +11620,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T11:45:13.454Z",
       "activatedAt": "2026-12-13T11:46:00.112Z"
+    },
+    {
+      "id": "6b9ce828-f9a5-4517-a09b-0158b4ff7e92",
+      "firstName": "Mutiat",
+      "lastName": "Bolohunrin",
+      "fullName": "Mutiat Bolohunrin",
+      "email": "pegunmire2000@gmail.com",
+      "phone": "+23409069447460",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mia",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$c235faa8549827f8d80e858cfa073d20$e72ec4a6269d5beb20e4457ee1570a9027a2946fa1cff4be35ce7bdb841c9a0fbc62957254fb7e86d5b4939b3af83f526164b722e0a9680f8e9f54e04f6180c0",
+      "registrationTokenHash": "c5c037305c5978db0a9e38effa111400fd42d645c68ef1e3892865cf95e32a1a",
+      "status": "pending",
+      "createdAt": "2026-12-13T12:22:44.855Z",
+      "expiresAt": 1797250964855
     }
   ]
 }
