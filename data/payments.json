@@ -2651,12 +2651,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "c66acd4b3e0dd788878d616518a8611e64565dc0465cc3d16531066b99ed2a93",
       "activation": true,
       "createdAt": "2026-12-11T08:50:44.835Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T09:20:44.000Z"
+      "activationExpiresAt": "2026-12-11T09:20:44.000Z",
+      "supersededAt": "2026-12-13T09:19:32.249Z"
     },
     {
       "id": "mt_1796979147415_8e333e6a06319e88",
@@ -16363,6 +16364,36 @@
       "createdAt": "2026-12-13T08:58:13.518Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-13T09:28:13.000Z"
+    },
+    {
+      "id": "mt_1797153571006_4092eee19b4dee82",
+      "registrationId": "270d5d9d-b748-4923-8d9b-02f155971612",
+      "reference": "mt_1797153571006_02ca6e593f",
+      "customerName": "Favor Grace",
+      "firstName": "Favor",
+      "lastName": "Grace",
+      "email": "gracefavour022@gmail.com",
+      "phone": "+23409065831687",
+      "username": "Imie",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$71a818ffa1965490dcadfcab1b843367$6f24b8afab7b211e6f9719c79be16d05f99c61909b13f1a148e9ebee4030eeeaa476af2d5cf3ae454e304f3c0a912004360b24049a306ebd40e895df73588677",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3826164976",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "0b3c7b5b0f27a6fb6a15ebf4d399b924b07c2ff2f25112725a9a8658f63a4514",
+      "activation": true,
+      "createdAt": "2026-12-13T09:19:32.249Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-13T09:49:32.000Z"
     }
   ]
 }
