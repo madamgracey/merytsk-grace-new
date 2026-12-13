@@ -12000,6 +12000,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T19:33:39.263Z",
       "expiresAt": 1797276819263
+    },
+    {
+      "id": "9e5dc78c-492c-44eb-afa1-b58177ab30b8",
+      "firstName": "Emmanuel",
+      "lastName": "David",
+      "fullName": "Emmanuel David",
+      "email": "cemmy633@gmail.com",
+      "phone": "+23408079232759",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Emmanuel12",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$02529bc1ea2ae01ab88e1347c1438f9f$5d57a0f34681852121038ddfc283b07c1bfdec54e0474f590ccc45030889090150cc5dd7d12ebd64f165cef6ad5b68fc3138815902764d278af09b283f5d42c6",
+      "registrationTokenHash": "3bd4e50f3af02b7f6c214b6b9db03c711a383f187a738a4fa7db976bf504f82f",
+      "status": "pending",
+      "createdAt": "2026-12-13T20:56:04.476Z",
+      "expiresAt": 1797281764476
     }
   ]
 }
