@@ -11318,6 +11318,23 @@
       "paymentId": "mt_1797154664558_888f371a1589f4f9",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T09:37:51.702Z"
+    },
+    {
+      "id": "cc75bff7-02e9-4063-b79a-503fe94ca24f",
+      "firstName": "Abanikanda",
+      "lastName": "Rodiyah oyinkansola",
+      "fullName": "Abanikanda Rodiyah oyinkansola",
+      "email": "oyinkansolaabanikandarodiat@gmail.com",
+      "phone": "+23408071519074",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "kanyinsola",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$b65f068337d8508deff5cea2f87dbcd1$9fc92afa34682dc2f737d0e07001778b9b112526d2ba84f72ea76bfaa8386207ee042269d576ef9e9049ec68f11fa1b9da905e91c7fb0884fff644c0d8106227",
+      "registrationTokenHash": "dab2640b82d3182dfc16df0ad33d5143cd60e40ed6f7421b5519afbe4b0ce207",
+      "status": "pending",
+      "createdAt": "2026-12-13T09:46:40.329Z",
+      "expiresAt": 1797241600329
     }
   ]
 }
