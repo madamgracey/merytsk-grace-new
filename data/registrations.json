@@ -11177,6 +11177,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T09:19:48.190Z",
       "expiresAt": 1797239988190
+    },
+    {
+      "id": "cd2cd440-1057-436c-be8c-a44996e2ec1a",
+      "firstName": "Korex",
+      "lastName": "Sticks",
+      "fullName": "Korex Sticks",
+      "email": "oyewalekorex@gmail.com",
+      "phone": "+23408115180221",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "korexstick",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$0b7724dabb088b094f153da2f7e45965$c8fb7679b1b23ae8660e5651ea2c6c5eed4c08d859044fb5aa6b0ae6e8388051271c844351e33d061f30ef671072348439b4e3b516b94e0c992fae2a488d164d",
+      "registrationTokenHash": "0de99c5a5fed0b954940599db010b3f244a68a6d8d3f3f3ab152d81c95179c92",
+      "status": "pending",
+      "createdAt": "2026-12-13T09:20:10.684Z",
+      "expiresAt": 1797240010684
     }
   ]
 }
