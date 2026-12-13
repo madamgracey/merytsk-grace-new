@@ -1799,6 +1799,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-13T11:10:42.219Z",
       "activatedAt": "2026-12-13T11:15:26.089Z"
+    },
+    {
+      "id": "mt_user_1797161835941_502efca1ff65",
+      "firstName": "Amos",
+      "lastName": "Joseph",
+      "fullName": "Amos Joseph",
+      "name": "Amos Joseph",
+      "email": "joseph622606aj@gmail.com",
+      "phone": "+23408154046063",
+      "username": "MOG",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d2afd815cee869233dfdbde219db03c3$5fd5e86931df857221c475cc3d489bb15267aad6fec60cff98d7c82ff39cbdb12a3c3d7d2bf9b93d23f79cc0da41d44556b3bfc36b664fd26b9310dbe5147bd5",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797161721250_7d3d7305680fa129",
+      "referredBy": "Queen01",
+      "createdAt": "2026-12-13T11:24:44.890Z",
+      "activatedAt": "2026-12-13T11:37:15.941Z"
     }
   ]
 }
