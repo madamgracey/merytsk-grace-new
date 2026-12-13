@@ -12017,6 +12017,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T20:56:04.476Z",
       "expiresAt": 1797281764476
+    },
+    {
+      "id": "8da62c2c-3621-4d7f-843e-2d7bbfa631a0",
+      "firstName": "Gbolagade",
+      "lastName": "Morenikeji",
+      "fullName": "Gbolagade Morenikeji",
+      "email": "gbolagadenaimot@gmail.com",
+      "phone": "+23409011993153",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ashabi100",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$6a31bf5ca37d635991e353a08a08296d$9f376ec9f039a9b2d133c12a022a169577da4ead9611a47ff44fe0d4223e3a83cb8f64f2083df745a1cf25065d7b0987e09a830c1226bc5a50e4ed03b4e0ea2e",
+      "registrationTokenHash": "3ffa4302aaf2c1dd25483ad9adf50b8d51e33bfc09bed49e3779a24f578c9c67",
+      "status": "pending",
+      "createdAt": "2026-12-13T20:56:09.199Z",
+      "expiresAt": 1797281769199
     }
   ]
 }
