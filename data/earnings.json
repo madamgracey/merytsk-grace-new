@@ -4519,10 +4519,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-13T07:40:09.392Z"
+        },
+        {
+          "id": "earn_upload_1797147681500_rocorg96vh",
+          "reference": "upload_2026-12-13_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-13T07:41:22.567Z"
         }
       ],
-      "total": 2100,
-      "updatedAt": "2026-12-13T07:40:09.392Z"
+      "total": 3190,
+      "updatedAt": "2026-12-13T07:41:22.567Z"
     }
   }
 }
