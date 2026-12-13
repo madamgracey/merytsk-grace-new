@@ -11160,6 +11160,23 @@
       "paymentId": "mt_1797153571006_4092eee19b4dee82",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T09:19:32.249Z"
+    },
+    {
+      "id": "1f3b0fe0-91c2-438a-891e-42d917abee4f",
+      "firstName": "Mariam",
+      "lastName": "Oyinkansola",
+      "fullName": "Mariam Oyinkansola",
+      "email": "banjokomariam8@gmail.com",
+      "phone": "+23408133506192",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Momma",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$1cc8c1f71c198f7afe63035baa4e1a8c$e8e97bae32b2dca8f0afac74d727f3df55d32979a42b4fd0bb952352a8af803c7b39e07ba2e6b36b5a28d78ce3ccfa9acbff3cedec2babcf2314399f2fd1f195",
+      "registrationTokenHash": "b63ca5c3d1556b98a230ad3e22563edc7e6de9b2c6fe08d2b3a622c7d96e99f5",
+      "status": "pending",
+      "createdAt": "2026-12-13T09:19:48.190Z",
+      "expiresAt": 1797239988190
     }
   ]
 }
