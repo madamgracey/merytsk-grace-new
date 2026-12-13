@@ -11932,6 +11932,23 @@
       "paymentId": "mt_1797183985065_e43cbe814d8684fd",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T17:46:26.238Z"
+    },
+    {
+      "id": "7cd47647-d02d-4fa0-be0e-909abf269e32",
+      "firstName": "Favour",
+      "lastName": "Maxwell",
+      "fullName": "Favour Maxwell",
+      "email": "evanhill0912@gmail.com",
+      "phone": "+23423491274423",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "bubblebill",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$a54a5d5a0cd1316c5f5793be78c558e4$0fc75f44aed3782222b488b039f64abd977081c93fed8a0f7f14af0a90918c4d5dfa92332837b079d58e28793c6b072f0879dd3553fe0f7c1f619c056c59cc15",
+      "registrationTokenHash": "496b4543109aa50039654b5a222310f057d88432b13391000fbeae67e172d318",
+      "status": "pending",
+      "createdAt": "2026-12-13T18:05:18.750Z",
+      "expiresAt": 1797271518750
     }
   ]
 }
