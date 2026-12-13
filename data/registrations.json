@@ -11033,6 +11033,23 @@
       "paymentId": "mt_1797148519630_efda0f753ac8b781",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T07:55:20.774Z"
+    },
+    {
+      "id": "f8034644-92cc-45bb-ac7b-877e0378db19",
+      "firstName": "Okeoghene",
+      "lastName": "Goodness",
+      "fullName": "Okeoghene Goodness",
+      "email": "okeoghenegoodness7@gmail.com",
+      "phone": "+23407075819449",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "EMPRESS",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$cf86370de28407040f6ca4d2bef05f90$1eaac7f63a8353506b681a4cca32ddfd238228d5b3021d7eb62ef2258259b653d86aed054b4fb21a5471654b97fffb9b130887965a91553b9c09198ada16628b",
+      "registrationTokenHash": "1ca021036fbfff008f448804ce20cec97627d4a43b726c44082d756b554e783b",
+      "status": "pending",
+      "createdAt": "2026-12-13T08:13:54.936Z",
+      "expiresAt": 1797236034936
     }
   ]
 }
