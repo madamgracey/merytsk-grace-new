@@ -12093,6 +12093,23 @@
       "paymentId": "mt_1797197926500_468d36dee0851d06",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T21:38:47.623Z"
+    },
+    {
+      "id": "f55ef7e5-fe30-4f29-a6b4-7349dc408de2",
+      "firstName": "Ade",
+      "lastName": "Fol",
+      "fullName": "Ade Fol",
+      "email": "folorunshoolamide828@gmail.com",
+      "phone": "+23408083600396",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "olamide4",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$c2f24ecff5efe93dbec63e710b2e5a5f$931c07e616b8a2e6fed9eac78661f1f2aadc739ae02d4324af66c61bc8639f4eafb731ce505d87553223c535cef32f4d8007e7b78fe8edeca8885c14f5a45e2a",
+      "registrationTokenHash": "78a7589a1b83a87073ce4b389cff2771e0c5aeeb0426ac31393897cb95d9f97d",
+      "status": "pending",
+      "createdAt": "2026-12-13T21:46:17.030Z",
+      "expiresAt": 1797284777030
     }
   ]
 }
