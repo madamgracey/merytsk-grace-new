@@ -11352,6 +11352,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T09:48:07.800Z",
       "expiresAt": 1797241687800
+    },
+    {
+      "id": "3c87633c-6fbd-4196-804f-200d81f42d99",
+      "firstName": "Victoria",
+      "lastName": "Iyorah",
+      "fullName": "Victoria Iyorah",
+      "email": "iyorahvictoria11@gmail.com",
+      "phone": "+23408152031112",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Victoria11",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$294b165b872ba70c2eab47111ad9e8d7$4aeb614f7da0bb1f6c6de68952870ed0a2094424fac0439ffbc364e2824daed8530d99030d9b82c95da9832d4f1fd96e8ed682c964c875c4261e0556752f3a1b",
+      "registrationTokenHash": "a86f61956b93aba43fbb1546f133bd6ae2c7c893191fcfdd0e3ed359999869f9",
+      "status": "pending",
+      "createdAt": "2026-12-13T09:51:15.848Z",
+      "expiresAt": 1797241875848
     }
   ]
 }
