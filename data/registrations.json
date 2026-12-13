@@ -11373,6 +11373,23 @@
       "paymentId": "mt_1797155489272_e8d23e694e101b07",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T09:51:30.621Z"
+    },
+    {
+      "id": "347b41f1-b07c-4af2-b066-c9a99db7c0cb",
+      "firstName": "Owolwewa",
+      "lastName": "Aliah",
+      "fullName": "Owolwewa Aliah",
+      "email": "owolewaaliah@gmail.com",
+      "phone": "+23408101003823",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Lyah",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$c8fde3123f153b388f1e0c0229645f9f$095da67a69f8010cbb663ac98e55c30b322f4d20f5a504a9298f915864a399e25a32b9d65b3b7366ac3ea1d88eccbe6afdd1d105c49fd5b53e9324ca3a342860",
+      "registrationTokenHash": "a7618fcf6655a8a0e77f573f4e0b70f075eb23ea9b2357f978045a64430d411d",
+      "status": "pending",
+      "createdAt": "2026-12-13T09:55:14.049Z",
+      "expiresAt": 1797242114049
     }
   ]
 }
