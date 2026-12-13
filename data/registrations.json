@@ -11675,6 +11675,23 @@
       "paymentId": "mt_1797165310462_9223b8763b7afe3b",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T12:35:11.676Z"
+    },
+    {
+      "id": "44fc53cd-9ee8-4540-8ba7-2c0c71dc3a5c",
+      "firstName": "Onah",
+      "lastName": "Jennifer",
+      "fullName": "Onah Jennifer",
+      "email": "onahjennifer13@gmail.com",
+      "phone": "+23409068100605",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ykjennifer",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$e62788328f48b830cf6e235a71809e85$11692b95f504d68735cc1acb872fa57fbce47472afbdc339637f3ee0da6e362a6d578655d4cc2212095abbb4eb3191671b2fe6fbba124a16c9a4929321b65e3d",
+      "registrationTokenHash": "5fb329e875f24fb307386859a15cc20289570b923ab51c4344fcd298dd20de09",
+      "status": "pending",
+      "createdAt": "2026-12-13T12:57:21.901Z",
+      "expiresAt": 1797253041901
     }
   ]
 }
