@@ -10846,6 +10846,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T23:28:34.146Z",
       "activatedAt": "2026-12-12T23:29:25.461Z"
+    },
+    {
+      "id": "296cb7e3-19ac-45ff-8875-ec6737d48700",
+      "firstName": "Jejeh",
+      "lastName": "Gsvs",
+      "fullName": "Jejeh Gsvs",
+      "email": "ewatomi001@gmail.com",
+      "phone": "+23407055223366",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Yeye1",
+      "referredBy": "Ewatomi234",
+      "passwordHash": "scrypt$5d4b5ff71c845688194fc938a98743aa$f36dd3afab5b402187ead6873a3bb5f9b1a07c058348459fb39360896aecfd677049130e3f80a81a310e9b7bbd55515ba411ac269d5d55d218ddc86c6e6cf587",
+      "registrationTokenHash": "d75951c6b74bb1141c460dfa74b337bb0c7ad1c8623402f0914c5f1dd9eddcd3",
+      "status": "pending",
+      "createdAt": "2026-12-13T01:59:06.196Z",
+      "expiresAt": 1797213546196
     }
   ]
 }
