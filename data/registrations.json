@@ -11894,6 +11894,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T17:11:33.830Z",
       "activatedAt": "2026-12-13T17:14:18.398Z"
+    },
+    {
+      "id": "72d86ac4-e6c2-4923-abef-ef438b581710",
+      "firstName": "Ayomide",
+      "lastName": "SALAU",
+      "fullName": "Ayomide SALAU",
+      "email": "amirahayomide1@gmail.com",
+      "phone": "+23409063326129",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ayomhi",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$57b2219f9db9f2ff781987a4c351884c$93f0a51e21cba06b9819dc46f9af6cf796b1a577894793a46f3431c5ff8faa4414b98d977f7d977ba3bc9b047a34b5d96c1f57185d2e39361b05cf22913b4559",
+      "registrationTokenHash": "a42b46ef225e79634a2ef3badc14432264e4fb37a4b184ab11615adc4b7fad9a",
+      "status": "pending",
+      "createdAt": "2026-12-13T17:22:08.208Z",
+      "expiresAt": 1797268928208
     }
   ]
 }
