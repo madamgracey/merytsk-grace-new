@@ -11105,6 +11105,23 @@
       "paymentId": "mt_1797152292254_4e690861a53b2f74",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T08:58:13.518Z"
+    },
+    {
+      "id": "9d3def5a-4c16-4477-9853-c5002bfa9bb2",
+      "firstName": "Mary",
+      "lastName": "Taiwo",
+      "fullName": "Mary Taiwo",
+      "email": "oladosunodunayo3@gmail.com",
+      "phone": "+23408145504390",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ademary",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$84b42406cb8bc43a9d52415f59fb4d0c$0ed6c2d8135b1ae2cee98854eb5f7afcd70102b1bd2652e40edb333ec8961cd0cce40fe9df80d8d36c77bd338fc7283d13b59adc7cff3fc317d5c19b998d8ddf",
+      "registrationTokenHash": "fd1feed50ef5b035abc2f529995d8a6ee512fbcdd90c6a541a6ea60a45e5293d",
+      "status": "pending",
+      "createdAt": "2026-12-13T09:16:13.219Z",
+      "expiresAt": 1797239773219
     }
   ]
 }
