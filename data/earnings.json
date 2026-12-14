@@ -1991,10 +1991,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-14T13:11:43.934Z"
+        },
+        {
+          "id": "earn_upload_1797253860562_jzvgpnuar0",
+          "reference": "upload_2026-12-14_2",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-14T13:11:49.641Z"
         }
       ],
-      "total": 18250,
-      "updatedAt": "2026-12-14T13:11:43.934Z"
+      "total": 19340,
+      "updatedAt": "2026-12-14T13:11:49.641Z"
     },
     "mt_user_1796987669683_f3864b0e35de": {
       "transactions": [
