@@ -12982,6 +12982,29 @@
       "status": "pending",
       "createdAt": "2026-12-14T16:32:23.966Z",
       "expiresAt": 1797352343966
+    },
+    {
+      "id": "fce2e2fe-94ca-4bf4-89bb-f0c931a8105f",
+      "firstName": "Fffgj",
+      "lastName": "Gfgg",
+      "fullName": "Fffgj Gfgg",
+      "email": "fgfghj@gmail.com",
+      "phone": "+23408122255525",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Fffffg",
+      "referredBy": "",
+      "passwordHash": "scrypt$a0f2592b7f7d9d4c4562c5f91e9f2c50$b8ce9e7002d6152b6df3e8617c5249277b331527f07366cf0cee370d33138acdff8d35f526c4dd9ebc2f3557ecd9e3bd5937be4bc92c3b94ef08b26ddf4d9ef2",
+      "registrationTokenHash": "4ad82b3753cbbfa361748bc6b230b75bc0415496771ab855ff2c2225d334ecee",
+      "encryptedRegistrationToken": {
+        "iv": "3185c00ace9b2623b04ddf5d",
+        "tag": "bce79392d88d50e23a4dc9214c34cc58",
+        "data": "4b1b39ed93b5fec619cae017424ccb8c6ceeec4199a32eceb59af24652ca0ef35d01d0957f642744e16d35ce8565bac84dabbc5b1c99bd44854854abaf157c09"
+      },
+      "idempotencyKeyHash": "887cf8e57133c793c9997c29f6cab94c862cc5855866cf83e8eda179552bcf7e",
+      "status": "pending",
+      "createdAt": "2026-12-14T16:32:40.003Z",
+      "expiresAt": 1797352360003
     }
   ]
 }
