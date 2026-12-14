@@ -13333,6 +13333,29 @@
       "paymentId": "mt_1797282888021_7abe20c3b26ddb49",
       "paymentMethod": "checkout",
       "updatedAt": "2026-12-14T21:14:50.095Z"
+    },
+    {
+      "id": "65a3fdee-e225-48df-9dd3-8df5a92e1705",
+      "firstName": "Resident",
+      "lastName": "Goodluck",
+      "fullName": "Resident Goodluck",
+      "email": "residentgoodluck6@gmail.com",
+      "phone": "+23409167881369",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Goodluck",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$99d3bc459b7c3fc4acc1c72a4690e22b$81a58e194db1662b3191abff38135c34359997526457df6f2aff3a56b1f3141337b7cb4cacd5d20105be10e6d72d4c796fb3b679ec83c94f7f5dc47372c81816",
+      "registrationTokenHash": "3238710e5f26c72ff56cf055c531dbee53427da0e03f4b7699bd95320ac6abc9",
+      "encryptedRegistrationToken": {
+        "iv": "6516a82de0868ae47be14036",
+        "tag": "174d34577ee1b83bbd98f87fc9f091a1",
+        "data": "8e61bd0e3b2e57bdbf3388890683a964b2e174494bbc56d3d777fa7ab61febdddd8d16f15eaef17f1613095ab9365806ffa772c9661911e99ab4ab493fb6c147"
+      },
+      "idempotencyKeyHash": "44a995d870b31a31267e50f59b8e8d375cb0cb35d356bbbdc23006bd26072b06",
+      "status": "pending",
+      "createdAt": "2026-12-14T21:19:27.667Z",
+      "expiresAt": 1797369567667
     }
   ]
 }
