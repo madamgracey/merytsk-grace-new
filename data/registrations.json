@@ -13483,6 +13483,29 @@
       "status": "pending",
       "createdAt": "2026-12-14T22:35:17.969Z",
       "expiresAt": 1797374117969
+    },
+    {
+      "id": "747b2615-452b-4588-8348-0143a181e7b7",
+      "firstName": "Naomi",
+      "lastName": "Chisom",
+      "fullName": "Naomi Chisom",
+      "email": "naomibliss091@gmail.com",
+      "phone": "+23408153288525",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ugwu",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$664f0a5e21cb706384c533950662f618$f8fa1ed97998b0837afe00457d9c70d55f33265c0defb28b84da1891e9ee58a8df2eb6f3acddb26af183703dcc73fad7404bf22b8e4b2c64d896c4c4500d346f",
+      "registrationTokenHash": "410f2e4806057b4f165482f58b1e045240985317288b37d08543a8bf0ab5f616",
+      "encryptedRegistrationToken": {
+        "iv": "889322a00b0362056f6ddf0f",
+        "tag": "1f959f523ca36ea53064055a14dc4393",
+        "data": "24831b3f88d3e619c3b36d1c03552f3f051ce6ceb6451fe889f2aa1f2c13b051255d1ebba78a4b4b19417a1879c3a56e537e0764089fca70b93603b8885763b2"
+      },
+      "idempotencyKeyHash": "2a453e34b5bb2be6aca2ddb28e3b4731993f9dbd82a9bf35802768eabf965d0e",
+      "status": "pending",
+      "createdAt": "2026-12-14T22:36:25.725Z",
+      "expiresAt": 1797374185725
     }
   ]
 }
