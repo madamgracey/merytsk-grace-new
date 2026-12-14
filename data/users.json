@@ -1999,6 +1999,26 @@
       "referredBy": "Queen01",
       "createdAt": "2026-12-14T11:38:09.484Z",
       "activatedAt": "2026-12-14T12:19:46.075Z"
+    },
+    {
+      "id": "mt_user_1797258636895_019f66bbcfd6",
+      "firstName": "Olaiton",
+      "lastName": "Aduke",
+      "fullName": "Olaiton Aduke",
+      "name": "Olaiton Aduke",
+      "email": "roimataduke@gmail.com",
+      "phone": "+23409028269160",
+      "username": "Olaitan12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$67dc539e62112b931c2f6a5aeba5bf36$99740a852a69d70b1ba8fda401243c137649196f52e69ac4ef1829cd23cc71558e4021d918af882aa74ae4bd0bb00f35b4ca52f8d7ea75c34c7aefc693aba987",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797258604663_4bc485d20244c072",
+      "referredBy": "netife",
+      "createdAt": "2026-12-14T14:29:57.692Z",
+      "activatedAt": "2026-12-14T14:30:36.895Z"
     }
   ]
 }
