@@ -2019,6 +2019,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-14T14:29:57.692Z",
       "activatedAt": "2026-12-14T14:30:36.895Z"
+    },
+    {
+      "id": "mt_user_1797262743569_b2b4a3191694",
+      "firstName": "Akinradewo",
+      "lastName": "Eniola",
+      "fullName": "Akinradewo Eniola",
+      "name": "Akinradewo Eniola",
+      "email": "funmilayoadeyemi034@gmail.com",
+      "phone": "+23409138543130",
+      "username": "Eniola",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$b1b044681fb6107e33eda204f9436be0$bf1be0b92714776844b9517a916721b3ee9f6e255356277ed8f3fc65adb2778dc2956f27f58d386e39899f4f361208f1fb78dc41368ac8cb44332328da72444c",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797261979818_13239776cffc9aca",
+      "referredBy": "netife",
+      "createdAt": "2026-12-14T10:50:25.544Z",
+      "activatedAt": "2026-12-14T15:39:03.569Z"
     }
   ]
 }
