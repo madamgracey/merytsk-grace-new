@@ -12959,6 +12959,29 @@
       "paymentId": "mt_1797264410270_0040031c92888f5e",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T16:06:51.641Z"
+    },
+    {
+      "id": "cdecae59-675e-4771-9bb2-ecdafff1b682",
+      "firstName": "Akorede",
+      "lastName": "Stella",
+      "fullName": "Akorede Stella",
+      "email": "stellaakorede112@gmail.com",
+      "phone": "+23408100834534",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Prettymhi",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$b939154b3037c32c64dd77a5190329ff$ca62b161d28078ffb2ceeaf62abe43bafab16cf5e1b602544ad4605791bad1a294b26dd91826f9780c405dbf8fade4cbd076ca727a659c877f3752b9ebf6e36f",
+      "registrationTokenHash": "50eba27a90392e316eb809ab3870a05a5ea38a83a02e854e51a4ddb406efe23a",
+      "encryptedRegistrationToken": {
+        "iv": "def89deb53cbe2b68f42f511",
+        "tag": "e07cc207c020855b419c1b82a96bae77",
+        "data": "9dc2a88e6973be84524f09922c09db6a21b7ff5c3c23ab9259a5327093bfe953d9858ebafe658dc0c91f1a6d3854d4d5434cbe3c9366d989f9509371267329ce"
+      },
+      "idempotencyKeyHash": "388877183570fcc790b7dbaefbafd0af010c74121b81a7950b91d4ef5ff30a3d",
+      "status": "pending",
+      "createdAt": "2026-12-14T16:32:23.966Z",
+      "expiresAt": 1797352343966
     }
   ]
 }
