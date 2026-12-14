@@ -2059,6 +2059,26 @@
       "referredBy": "",
       "createdAt": "2026-12-14T16:32:40.003Z",
       "activatedAt": "2026-12-14T16:33:24.716Z"
+    },
+    {
+      "id": "mt_user_1797268719088_5df27e10552b",
+      "firstName": "Juliet",
+      "lastName": "Onwenna",
+      "fullName": "Juliet Onwenna",
+      "name": "Juliet Onwenna",
+      "email": "onwennajuliet15@gmail.com",
+      "phone": "+23408064903839",
+      "username": "Juliet",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$14a9146ab646004a58819df7b8e6e109$d7a1a2b6524e89aaf9a05288351d15bd22f7c0ff9eb78d29be7e259d1813f3685eb8ed06702ee26552843bd46eecd291d25938b0c272701e15301b0aa332511e",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797268652243_b8463903cf147158",
+      "referredBy": "Queen01",
+      "createdAt": "2026-12-14T16:01:02.264Z",
+      "activatedAt": "2026-12-14T17:18:39.088Z"
     }
   ]
 }
