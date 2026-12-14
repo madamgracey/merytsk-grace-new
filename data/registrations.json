@@ -13629,6 +13629,29 @@
       "status": "pending",
       "createdAt": "2026-12-14T23:26:39.343Z",
       "expiresAt": 1797377199343
+    },
+    {
+      "id": "22c3f245-0aaa-466f-a73a-e69f288f3289",
+      "firstName": "Fawas",
+      "lastName": "Abraham",
+      "fullName": "Fawas Abraham",
+      "email": "abrahambamidele6@gmail.com",
+      "phone": "+23409067203536",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "fascoDCI",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$a38940d43402cf9fffe4cc0c758ab730$a55d9cd15123a8901222fabb60a264ab3a7cc42fe6917d99f8dd5a9bc3eccb5f165ed3a03b41daaafe64b6624a41fc9deb1401e9690043a3034f115f565b9ee0",
+      "registrationTokenHash": "f0c0be4486913a5bb953252cf7731b06ed07f30bf3bed9e2c571bf9652066c86",
+      "encryptedRegistrationToken": {
+        "iv": "176476c275564289a72bb888",
+        "tag": "3794e6135baa786b3c8b4b203f141dd5",
+        "data": "de4711dea488b26236a532f234cb2e9ac84208af5996cf042e566e41207a3e6d551ff747b6a560aabb26090d7cfd813ae0c272725505caae7064e8ac47155b89"
+      },
+      "idempotencyKeyHash": "b8cc9f93f7fd4817ef7f87d6eb747738e5632a188f2b5dfb8e0a9a5ab1eb3acd",
+      "status": "pending",
+      "createdAt": "2026-12-14T23:34:10.875Z",
+      "expiresAt": 1797377650875
     }
   ]
 }
