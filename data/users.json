@@ -1939,6 +1939,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-13T23:49:03.301Z",
       "activatedAt": "2026-12-13T23:55:55.785Z"
+    },
+    {
+      "id": "mt_user_1797242246337_89c85561e645",
+      "firstName": "Joy",
+      "lastName": "Okpara",
+      "fullName": "Joy Okpara",
+      "name": "Joy Okpara",
+      "email": "tgod73169@gmail.com",
+      "phone": "+23409127946909",
+      "username": "joyokpara",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$b5b656e79ba7916abc5a22c9037acd04$6502895f0eab7d16332c89705585511b5ab6f337897a1250a3dd5d206d4cac63893a38ee7b253df571cf317847af04ec56d3833031474fb9afae46f97cc6d7f7",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797242153846_b58198160b039b7f",
+      "referredBy": "Queen01",
+      "createdAt": "2026-12-14T09:55:44.829Z",
+      "activatedAt": "2026-12-14T09:57:26.337Z"
     }
   ]
 }
