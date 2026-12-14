@@ -12271,6 +12271,23 @@
       "paymentId": "mt_1797231694882_663b85e4c4019612",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T07:01:36.317Z"
+    },
+    {
+      "id": "ffc43346-407b-4884-b53b-d02988b02d35",
+      "firstName": "Ashakeade",
+      "lastName": "Daniel",
+      "fullName": "Ashakeade Daniel",
+      "email": "danielibukungrace16@gmail.com",
+      "phone": "+23407026435424",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Grace123",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$2ea079d86235846f730489382aff7fa5$9d2788a4347ce5664b74e4151eb4c472d21cdbdfb00883aa9bf8d9dd50e3304ccb58bfa57a28571e66a06b04d518159a63ce20039ed658d745aaf6c8cae4a7cc",
+      "registrationTokenHash": "c200e8f3bacb7499e25716472336cfd905d370f6dac8758080c08a56026c31e4",
+      "status": "pending",
+      "createdAt": "2026-12-14T07:45:23.473Z",
+      "expiresAt": 1797320723473
     }
   ]
 }
