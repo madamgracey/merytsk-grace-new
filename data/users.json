@@ -2079,6 +2079,26 @@
       "referredBy": "Queen01",
       "createdAt": "2026-12-14T16:01:02.264Z",
       "activatedAt": "2026-12-14T17:18:39.088Z"
+    },
+    {
+      "id": "mt_user_1797274257035_e54dd160a354",
+      "firstName": "Bunmi",
+      "lastName": "Joseph",
+      "fullName": "Bunmi Joseph",
+      "name": "Bunmi Joseph",
+      "email": "josephbunmi40@gmail.com",
+      "phone": "+23408133842624",
+      "username": "lolly",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$10b36df67b8b3ac1d5dc55987da14b96$74eeb4b4a009362b97f774eeb25069405a4b90638c1114bbc66797e39704249278e25041db53aa6dd4269748e20c3603d2909aaca64f4eaf70057c2a69020b4d",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797274193234_df79e6b241f78c42",
+      "referredBy": "Queen01",
+      "createdAt": "2026-12-14T18:49:46.668Z",
+      "activatedAt": "2026-12-14T18:50:57.035Z"
     }
   ]
 }
