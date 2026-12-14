@@ -12905,6 +12905,29 @@
       "status": "pending",
       "createdAt": "2026-12-14T15:28:03.474Z",
       "expiresAt": 1797348483474
+    },
+    {
+      "id": "a210cf18-6b87-4941-b327-8d9863bd90ab",
+      "firstName": "Juliet",
+      "lastName": "Onwenna",
+      "fullName": "Juliet Onwenna",
+      "email": "onwennajuliet15@gmail.com",
+      "phone": "+23408064903839",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Juliet",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$14a9146ab646004a58819df7b8e6e109$d7a1a2b6524e89aaf9a05288351d15bd22f7c0ff9eb78d29be7e259d1813f3685eb8ed06702ee26552843bd46eecd291d25938b0c272701e15301b0aa332511e",
+      "registrationTokenHash": "18dae7bb4bf894c624148bacb939a91008e5516a835fed6df2d6a5cc17b7e2a8",
+      "encryptedRegistrationToken": {
+        "iv": "4e5a932749ca93ea89bc35c9",
+        "tag": "a175b179e2b1e5adaf93377900d16820",
+        "data": "9dab5ea27e1b574b6e6550f940b225f9b9a97c7333480f59f27b57ebb4f12fdda342d3fddd13417902e8952850a7822e014db779368d23c3661af68a8adefac2"
+      },
+      "idempotencyKeyHash": "30a60b31459d780797062e2e15099bf0f39aa30b9d169a37d716dfc517eb81c5",
+      "status": "pending",
+      "createdAt": "2026-12-14T16:01:02.264Z",
+      "expiresAt": 1797350462264
     }
   ]
 }
