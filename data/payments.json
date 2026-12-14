@@ -18684,12 +18684,13 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "b5a3cb64fad8c3dc9f0ce9a03879e37f89db4c54e0024112446e013899f0b93d",
       "activation": true,
       "createdAt": "2026-12-14T17:02:54.877Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-14T17:32:54.000Z"
+      "activationExpiresAt": "2026-12-14T17:32:54.000Z",
+      "supersededAt": "2026-12-14T17:17:33.439Z"
     },
     {
       "id": "mt_1797267948789_4ad776873f1423e1",
@@ -18720,6 +18721,36 @@
       "createdAt": "2026-12-14T17:05:50.129Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-14T17:35:50.000Z"
+    },
+    {
+      "id": "mt_1797268652243_b8463903cf147158",
+      "registrationId": "a210cf18-6b87-4941-b327-8d9863bd90ab",
+      "reference": "MVTPGC202612141817324836e93d",
+      "customerName": "Juliet Onwenna",
+      "firstName": "Juliet",
+      "lastName": "Onwenna",
+      "email": "onwennajuliet15@gmail.com",
+      "phone": "+23408064903839",
+      "username": "Juliet",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$14a9146ab646004a58819df7b8e6e109$d7a1a2b6524e89aaf9a05288351d15bd22f7c0ff9eb78d29be7e259d1813f3685eb8ed06702ee26552843bd46eecd291d25938b0c272701e15301b0aa332511e",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "3367019746",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "21dad71b35a22e827bcff44f15617924dc8f3e43ea861ac75ccdde8ab0d7f5d8",
+      "activation": true,
+      "createdAt": "2026-12-14T17:17:33.439Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-14T17:47:33.000Z"
     }
   ]
 }
