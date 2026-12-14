@@ -2341,10 +2341,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-14T11:40:14.971Z"
+        },
+        {
+          "id": "earn_upload_1797248434644_kfme2rizre",
+          "reference": "upload_2026-12-14_3",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-14T11:40:36.034Z"
         }
       ],
-      "total": 35330,
-      "updatedAt": "2026-12-14T11:40:14.971Z"
+      "total": 36420,
+      "updatedAt": "2026-12-14T11:40:36.034Z"
     },
     "mt_user_1796990779789_69365d434b1a": {
       "transactions": [
