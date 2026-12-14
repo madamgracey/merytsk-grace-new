@@ -12622,6 +12622,23 @@
       "status": "pending",
       "createdAt": "2026-12-14T11:30:30.719Z",
       "expiresAt": 1797334230719
+    },
+    {
+      "id": "0dca8eaf-1816-45f8-a50d-bf0dbe58546a",
+      "firstName": "Jghh",
+      "lastName": "Nhjhg",
+      "fullName": "Jghh Nhjhg",
+      "email": "dime4433@gmail.com",
+      "phone": "+23409076025794",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "eeesss4433",
+      "referredBy": "",
+      "passwordHash": "scrypt$ea2d2dadf2a489ca141deb7e6cbce52e$71b6a56840bc0f59db88379732eb2559a12ae86f5762c3440f9adda5fc41364005a8154cb2642b7703ccf725ac234fd50357495f0263734106d61d279c3a1cac",
+      "registrationTokenHash": "6350857fccaff34b841a5cb3a1a0fae1e2e25ba64d824b5faae3450b15685654",
+      "status": "pending",
+      "createdAt": "2026-12-14T11:32:06.790Z",
+      "expiresAt": 1797334326790
     }
   ]
 }
