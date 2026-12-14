@@ -12928,6 +12928,29 @@
       "status": "pending",
       "createdAt": "2026-12-14T16:01:02.264Z",
       "expiresAt": 1797350462264
+    },
+    {
+      "id": "5b8b5c7d-c73c-4ac3-8436-917669f37953",
+      "firstName": "Ayomide",
+      "lastName": "Amosu",
+      "fullName": "Ayomide Amosu",
+      "email": "amosuayomide@outlook.com",
+      "phone": "+23407068239131",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ayomideee",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$86b447c2c0f4d5c113cf4d30e066a137$d5dcbd2d4cf7910f0481dde58423cf8659ff128f6abafcc2814a21c7923a9ece7df2e431ef3845ea26aeed7a5b97b8b11146a509da0ad3eed8c4aa81a447f553",
+      "registrationTokenHash": "bf74b773511e5f994f8103510d3057c4619f97f11eb58594c575bbf647c2ccf2",
+      "encryptedRegistrationToken": {
+        "iv": "2c449430e2a4000274d2f138",
+        "tag": "62bfdfac1e9a9056b08712810c62c676",
+        "data": "178ddbdeb2aadb7dc28fca19c68aeb805ff1d34fd8ee1d0e5363bffffdafb43d455112d815270a2c31e45e11c4c63d8480c2d555bfd2fc2adedf40302cc45cd5"
+      },
+      "idempotencyKeyHash": "c92280e9d788bec81539394dc9d5e992fac0b9fba053f837bc743a33f2137034",
+      "status": "pending",
+      "createdAt": "2026-12-14T16:04:43.639Z",
+      "expiresAt": 1797350683639
     }
   ]
 }
