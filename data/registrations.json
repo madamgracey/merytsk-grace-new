@@ -12305,6 +12305,23 @@
       "status": "pending",
       "createdAt": "2026-12-14T08:14:37.297Z",
       "expiresAt": 1797322477297
+    },
+    {
+      "id": "eca67249-4be9-4737-acab-6258018eb807",
+      "firstName": "Habibat",
+      "lastName": "Opeyemi",
+      "fullName": "Habibat Opeyemi",
+      "email": "habibatafolayan16@gmail.com",
+      "phone": "+23409133785568",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "beebah",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$293caec53376d3c6d44041cf7b244664$16ba334416f74a64ebaec2ab8c50b624f609cf16839131f29a64bd029cce194d897f10eef01440bc04f002ba21fc40c95699852fb33d9533526e52eb04b3b6d5",
+      "registrationTokenHash": "d414951b25b55bed17eeaacac537b6504f3b10375111a7aeea8791c00d8f1160",
+      "status": "pending",
+      "createdAt": "2026-12-14T08:37:32.539Z",
+      "expiresAt": 1797323852539
     }
   ]
 }
