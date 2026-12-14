@@ -13115,6 +13115,29 @@
       "paymentId": "mt_1797273195158_cb21f044dd070358",
       "paymentMethod": "checkout",
       "updatedAt": "2026-12-14T18:33:16.094Z"
+    },
+    {
+      "id": "5ab05a51-28a4-4b0f-8dfa-193dc9dcdc60",
+      "firstName": "gift",
+      "lastName": "Henry",
+      "fullName": "gift Henry",
+      "email": "s74634340@gmail.com",
+      "phone": "+23408147373333",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "gift",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$84e916819178b36c9c330329b1f10418$14a2e86ded152f43dc43d3c588c9e11bf77da8ea3c45b3d75f3e8c69c171ea7b31c530c8454ebc32aeaf50cb0eac19b562a14c2274506ef6909492af09de7720",
+      "registrationTokenHash": "c0c370818521444bdab0388c7d03fa7f27db26131ed1e1d25caf56fad5ff94c8",
+      "encryptedRegistrationToken": {
+        "iv": "91fb49c86adf06be6955f10b",
+        "tag": "02a1013806197d5bfbaf593f33523c43",
+        "data": "31a1961765c326dbc0b4ff577f52466f05ff966e7d411e3978f976037a24add8b99e296e5255338a56435cd623b42f31ecc33090e9c462404b625172100f2e40"
+      },
+      "idempotencyKeyHash": "39a28925d5febe9999a4e197dae71813fa8b48a133f5bc9909c192255c5424bc",
+      "status": "pending",
+      "createdAt": "2026-12-14T18:43:15.435Z",
+      "expiresAt": 1797360195435
     }
   ]
 }
