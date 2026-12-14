@@ -12571,6 +12571,23 @@
       "status": "pending",
       "createdAt": "2026-12-14T11:23:14.348Z",
       "expiresAt": 1797333794348
+    },
+    {
+      "id": "bfb3c6a3-fbe8-4989-a32b-a41a07b13744",
+      "firstName": "Jane",
+      "lastName": "Samuel",
+      "fullName": "Jane Samuel",
+      "email": "js2008359@gmail.com",
+      "phone": "+23409166581225",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "jane",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$f3152b0d68edfd2948624576359c95d3$f0fc80063f8f2012f1430b69ff8573d7948e9704c6fd8b885d7a8e7a4d9a60eee7ffb46d39c563ad166c83ee84ae45c0d020689ffe079cdec46f5032e9fb9e9e",
+      "registrationTokenHash": "a68699744f004b3a42d5c12529d2117ceaafb52ed7f52e9c43d2c6bac100681a",
+      "status": "pending",
+      "createdAt": "2026-12-14T11:25:24.483Z",
+      "expiresAt": 1797333924483
     }
   ]
 }
