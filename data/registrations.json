@@ -13224,6 +13224,29 @@
       "paymentId": "mt_1797279888769_b9bf741b163f7a9f",
       "paymentMethod": "checkout",
       "updatedAt": "2026-12-14T20:24:49.885Z"
+    },
+    {
+      "id": "c10edf1d-770f-4b59-ba04-d81a4496feb6",
+      "firstName": "Francis",
+      "lastName": "Promise",
+      "fullName": "Francis Promise",
+      "email": "francispromise92@gmail.com",
+      "phone": "+23407040755966",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Francis12",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$2f85ad070f175e921a1c5377194843a9$8eb00d8db885f8735cf69091dddf786a65f0a05fb292a22905a41b05d3f8e27c7956469405cfc73d04e9e284dbc06a211c6aa983d1fa79397f6fcd3f12f65b04",
+      "registrationTokenHash": "8f422c5da252037568bcdc2abeab8962b55209121d79b4526fb577c56df6f2ec",
+      "encryptedRegistrationToken": {
+        "iv": "91744165f9876e6d3688e491",
+        "tag": "1b943ce57ee0eed6a5425f8e37f3a408",
+        "data": "d70f34d472d435ebcaf2210f32f337356a95981cade8429677c52175255b9398af402d49e7976d5b44a4e74abacacd1591bf42f86ca952266831672f5fbb76cb"
+      },
+      "idempotencyKeyHash": "8642f3707583df179cf47817969163fc397409fd77a0473a54e67f612d8140f7",
+      "status": "pending",
+      "createdAt": "2026-12-14T20:42:37.764Z",
+      "expiresAt": 1797367357764
     }
   ]
 }
