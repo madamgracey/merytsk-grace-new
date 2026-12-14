@@ -13088,6 +13088,29 @@
       "status": "pending",
       "createdAt": "2026-12-14T18:12:36.708Z",
       "expiresAt": 1797358356708
+    },
+    {
+      "id": "fce61bf5-9824-43f7-a3b8-3deb0cc3db72",
+      "firstName": "Ajayi",
+      "lastName": "Rachael",
+      "fullName": "Ajayi Rachael",
+      "email": "iyaboajayi081@gmail.com",
+      "phone": "+23409049138213",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Cheallee",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$22f85058c94c5c3156b1feb22448da44$e9b5a0642a7c44d5eca097eba714b70fae8d96ee01b740708142e117c1e579c78b038b1adb1fae87244e1e633e651248e6dae4066666f7b9c6c2afc1e3cfe43a",
+      "registrationTokenHash": "e4df9f2845e92fd71fa16ee983282584475157cc58fb84f7009f31ac5ec4c82b",
+      "encryptedRegistrationToken": {
+        "iv": "a32e13eaba5b8863efd937b8",
+        "tag": "64748e59d4d98e904c91505edd037020",
+        "data": "ae70a3981340202d2e21815d6f0ec12b649e8396fe28b867f7411d79970a0d605ee1d43f1ea2b18312fd55f3326606fdbde586f2eb5661270772693f7e967d89"
+      },
+      "idempotencyKeyHash": "c27c93ef2723373a32e5fc7a9093864a30f89d3c20a273649de4bd50cd2544fb",
+      "status": "pending",
+      "createdAt": "2026-12-14T18:32:52.599Z",
+      "expiresAt": 1797359572599
     }
   ]
 }
