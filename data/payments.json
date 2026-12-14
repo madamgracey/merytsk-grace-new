@@ -18033,6 +18033,36 @@
       "createdAt": "2026-12-14T11:13:36.388Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-14T11:43:36.000Z"
+    },
+    {
+      "id": "mt_1797246952540_c5e2f6fe7fce6e6f",
+      "registrationId": "6e4161a3-bd8d-47fc-8412-2d7ea6a4a710",
+      "reference": "mt_1797246952540_7bfd143d75",
+      "customerName": "Binta Haruna",
+      "firstName": "Binta",
+      "lastName": "Haruna",
+      "email": "harunabinta440@gmail.com",
+      "phone": "+23407061798211",
+      "username": "harunabint",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$2e23e0d570f67ad33e10e3ddaa8f989d$997a5ca3dcfe88322994858ccf3640398f2936d9156bd4132b451431d70bcb67e0bcdfaae42700bed8ffc5864057818cd45882b0116ddca7cb0b6c6b06aa4900",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0765081612",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "7b2872176ac34e0deb36af7a339a82e16cce4e82a00c7a0f7ffefbf4c08333dc",
+      "activation": true,
+      "createdAt": "2026-12-14T11:15:53.830Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-14T11:45:53.000Z"
     }
   ]
 }
