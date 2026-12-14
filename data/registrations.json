@@ -12250,6 +12250,23 @@
       "paymentId": "mt_1797217525352_0d499c07fb0bda56",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T03:05:27.258Z"
+    },
+    {
+      "id": "a84d920e-01b6-46b1-80ff-6f981140eb84",
+      "firstName": "FAVOUR",
+      "lastName": "Nifemi",
+      "fullName": "FAVOUR Nifemi",
+      "email": "nifemif64@gmail.com",
+      "phone": "+23407048736882",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "omolara1",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$6695763440343a2c6a01ab34b99775f2$1d6b23cd6f8847d5c6ce56721fdeec2455b0dbc113cb3f5e05a28867cd96e1a6257b837929541478509a3cdf46c45162adaed64d0624e5bbadb3dc7040996919",
+      "registrationTokenHash": "8b5f7e30ce9a86f80004428499799b10b4963c19ed466f6968f0c2f94af060ee",
+      "status": "pending",
+      "createdAt": "2026-12-14T07:01:22.305Z",
+      "expiresAt": 1797318082305
     }
   ]
 }
