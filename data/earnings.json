@@ -6883,10 +6883,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-14T18:55:01.316Z"
+        },
+        {
+          "id": "earn_upload_1797274611017_iiaillamai",
+          "reference": "upload_2026-12-14_4",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-14T18:56:53.567Z"
         }
       ],
-      "total": 11670,
-      "updatedAt": "2026-12-14T18:55:01.316Z"
+      "total": 12760,
+      "updatedAt": "2026-12-14T18:56:53.567Z"
     }
   }
 }
