@@ -5480,12 +5480,13 @@
       "bankName": "Paga",
       "feeKobo": 15000,
       "netKobo": 535000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "b6ece87fa601357a906295281eeb95a60c0f8841856f088cd59b2540c91a4035",
       "activation": true,
       "createdAt": "2026-12-11T11:30:05.501Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T12:00:04.000Z"
+      "activationExpiresAt": "2026-12-11T12:00:04.000Z",
+      "supersededAt": "2026-12-14T20:24:49.885Z"
     },
     {
       "id": "mt_1796988656980_73b962859a14c102",
@@ -18869,6 +18870,36 @@
       "createdAt": "2026-12-14T19:31:32.557Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-14T20:01:32.000Z"
+    },
+    {
+      "id": "mt_1797279888769_b9bf741b163f7a9f",
+      "registrationId": "1cfc26b1-097a-4ede-996e-d110db458df1",
+      "reference": "MVTPGC20261214212448e1221e84",
+      "customerName": "Rejoice Chieloka",
+      "firstName": "Rejoice",
+      "lastName": "Chieloka",
+      "email": "alumonarejoice@gmail.com",
+      "phone": "+23409079925476",
+      "username": "Lilwolf",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$b9ef6d5b8cf3a5473d39e46f6596a5a1$2fccaed643760a3ffcdd8e52be40bc500482494cb5688ae65e9b81b3dea9020fbdfa2bc1128151f171e827ff7ff40bba59377374ad8fe68018adcb5b948377c0",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "1800643774",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "ebad38a9ff64d7c952dde09759c23797b24d4045a3e1aaa0e120991178813a18",
+      "activation": true,
+      "createdAt": "2026-12-14T20:24:49.885Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-14T20:54:49.000Z"
     }
   ]
 }
