@@ -12830,6 +12830,29 @@
       "status": "pending",
       "createdAt": "2026-12-14T14:19:57.710Z",
       "expiresAt": 1797344397710
+    },
+    {
+      "id": "b5d34976-b762-4a1d-8393-50efff805eea",
+      "firstName": "Olaiton",
+      "lastName": "Aduke",
+      "fullName": "Olaiton Aduke",
+      "email": "roimataduke@gmail.com",
+      "phone": "+23409028269160",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Olaitan12",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$67dc539e62112b931c2f6a5aeba5bf36$99740a852a69d70b1ba8fda401243c137649196f52e69ac4ef1829cd23cc71558e4021d918af882aa74ae4bd0bb00f35b4ca52f8d7ea75c34c7aefc693aba987",
+      "registrationTokenHash": "e3dc6657c9dfa0914a913cf236c1c4357c32b0115de8de320b7ff509c8b18a18",
+      "encryptedRegistrationToken": {
+        "iv": "cd50e8f45f865bbc4b12bd3f",
+        "tag": "f6f292e18a8c2c2e624dcdd2a746f724",
+        "data": "3fc833d5c040d7a2d56af62f0857b477d803f285eced373b7b9e9eee4b88efb95275c59c2eeee39d969e8257f0b0c64a9205a5199e61ff78d97584fc49f1584e"
+      },
+      "idempotencyKeyHash": "e637d77236ff76545cfb857bd96a74b03bf6376b51ee21789cbf9e32c73b0e34",
+      "status": "pending",
+      "createdAt": "2026-12-14T14:29:57.692Z",
+      "expiresAt": 1797344997692
     }
   ]
 }
