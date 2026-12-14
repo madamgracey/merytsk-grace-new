@@ -1959,6 +1959,26 @@
       "referredBy": "Queen01",
       "createdAt": "2026-12-14T09:55:44.829Z",
       "activatedAt": "2026-12-14T09:57:26.337Z"
+    },
+    {
+      "id": "mt_user_1797248961704_2ed916b48202",
+      "firstName": "Mary",
+      "lastName": "Chiazam",
+      "fullName": "Mary Chiazam",
+      "name": "Mary Chiazam",
+      "email": "laura880205@gmail.com",
+      "phone": "+23408082086885",
+      "username": "Mary19",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$353baaa231f1b1caa817bf29939f82cc$292ac746f08a939d35f3b0933fc35efa5ec978a6b6badc5d4c70b63c81e5a54562082ea0bd5033f84d7c4d0654f519769fbb7d1fe4df69a43e92e2543c75d7d9",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797248895805_789de786db7d51fa",
+      "referredBy": "Queen01",
+      "createdAt": "2026-12-14T11:47:55.516Z",
+      "activatedAt": "2026-12-14T11:49:21.703Z"
     }
   ]
 }
