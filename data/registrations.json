@@ -13506,6 +13506,29 @@
       "status": "pending",
       "createdAt": "2026-12-14T22:36:25.725Z",
       "expiresAt": 1797374185725
+    },
+    {
+      "id": "21008d32-da05-489e-95a4-d5fc2c810713",
+      "firstName": "Evelyn",
+      "lastName": "Alex",
+      "fullName": "Evelyn Alex",
+      "email": "evelynalex263@gmail.co",
+      "phone": "+23407011080227",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Evelyn",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$b273b9880b96cd96f4b16fd025c1b4b9$9d42ccb3bfa2a7eb3d32eae357fe0877993e5378d5aa2288c3947ec9c22cf670b508d4c14df7314acdc4f29b428d0bd60834d59911e51a88e25ff9077686d2ef",
+      "registrationTokenHash": "81d094541a27bf2160d030190e4429bd80a39b37639c45a4e5e3d03e50d958bd",
+      "encryptedRegistrationToken": {
+        "iv": "50a2147ccc0662fdd7be8ccc",
+        "tag": "01ab307591d6eb5576a5f43a7ea63b89",
+        "data": "245242e947940a4b2f46289817a2b1597bca03379f3163a8d680f7e8be69016fc1b8fc41aa97901d1cab29094505c9566a75c112ff582a4ba29468ac62bcda53"
+      },
+      "idempotencyKeyHash": "8777625f44e230fff4be7dcb7310f3afcd83041070ddb6e3416c51b58c8f100a",
+      "status": "pending",
+      "createdAt": "2026-12-14T22:36:36.489Z",
+      "expiresAt": 1797374196489
     }
   ]
 }
