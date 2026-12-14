@@ -12365,6 +12365,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T09:55:55.278Z",
       "activatedAt": "2026-12-14T09:57:26.337Z"
+    },
+    {
+      "id": "c3ca49d9-e485-431d-bfbf-5ccb49c0cccc",
+      "firstName": "Chinenye",
+      "lastName": "Joy",
+      "fullName": "Chinenye Joy",
+      "email": "uzoamaka55@icloud.com",
+      "phone": "+23409036549847",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Okey1010",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$ff78e3f13a7441f15c186c91d2e53b4c$57ba39bd02a84457356c3dd583a49a008e07f2dad62a3611609c729247b013005360934735d617b2520bbb7b14942671feda671e8efec8ab8b213238184eed36",
+      "registrationTokenHash": "63a71215131d8377aba00b7e5ef986a40fa7fae066a73576bc5432e810cb0cb2",
+      "status": "pending",
+      "createdAt": "2026-12-14T10:36:58.666Z",
+      "expiresAt": 1797331018666
     }
   ]
 }
