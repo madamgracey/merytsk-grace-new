@@ -1979,6 +1979,26 @@
       "referredBy": "Queen01",
       "createdAt": "2026-12-14T11:47:55.516Z",
       "activatedAt": "2026-12-14T11:49:21.703Z"
+    },
+    {
+      "id": "mt_user_1797250786075_7b1a28bbbcdd",
+      "firstName": "Abimbola",
+      "lastName": "Williams",
+      "fullName": "Abimbola Williams",
+      "name": "Abimbola Williams",
+      "email": "bimopetstitches22@gmail.com",
+      "phone": "+23409072641356",
+      "username": "Abimbola11",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$91181ef307d117f458cc171e886091eb$830c283fb3e06759eb5b700d981b169239227f5ef90f8dd2685948b20b580ffb4e99060daca97dd82a0164a9e1eb59a97051d3b373d82b48b7fa650df568683e",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797249246426_1e1202d8d5c6a438",
+      "referredBy": "Queen01",
+      "createdAt": "2026-12-14T11:38:09.484Z",
+      "activatedAt": "2026-12-14T12:19:46.075Z"
     }
   ]
 }
