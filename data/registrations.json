@@ -13387,6 +13387,29 @@
       "paymentId": "mt_1797284802694_b983da8b38be882a",
       "paymentMethod": "checkout",
       "updatedAt": "2026-12-14T21:46:43.571Z"
+    },
+    {
+      "id": "43ed2f30-df72-4ec8-84ff-21a389e4afc6",
+      "firstName": "Daniel",
+      "lastName": "Sunday",
+      "fullName": "Daniel Sunday",
+      "email": "calabarsca@gmail.com",
+      "phone": "+23409075658507",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "daniel00",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$002d6e0d71488d597fb85ae7b075e5ee$8dca8b0973cb893dcbf9d91a9019bb07c6a741f5c964e82373facba864f594dd8485f1c64045735d3ad0510be39c8c6301273a9ada18a4e161d24510aca3ec44",
+      "registrationTokenHash": "b876aac2b9a2a9a02085db782ae59867b759cb5ae016dac13bb87309cdbc13f4",
+      "encryptedRegistrationToken": {
+        "iv": "521724f46c599976adc4ac05",
+        "tag": "3c939fcfb55e768859c59bb842fad65f",
+        "data": "2fd0e115195364535c806eddcd8dc015883ad72fffce4f8932624576b7aa7a4e663e3939f31dde756717448307dda8522f7713fb62d1c7bf7a6e6ea54d589171"
+      },
+      "idempotencyKeyHash": "079204f1f627a5ba36ce02c378a58c99d2b7e880982fc2e67bec0e9b9282a89c",
+      "status": "pending",
+      "createdAt": "2026-12-14T21:59:36.289Z",
+      "expiresAt": 1797371976289
     }
   ]
 }
