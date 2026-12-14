@@ -12700,6 +12700,23 @@
       "status": "pending",
       "createdAt": "2026-12-14T12:25:43.978Z",
       "expiresAt": 1797337543978
+    },
+    {
+      "id": "31a58977-7c86-4896-a5fe-bc929918629e",
+      "firstName": "Cecilia",
+      "lastName": "omali",
+      "fullName": "Cecilia omali",
+      "email": "gineprise7@gmail.com",
+      "phone": "+23407072096887",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "odama",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$e230a36fbf5bb3820e06b1b2b28196e8$5d3ba885c9d39026474d1c391a8e2101af8a11c3f6f40d931f755131f232eb5e6a38539e064772278ea1022bf16896a03777cf58c18fba8629d95b8b87157b7c",
+      "registrationTokenHash": "fb3667a7c2232c8eef5459a8954fe772126149f3ece5ab6d18f0ce484339058a",
+      "status": "pending",
+      "createdAt": "2026-12-14T12:29:30.354Z",
+      "expiresAt": 1797337770354
     }
   ]
 }
