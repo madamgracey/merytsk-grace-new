@@ -2099,6 +2099,26 @@
       "referredBy": "Queen01",
       "createdAt": "2026-12-14T18:49:46.668Z",
       "activatedAt": "2026-12-14T18:50:57.035Z"
+    },
+    {
+      "id": "mt_user_1797281176752_ad3e0077d8fb",
+      "firstName": "Francis",
+      "lastName": "Promise",
+      "fullName": "Francis Promise",
+      "name": "Francis Promise",
+      "email": "francispromise92@gmail.com",
+      "phone": "+23407040755966",
+      "username": "Francis12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$2f85ad070f175e921a1c5377194843a9$8eb00d8db885f8735cf69091dddf786a65f0a05fb292a22905a41b05d3f8e27c7956469405cfc73d04e9e284dbc06a211c6aa983d1fa79397f6fcd3f12f65b04",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797280965520_ff52654bb747564e",
+      "referredBy": "Queen01",
+      "createdAt": "2026-12-14T20:42:37.764Z",
+      "activatedAt": "2026-12-14T20:46:16.752Z"
     }
   ]
 }
