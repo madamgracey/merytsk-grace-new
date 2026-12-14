@@ -12858,6 +12858,29 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T14:30:07.270Z",
       "activatedAt": "2026-12-14T14:30:36.895Z"
+    },
+    {
+      "id": "c0b2859f-8e64-46c6-ab69-407990098a8b",
+      "firstName": "Abah",
+      "lastName": "Elizabeth",
+      "fullName": "Abah Elizabeth",
+      "email": "rebx80626@gmail.com",
+      "phone": "+23409036077617",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ene",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$05ab22212bc97175bf3bdec203f4fce2$f276003c3d1aba19c9e72360f6f9ed815130c0af5ff0ca2697a267bd42dc4b49617e815d6b1a3f7a10cc0d1c26ed8106bc92cc3d0e3fcbfeb4ce44e7600aaa48",
+      "registrationTokenHash": "eaa8797af972325b63fd31faa45aea6b5eb4b7e3087f7f1331819e76f1aeda41",
+      "encryptedRegistrationToken": {
+        "iv": "d075e8c7dc80dc2ece2cbb96",
+        "tag": "a614f055d55831c29c74901952d58598",
+        "data": "934da6cccc57e58c17e850da5faed7b29562ca54df0a82a976b58a6e8dd27fab9ec5ff4f1f8a3a043d48c3c23596d9045f525cbcd80240465982a8be0ae5b50f"
+      },
+      "idempotencyKeyHash": "6eb9a2b690e61172b0d70883297684fc93c15b7917cc1d02aa3515c14612d517",
+      "status": "pending",
+      "createdAt": "2026-12-14T14:31:38.889Z",
+      "expiresAt": 1797345098889
     }
   ]
 }
