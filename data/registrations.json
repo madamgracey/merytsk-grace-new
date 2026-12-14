@@ -12800,9 +12800,13 @@
         "data": "dc89d423aef3776acce5c4133814b315bfa83a3f7074249ef3a7c1091323aa1cd621134c83db46f02da579e8be79a36abe1782e622e604494172de13ff90ad2c"
       },
       "idempotencyKeyHash": "db9006b46726aa773c49da2bfa03e0a1fd46d2e604fe402165845de68ffd1b52",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-14T14:19:29.350Z",
-      "expiresAt": 1797344369350
+      "expiresAt": 1797344369350,
+      "selectedPackage": "trial",
+      "paymentId": "mt_1797257977179_d522cb5c7087239d",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-14T14:19:38.648Z"
     }
   ]
 }
