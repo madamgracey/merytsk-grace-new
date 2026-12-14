@@ -12428,10 +12428,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-14T10:50:25.544Z",
       "expiresAt": 1797331825544,
-      "selectedPackage": "master",
-      "paymentId": "mt_1797261971188_529b58ae3ff3fd42",
+      "selectedPackage": "director",
+      "paymentId": "mt_1797261979818_13239776cffc9aca",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-14T15:26:12.556Z"
+      "updatedAt": "2026-12-14T15:26:21.150Z"
     },
     {
       "id": "6e4161a3-bd8d-47fc-8412-2d7ea6a4a710",
