@@ -13272,9 +13272,13 @@
         "data": "7babe67d0935c3112f1745c50762d69b3f6f8d199a4d24156e4bbb24e28472cef579dc8b436ce7d790554d26f968a4ac9062a6f4e132b93d0a16dc98c14769c0"
       },
       "idempotencyKeyHash": "457732f6c314d1391a3a94d8d7a6f36e4c83009ac5b7a70974e0de18a9dae3f5",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-14T20:51:19.613Z",
-      "expiresAt": 1797367879613
+      "expiresAt": 1797367879613,
+      "selectedPackage": "creator",
+      "paymentId": "mt_1797281484288_66fac3c340bda865",
+      "paymentMethod": "checkout",
+      "updatedAt": "2026-12-14T20:51:27.981Z"
     }
   ]
 }
