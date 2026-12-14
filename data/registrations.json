@@ -12683,6 +12683,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T11:48:17.215Z",
       "activatedAt": "2026-12-14T11:49:21.703Z"
+    },
+    {
+      "id": "04016d92-b1a5-4760-b087-c6476b68fd5d",
+      "firstName": "John",
+      "lastName": "Comfort",
+      "fullName": "John Comfort",
+      "email": "ebojohn2trust@gmail.com",
+      "phone": "+23409060296355",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "johncomfor",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$a574ff2b4e97617b2eec46861c0245ef$37df7aad85112cb811d05c6bc3f049a8e5046004e6b898882842cc197b1c506eab35fc1906de1600b38f14af706145c36447e7ad6599958691c40552c2f0c661",
+      "registrationTokenHash": "9aed05707e6e9edafbecb924e4ff5358dbcf13ddf94e5e9da4a0fcbdeb46762b",
+      "status": "pending",
+      "createdAt": "2026-12-14T12:25:43.978Z",
+      "expiresAt": 1797337543978
     }
   ]
 }
