@@ -18734,7 +18734,6 @@
       "username": "Juliet",
       "country": "Nigeria",
       "countryCode": "+234",
-      "passwordHash": "scrypt$14a9146ab646004a58819df7b8e6e109$d7a1a2b6524e89aaf9a05288351d15bd22f7c0ff9eb78d29be7e259d1813f3685eb8ed06702ee26552843bd46eecd291d25938b0c272701e15301b0aa332511e",
       "packageId": "director",
       "amount": 10500,
       "amountKobo": 1050000,
@@ -18745,11 +18744,11 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "approved",
       "statusTokenHash": "21dad71b35a22e827bcff44f15617924dc8f3e43ea861ac75ccdde8ab0d7f5d8",
       "activation": true,
       "createdAt": "2026-12-14T17:17:33.439Z",
-      "processedAt": null,
+      "processedAt": "2026-12-14T17:18:39.088Z",
       "activationExpiresAt": "2026-12-14T17:47:33.000Z"
     }
   ]
