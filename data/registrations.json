@@ -12322,6 +12322,23 @@
       "status": "pending",
       "createdAt": "2026-12-14T08:37:32.539Z",
       "expiresAt": 1797323852539
+    },
+    {
+      "id": "4fddd2d0-bb2a-481d-b132-b0bc48575691",
+      "firstName": "Divine",
+      "lastName": "Favour",
+      "fullName": "Divine Favour",
+      "email": "adesuaomodasola@gmail.com",
+      "phone": "+23408104351138",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Daisy",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$294e552a381d0867f83243b5d68225a3$20791148d3a896d4541921999d606e21a009702c9bcce358941c8bbf157912ad1bb494f815dbe579784d0ee040d5b64154d3c1a0066abd12428ba934c137bebb",
+      "registrationTokenHash": "70d308abb80185bbc1b5b556e36bcb54c214559fd6a743f5bd1557af9c0846e3",
+      "status": "pending",
+      "createdAt": "2026-12-14T08:49:54.566Z",
+      "expiresAt": 1797324594566
     }
   ]
 }
