@@ -13170,6 +13170,29 @@
       "paymentMethod": "checkout",
       "updatedAt": "2026-12-14T18:49:54.195Z",
       "activatedAt": "2026-12-14T18:50:57.035Z"
+    },
+    {
+      "id": "2a97e32b-a775-4c65-8adc-d1f7300bb16a",
+      "firstName": "Gloria",
+      "lastName": "Nkiru",
+      "fullName": "Gloria Nkiru",
+      "email": "mmiriomaonyekachi@gmail.com",
+      "phone": "+23408084148623",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Gloria",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$7877a9cc9fc29ef477fa41c798b42d93$d112f3297808d3609e924a0b876ac288b57aa1a52b90a77d117fafd3b0eff3610a678cd0507a55caae6c3b9f8fc48d107725162e7a18d001dba21fb2a681a6c8",
+      "registrationTokenHash": "fc436a6555f8a91f12e2f73bd7524a5512b3570c7b070b3ec24ffdeea07bd01f",
+      "encryptedRegistrationToken": {
+        "iv": "9e9473bfea3e76f1cf17d72e",
+        "tag": "8c607006a3e136fc3001d61bff6f9528",
+        "data": "c37d2bc74154efb79ad214092b39e9938b79ab8ca00c14dc528c628a9524b7c53268ec34cdcfb1db5394b72afba9e3fae32266cbb63fece470d686359280c594"
+      },
+      "idempotencyKeyHash": "1aed53ef7a24480bc5c6a7be794e8bb7956d33d289ccd0b20d8d77e82ffea520",
+      "status": "pending",
+      "createdAt": "2026-12-14T19:31:00.766Z",
+      "expiresAt": 1797363060766
     }
   ]
 }
