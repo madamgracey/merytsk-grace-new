@@ -13437,6 +13437,29 @@
       "status": "pending",
       "createdAt": "2026-12-14T22:00:25.313Z",
       "expiresAt": 1797372025313
+    },
+    {
+      "id": "9b53c7e5-0f27-4267-8e61-14955fffebbc",
+      "firstName": "Japhet",
+      "lastName": "Enenu",
+      "fullName": "Japhet Enenu",
+      "email": "japhetenenu73@gmail.com",
+      "phone": "+23423490362763",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Queeneney",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$c69442bca09b94b97da7de60f6b1383b$baafb0691279668d145ea7d187086b4a05045abb6532ef2ad18a27bee6be2463a10d80821a4511c521b5c019da10dc1c2fcf13c19fa72c77402565fb72a3f01a",
+      "registrationTokenHash": "8fb266fb325669b1ef7c782c6afaea77a28c95d86e35cf31a806f894a6b57a11",
+      "encryptedRegistrationToken": {
+        "iv": "6a30ec23d4324924e137a7f8",
+        "tag": "5cddcac8a9a5eeeebca85b8c2c8e1688",
+        "data": "63f29ca3aec77168656f8f84aa8d762caf8bf7500c1b7d9850f2106d5cfc4c29f7e7d6ef578c03ac6325b69feea90ea6a4a4cc332fc1461e09c835dee04940f1"
+      },
+      "idempotencyKeyHash": "d9782ac9200550a4d29960a3737d306a6e84b970049c39f7bc92cccf682356fa",
+      "status": "pending",
+      "createdAt": "2026-12-14T22:33:14.528Z",
+      "expiresAt": 1797373994528
     }
   ]
 }
