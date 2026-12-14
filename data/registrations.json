@@ -12288,6 +12288,23 @@
       "status": "pending",
       "createdAt": "2026-12-14T07:45:23.473Z",
       "expiresAt": 1797320723473
+    },
+    {
+      "id": "f8bdb2ae-a8ed-4aa2-a266-f0243320a2ba",
+      "firstName": "Esther",
+      "lastName": "Mark",
+      "fullName": "Esther Mark",
+      "email": "esthermark725@gmail.com",
+      "phone": "+23408027255263",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Esther44",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$eeaaba9f88f2d6a85c1d04cdf9f43ee4$d900caaaa43b5eba1cfa21eaf745476adb106b627cd221d6a62f77f6a6afaafa1e6728ef16b38fccac06b5031588764132c4c4e1f2ee2845212a557ca1cf2c9a",
+      "registrationTokenHash": "b803b042c9bfc95ea029b8465e8171d4e41a140e268e89806fd1d8090c90150b",
+      "status": "pending",
+      "createdAt": "2026-12-14T08:14:37.297Z",
+      "expiresAt": 1797322477297
     }
   ]
 }
