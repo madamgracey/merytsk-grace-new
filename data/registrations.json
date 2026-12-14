@@ -12721,6 +12721,23 @@
       "paymentId": "mt_1797251384803_1d44421dae6ecbde",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T12:29:46.066Z"
+    },
+    {
+      "id": "5a60ca68-f089-42f9-b21d-aeef55e9fad7",
+      "firstName": "Nemcy",
+      "lastName": "Joshua",
+      "fullName": "Nemcy Joshua",
+      "email": "nemcyicon@gmail.com",
+      "phone": "+23408145821219",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "nemcy",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$c31041ccf97e81146b78bafa7000b280$6e6dd1317123967cc891341730ac7fe02e0c80c02cc05b26cac2404a506cf37970b17e90adcbaafe7edad678c60dce67592dd7e56e524a0a8c000b43b5ebb4ae",
+      "registrationTokenHash": "7e93e5ddc687cc071a55f4ad12dd05ddfc2182096d51b2385dc00ab9ee9c6414",
+      "status": "pending",
+      "createdAt": "2026-12-14T13:14:26.634Z",
+      "expiresAt": 1797340466634
     }
   ]
 }
