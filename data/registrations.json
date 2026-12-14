@@ -13138,6 +13138,29 @@
       "status": "pending",
       "createdAt": "2026-12-14T18:43:15.435Z",
       "expiresAt": 1797360195435
+    },
+    {
+      "id": "ec93dd84-95b7-40b6-accf-c68159402dea",
+      "firstName": "Bunmi",
+      "lastName": "Joseph",
+      "fullName": "Bunmi Joseph",
+      "email": "josephbunmi40@gmail.com",
+      "phone": "+23408133842624",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "lolly",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$10b36df67b8b3ac1d5dc55987da14b96$74eeb4b4a009362b97f774eeb25069405a4b90638c1114bbc66797e39704249278e25041db53aa6dd4269748e20c3603d2909aaca64f4eaf70057c2a69020b4d",
+      "registrationTokenHash": "b97df04e6c6ac367b8777ba91f3b91eb5c646103ba6b6498e303529e2a8cc0d7",
+      "encryptedRegistrationToken": {
+        "iv": "9ee095699131ea8db4b6cedb",
+        "tag": "2e939bb4f0ff51376a3ef00f15ec48b2",
+        "data": "08da83392210e3e8eae6235cc52e5d1c8807a39c849c9b08379d34187f111a1e570324d3442201003d21234295ba32f1152a02f02084c59e515a621ca70da8b8"
+      },
+      "idempotencyKeyHash": "f579219faf520ded331dbdae97938a6c1c9017ee7a2979615b8a0a00b7f0c215",
+      "status": "pending",
+      "createdAt": "2026-12-14T18:49:46.668Z",
+      "expiresAt": 1797360586668
     }
   ]
 }
