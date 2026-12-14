@@ -12166,6 +12166,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T23:49:09.819Z",
       "activatedAt": "2026-12-13T23:55:55.785Z"
+    },
+    {
+      "id": "b798a0d2-39b2-48d7-9161-a16a4f189675",
+      "firstName": "Prisca",
+      "lastName": "Godwin",
+      "fullName": "Prisca Godwin",
+      "email": "candy4sky_prisca@icloud.com",
+      "phone": "+233535103666",
+      "country": "Ghana",
+      "countryCode": "+233",
+      "username": "Candy",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$f7d61c7fb6a3ad6492d2113f21c5215e$5635bb31bd309be75f903a0d0e3ddadb39d4e7ef334ea3d603410e2ed62b65873e418efe82788b6be7a8aa8be08d4c18599fd0e22cb334fc6e3500dc44b4fbf9",
+      "registrationTokenHash": "2cda07acca5eac6063e157a32115e6428e0ae6b1e5185375fd18efa84e7007a1",
+      "status": "pending",
+      "createdAt": "2026-12-14T00:21:52.726Z",
+      "expiresAt": 1797294112726
     }
   ]
 }
