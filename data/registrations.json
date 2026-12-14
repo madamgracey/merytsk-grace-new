@@ -12742,6 +12742,23 @@
       "paymentId": "mt_1797254393983_1cc6053e8e39c9e5",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T13:19:55.586Z"
+    },
+    {
+      "id": "f289f233-dce2-40a7-b930-fa1df89474e8",
+      "firstName": "Gambo",
+      "lastName": "Bitrus",
+      "fullName": "Gambo Bitrus",
+      "email": "gambobitrus73@gmail.com",
+      "phone": "+23408027667626",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Bitrus2025",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$ec6f8af4912663ad65c7223f91ce5285$3170b039154a44e5f7a2299402c66e6bea6d30e901b074c7529aec3f001b90b93f3196e0fafa0cab1a42b95cba255b263992b5964e1101c9d2b66ba553a1418d",
+      "registrationTokenHash": "924f2eabd8e2a71ae35e68040be22a3f03bd9f35b8f26dfdae290738cc507101",
+      "status": "pending",
+      "createdAt": "2026-12-14T13:20:09.384Z",
+      "expiresAt": 1797340809384
     }
   ]
 }
