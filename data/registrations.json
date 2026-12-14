@@ -13252,6 +13252,29 @@
       "paymentMethod": "checkout",
       "updatedAt": "2026-12-14T20:42:47.495Z",
       "activatedAt": "2026-12-14T20:46:16.752Z"
+    },
+    {
+      "id": "bdf1ab6e-284a-4f8f-a800-7eaaf591b0c9",
+      "firstName": "Muhammad",
+      "lastName": "Yusuf",
+      "fullName": "Muhammad Yusuf",
+      "email": "yusuf12@gmail.com",
+      "phone": "+23408012364578",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "yusuf123",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$8f8e1a4cb0dcf5fe8b88c26ed12dece5$a478fc564ee61de393aa4b8c2d884edebe2477284e81fb3e8082e341c53933ab3163e84d78cfe846c2b3bbd5aaf76e1ddcb42fa0c8f2779541fca28a64e84b2b",
+      "registrationTokenHash": "1e21dbd366c068540b2c880c648ae8a96bbd31b9c0f2dd82376de009f69714a1",
+      "encryptedRegistrationToken": {
+        "iv": "92a072b61b24c86baac5de1e",
+        "tag": "1040834a626b21a97a53c3c828aa3142",
+        "data": "7babe67d0935c3112f1745c50762d69b3f6f8d199a4d24156e4bbb24e28472cef579dc8b436ce7d790554d26f968a4ac9062a6f4e132b93d0a16dc98c14769c0"
+      },
+      "idempotencyKeyHash": "457732f6c314d1391a3a94d8d7a6f36e4c83009ac5b7a70974e0de18a9dae3f5",
+      "status": "pending",
+      "createdAt": "2026-12-14T20:51:19.613Z",
+      "expiresAt": 1797367879613
     }
   ]
 }
