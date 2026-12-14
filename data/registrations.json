@@ -12445,6 +12445,23 @@
       "status": "pending",
       "createdAt": "2026-12-14T10:59:02.973Z",
       "expiresAt": 1797332342973
+    },
+    {
+      "id": "389313a5-5641-4581-9d62-f0acf94d2718",
+      "firstName": "Mispher",
+      "lastName": "Andrew",
+      "fullName": "Mispher Andrew",
+      "email": "mispherandrew02@gmail.com",
+      "phone": "+23407068386888",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "mispher",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$c7311b189f22a2975856cf1998d9e9b7$2cf0dc9b13f49d39faad752fa0718a2241f2aa96dcb3937d0607e4dbaeb952c375c8b9e2672723311ac2607bb608cfc85509790973da950ad3c08d425be612c5",
+      "registrationTokenHash": "e4a0d544004bab98070657c0c321073b3f2b144cde2e70cfdfb87830bdabee0d",
+      "status": "pending",
+      "createdAt": "2026-12-14T11:04:19.219Z",
+      "expiresAt": 1797332659219
     }
   ]
 }
