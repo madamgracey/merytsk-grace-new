@@ -13197,6 +13197,29 @@
       "paymentId": "mt_1797276691606_f5ffea2e1583f149",
       "paymentMethod": "checkout",
       "updatedAt": "2026-12-14T19:31:32.557Z"
+    },
+    {
+      "id": "1cfc26b1-097a-4ede-996e-d110db458df1",
+      "firstName": "Rejoice",
+      "lastName": "Chieloka",
+      "fullName": "Rejoice Chieloka",
+      "email": "alumonarejoice@gmail.com",
+      "phone": "+23409079925476",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Lilwolf",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$b9ef6d5b8cf3a5473d39e46f6596a5a1$2fccaed643760a3ffcdd8e52be40bc500482494cb5688ae65e9b81b3dea9020fbdfa2bc1128151f171e827ff7ff40bba59377374ad8fe68018adcb5b948377c0",
+      "registrationTokenHash": "b0ee325af09a2c4e4c0ce962ce742ee8b4a1dad4a86057586f68e4762ee4b2b0",
+      "encryptedRegistrationToken": {
+        "iv": "ed588b9d24f0f00683417144",
+        "tag": "b6fb8ba3ca22f5354a1e1b04e54cc1d1",
+        "data": "ad3622f402dc7234eff7d85b922c72b90e9c8129c7432d734f8531ef6356b924029b50dcefdd40e7899326b63da2fbebacc2ec41c42f0d19af13578bd17cd417"
+      },
+      "idempotencyKeyHash": "9ea6a81a06dc37b8dc37f82775cc8f89edbdeac9fb28628edf3ac2e9975caa95",
+      "status": "pending",
+      "createdAt": "2026-12-14T20:24:38.974Z",
+      "expiresAt": 1797366278974
     }
   ]
 }
