@@ -6811,10 +6811,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-14T18:52:22.860Z"
+        },
+        {
+          "id": "earn_recommendation_1797274346575_pvtino5vgc",
+          "reference": "recommendation_2026-12-14_2026-12-14-product-137-143",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-14T18:52:28.924Z"
         }
       ],
-      "total": 2100,
-      "updatedAt": "2026-12-14T18:52:22.860Z"
+      "total": 3150,
+      "updatedAt": "2026-12-14T18:52:28.924Z"
     }
   }
 }
