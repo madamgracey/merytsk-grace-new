@@ -12807,6 +12807,29 @@
       "paymentId": "mt_1797257977179_d522cb5c7087239d",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T14:19:38.648Z"
+    },
+    {
+      "id": "dfb9ffc7-8af5-49ec-b827-a323df5a7544",
+      "firstName": "Kwkwke",
+      "lastName": "Ekekekem",
+      "fullName": "Kwkwke Ekekekem",
+      "email": "oaowwkwn@gmail.com",
+      "phone": "+23408151161619",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Owosowoj",
+      "referredBy": "",
+      "passwordHash": "scrypt$91bd9482823dfc49ea0b28f34a3911c1$eca96947d0c3dda69ce3f22d72919c9e832c24db0f6420a20e312ab3aa33b2e8baee8708fa03f27eb5d969322567451d05c56006c9a96af0201f0d131de47437",
+      "registrationTokenHash": "872f7c0f8d34468e5e1ccb3003ff57150aae71e45614a0de96eaf5d676eb48d8",
+      "encryptedRegistrationToken": {
+        "iv": "4e83286bb02c1b622e40d082",
+        "tag": "76cdf8f56fb1935d5b3df5c1fa66b9eb",
+        "data": "ab2a531f51fa51414e87e1235c319589723b57a2aed5a35120ba7c2154769d9eadb77942a60a5e08af85e5a4e7763495355d232b4250f739cb4c08e5dd9818f1"
+      },
+      "idempotencyKeyHash": "9626ed9630c51323361784489be15d61bddecabd5d17b1945845a4bae6735847",
+      "status": "pending",
+      "createdAt": "2026-12-14T14:19:57.710Z",
+      "expiresAt": 1797344397710
     }
   ]
 }
