@@ -13529,6 +13529,29 @@
       "status": "pending",
       "createdAt": "2026-12-14T22:36:36.489Z",
       "expiresAt": 1797374196489
+    },
+    {
+      "id": "41cc287b-64e9-4bc3-8468-6a02e2baec40",
+      "firstName": "Joshua",
+      "lastName": "Samuel",
+      "fullName": "Joshua Samuel",
+      "email": "samueljoshua08033@gmail.com",
+      "phone": "+23409052860807",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Samuel2010",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$ea48818d151ba91ae208fdf1d2f20142$0ce6919d8c0ae11d0771dd4238e0620ba4fcb6539d35565db6778e460a5d85fe3c7c25d260c6b2953196d3735da997e27ee89065691b7e3c723cd141ff3f28c0",
+      "registrationTokenHash": "16594217f619f0540eccb941366b70baad375269a3c1ac84eca32b0f3fc5de12",
+      "encryptedRegistrationToken": {
+        "iv": "6c607389f790b62ff2a6988e",
+        "tag": "96d3cf1ca4ec3db0c8a6b25ab5e2d4ea",
+        "data": "a6a8c1b1b1dc8338a9f156f07b2cd761963e89861609e995afa79e81d629048e71169e8770b71e1dfedfae1f40267efef13bf88fc98fdf83f365b9c7d29ab2d8"
+      },
+      "idempotencyKeyHash": "dd2b314603c75eb5404244bb04d141d79fedec7485527babdc5baafd7c529865",
+      "status": "pending",
+      "createdAt": "2026-12-14T23:02:46.562Z",
+      "expiresAt": 1797375766562
     }
   ]
 }
