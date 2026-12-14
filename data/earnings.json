@@ -6661,10 +6661,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-14T23:11:58.009Z"
+        },
+        {
+          "id": "earn_upload_1797289929239_axlp04temx",
+          "reference": "upload_2026-12-15_3",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-14T23:12:10.056Z"
         }
       ],
-      "total": 15020,
-      "updatedAt": "2026-12-14T23:11:58.009Z"
+      "total": 16110,
+      "updatedAt": "2026-12-14T23:12:10.056Z"
     },
     "mt_user_1797206155785_75ccd865a9b7": {
       "transactions": [
