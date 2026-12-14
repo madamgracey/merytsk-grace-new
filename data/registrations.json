@@ -12881,6 +12881,29 @@
       "status": "pending",
       "createdAt": "2026-12-14T14:31:38.889Z",
       "expiresAt": 1797345098889
+    },
+    {
+      "id": "6ca8a1c0-ce07-4895-bbcb-b2ce2702cc80",
+      "firstName": "Stella",
+      "lastName": "Frank",
+      "fullName": "Stella Frank",
+      "email": "bisiwunmi2017@gmail.com",
+      "phone": "+23407061332861",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Stellaodo",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$712b806637e6014a0353c0a8ea6c89da$4faf6e993175bbbda4296effb969e6a1065abb4220a820b1db21fe10220575989964cdbabbe74364e6995888b6f79816b7120dd17d5f5da17c10f93955cd4ef0",
+      "registrationTokenHash": "537766e6954fe7c4a14640a5b27e2c6cdda07815f3dd3152d509468ecccbc8c9",
+      "encryptedRegistrationToken": {
+        "iv": "6b9fbee2a48c0f976ef9b3d0",
+        "tag": "04ce65ec3745609da496834e75fba4cb",
+        "data": "225fd609d853757baa0dbf4e81577e50af82afe3e34ad7dfff398c86505e4347abc6e43fec3e0922c89a264b454b11dd4df779c5e373a8ae970ae6dcb9923778"
+      },
+      "idempotencyKeyHash": "0cef85b906b8e6fde5c28266496c24d4f6a45ca523d3e135aecec86461e8f1de",
+      "status": "pending",
+      "createdAt": "2026-12-14T15:28:03.474Z",
+      "expiresAt": 1797348483474
     }
   ]
 }
