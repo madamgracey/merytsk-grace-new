@@ -13306,6 +13306,29 @@
       "paymentId": "mt_1797281542690_2a6edbf6b647e89d",
       "paymentMethod": "checkout",
       "updatedAt": "2026-12-14T20:52:23.775Z"
+    },
+    {
+      "id": "1f548d43-fe93-4ad4-be3a-0778cc92419a",
+      "firstName": "Chigeamezu",
+      "lastName": "Divine",
+      "fullName": "Chigeamezu Divine",
+      "email": "chigeamezuukachukwu83@gmail.com",
+      "phone": "+23409066411379",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ukachukwu",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$8ad81e77363f1f0729ae10e71cb869e4$e62ab2735fa59b2db6e81407aac9f7a4c201925ab1a93f4356d03d624ce85bfc8fbf150195988bd5fbcf1584a74eb628d9334a078fae7c6e79ef8acbe460ca51",
+      "registrationTokenHash": "cb6184b886c5be5a784386f23b5c723089e7869699e26d7f9c449771b34f0ae9",
+      "encryptedRegistrationToken": {
+        "iv": "8113d734d0c6c059a5dc7d0d",
+        "tag": "65b9b01f97f4e3d7ebfea20281b0afd6",
+        "data": "ed4e048e96625c58480b1bd8be4e10aada7eed06c8a0e0fd028170a5257aea36bf49170a9c91567b0391b2b600245e3b4ee99fe3e227f0dc2c20cc2fe56eef00"
+      },
+      "idempotencyKeyHash": "fc3b797c633a48b58925f028ceacf58fe071f76276c50165e81de63465c87a93",
+      "status": "pending",
+      "createdAt": "2026-12-14T21:14:24.056Z",
+      "expiresAt": 1797369264056
     }
   ]
 }
