@@ -13414,6 +13414,29 @@
       "paymentId": "mt_1797285605999_80cdcc4348b8a632",
       "paymentMethod": "checkout",
       "updatedAt": "2026-12-14T22:00:07.139Z"
+    },
+    {
+      "id": "3db57c62-735a-42f1-9366-2b8db77e5af6",
+      "firstName": "Chisom",
+      "lastName": "Mary",
+      "fullName": "Chisom Mary",
+      "email": "mgbonshichisommary@gmail.com",
+      "phone": "+23409067315552",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Marychisom",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$d25788716f7512fd48362f4fde954365$2f550afb605250a2b0e0f612ede5ff197f1ba460878786f54223ef5ff432e3b9b14221f23eeeace937ee375ad359ee7c39da85a4e3cf613f87ce3b5af217c2d3",
+      "registrationTokenHash": "91a8b85b057604617d86c30ca5e80e07131c07e9656a712406a829c9c1f510fc",
+      "encryptedRegistrationToken": {
+        "iv": "278a2beca03bcdc5b7c53b56",
+        "tag": "f35ba69e1be21e6d0b4a5059ba2886c6",
+        "data": "5f897fac7f26bebcf7ec32a6aee857db1585629fc7a190e7949420c629babe58e54376b1cd7b0005bd28899b9ef736f7ffacd72bd76a4921b5df4b28f44ddbe8"
+      },
+      "idempotencyKeyHash": "ca703b70cebfbf644431300e87719c2eabf66e143001b5dfd51f60c36ce1e964",
+      "status": "pending",
+      "createdAt": "2026-12-14T22:00:25.313Z",
+      "expiresAt": 1797372025313
     }
   ]
 }
