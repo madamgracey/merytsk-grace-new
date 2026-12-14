@@ -12554,6 +12554,23 @@
       "paymentId": "mt_1797247306148_908cb4a5f9492ad3",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T11:21:47.421Z"
+    },
+    {
+      "id": "cb9e37a0-0725-4a8a-abb7-a9116a082072",
+      "firstName": "Adesayo",
+      "lastName": "Barakat",
+      "fullName": "Adesayo Barakat",
+      "email": "adesayobarakat@gmail.com",
+      "phone": "+23409012374477",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Adeola1",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$9fbaa5f647cb17e6815c6fa6d57a69c8$e26c6ffcf2928efeaa1412ba4d0492e726b6b561079199e7ca5432aa5c2f47f053f80d230e139c3dcee62623cc274e0eece4aafd8cba01278292e34ed7c77935",
+      "registrationTokenHash": "84b3b1ef619ce06f0eec64fb961396f87d675190d6146486a40db52496eeee89",
+      "status": "pending",
+      "createdAt": "2026-12-14T11:23:14.348Z",
+      "expiresAt": 1797333794348
     }
   ]
 }
