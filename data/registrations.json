@@ -12225,6 +12225,23 @@
       "paymentId": "mt_1797208783156_c793623794af6e05",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T00:39:44.421Z"
+    },
+    {
+      "id": "f3f00de8-ed36-4b02-8153-88183d60fcdd",
+      "firstName": "Jimoh",
+      "lastName": "Maryam",
+      "fullName": "Jimoh Maryam",
+      "email": "jimohmaryam2004@gmail.com",
+      "phone": "+23408127795286",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Temi",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$b52e770e1eef08b2f7ab4c5013604f42$e720f30ea112ea895a621e9009b57842f43f2e9f35bab7f69ebf07b417eba463a1a82fb6451cefba4329e95a49e70edd5de2ffdfa01c196b01394e9e0afdfbf4",
+      "registrationTokenHash": "d8b0990dcc8c1cf23acd6eb8101e04dde248cd0706d471a03951b829f851cb70",
+      "status": "pending",
+      "createdAt": "2026-12-14T03:04:40.288Z",
+      "expiresAt": 1797303880288
     }
   ]
 }
