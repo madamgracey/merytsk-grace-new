@@ -12403,10 +12403,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-14T10:47:02.823Z",
       "expiresAt": 1797331622823,
-      "selectedPackage": "creator",
-      "paymentId": "mt_1797245228251_4220c42cbea3de90",
+      "selectedPackage": "master",
+      "paymentId": "mt_1797245395894_008d1cbb1063cb14",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-14T10:47:09.408Z"
+      "updatedAt": "2026-12-14T10:49:57.087Z"
     }
   ]
 }
