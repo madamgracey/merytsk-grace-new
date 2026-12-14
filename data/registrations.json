@@ -12605,6 +12605,23 @@
       "status": "pending",
       "createdAt": "2026-12-14T11:27:42.359Z",
       "expiresAt": 1797334062359
+    },
+    {
+      "id": "5a65a15b-0048-463e-8ead-af55e738250d",
+      "firstName": "Jghh",
+      "lastName": "Nhjhg",
+      "fullName": "Jghh Nhjhg",
+      "email": "iuy@gmail.com",
+      "phone": "+23409012350869",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "oiiijhhh",
+      "referredBy": "",
+      "passwordHash": "scrypt$f0f33c10feeb15caa4503f3d0a49f436$fa252826d7eaebe67140df73cb68ccc2934b38b30a051a8eb3ddf31a46dd85f1f17d5c32cf38ea7de1ce99531e0e7917ebf8f125688a668a8ae83e371651e726",
+      "registrationTokenHash": "082d96fb35d119f39c755deeee5a24f5dbc49c02436a89ec76310f48644b2037",
+      "status": "pending",
+      "createdAt": "2026-12-14T11:30:30.719Z",
+      "expiresAt": 1797334230719
     }
   ]
 }
