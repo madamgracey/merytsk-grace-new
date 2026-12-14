@@ -13010,6 +13010,29 @@
       "paymentMethod": "checkout",
       "updatedAt": "2026-12-14T16:32:48.558Z",
       "activatedAt": "2026-12-14T16:33:24.716Z"
+    },
+    {
+      "id": "19d235e8-ebfd-414d-86d9-9b5294ddd661",
+      "firstName": "Victoria",
+      "lastName": "Angel",
+      "fullName": "Victoria Angel",
+      "email": "ovwighoangel515@gmail.com",
+      "phone": "+23409018427342",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Angel",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$ac20fc4ac8b258f9fd8c542a670bbc9f$89de3391715ae7542d019f1b862ac3108048c9762b79a69c87ad5ad5336e021d5e07afd11dcb35de26208631adad147beadc6be5094655d868d69d3b64e9567c",
+      "registrationTokenHash": "1cda85d5d0bfa8531dd9f7cbaf7b5849f593ab6341c0ac527fd45c0a4dca5f99",
+      "encryptedRegistrationToken": {
+        "iv": "be05985219ba54c2525e323e",
+        "tag": "edfbf317466ab7054781848c79915be6",
+        "data": "8c2024c7651ce0db837e8d9fe341d4bde12fddace82fa37195b4bdd28a09cf58a04fa0873a5140a7b4c6b0a85e4801cad3a2798863508fc7f04b8fec340ad12d"
+      },
+      "idempotencyKeyHash": "a2417fadc255cdabaa201a13e5d8884c2ab8a032cc6134de196e6e6a562c34df",
+      "status": "pending",
+      "createdAt": "2026-12-14T16:39:51.795Z",
+      "expiresAt": 1797352791795
     }
   ]
 }
