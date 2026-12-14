@@ -12479,6 +12479,23 @@
       "status": "pending",
       "createdAt": "2026-12-14T11:04:39.667Z",
       "expiresAt": 1797332679667
+    },
+    {
+      "id": "8994b025-8edc-456f-b6d1-abf496e68bd2",
+      "firstName": "Joan",
+      "lastName": "Cletus",
+      "fullName": "Joan Cletus",
+      "email": "joancletus94@gmail.com",
+      "phone": "+23407055544924",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Baby22",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$859fab64e3b5d2cfc7b9fbda1d3acb1c$482036630f4e3fac1a05132236fd49f85ca16b702dfffa7e7311a465eb7e0bd6c75f76a3b471faebec807e71c24c7b43791f34bc11a12f1409bb5ca668e15cb9",
+      "registrationTokenHash": "2c090f62f37d5ddf72333de848a5bb82712d2b5ba838a42c41c56e6d23953d8d",
+      "status": "pending",
+      "createdAt": "2026-12-14T11:06:58.566Z",
+      "expiresAt": 1797332818566
     }
   ]
 }
