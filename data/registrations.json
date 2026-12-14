@@ -12588,6 +12588,23 @@
       "status": "pending",
       "createdAt": "2026-12-14T11:25:24.483Z",
       "expiresAt": 1797333924483
+    },
+    {
+      "id": "4af24449-f7f4-4d98-851c-375913458417",
+      "firstName": "Kakwwk",
+      "lastName": "Kwkekem",
+      "fullName": "Kakwwk Kwkekem",
+      "email": "iwosi@gmail.com",
+      "phone": "+23408126161919",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Memekwkeme",
+      "referredBy": "",
+      "passwordHash": "scrypt$bd5e1ed8bf927ae44b0a3f4d4bbc6c37$0fdc87623fbda641c652ec339d59d5d5b2bb73b47e32b02b7680d1fae2f38cbfd531069455c1c55b58279c8a086cd9fcffdc897f3877590c863f7bce10c286ae",
+      "registrationTokenHash": "05ca273c104e306df32ef9d98520f77972fd2316380823df9f0265451b83d474",
+      "status": "pending",
+      "createdAt": "2026-12-14T11:27:42.359Z",
+      "expiresAt": 1797334062359
     }
   ]
 }
