@@ -13552,6 +13552,29 @@
       "status": "pending",
       "createdAt": "2026-12-14T23:02:46.562Z",
       "expiresAt": 1797375766562
+    },
+    {
+      "id": "7e773dc2-003e-4513-b297-035b1be76bfe",
+      "firstName": "David",
+      "lastName": "Sunday",
+      "fullName": "David Sunday",
+      "email": "davidocheme456@gmail.com",
+      "phone": "+23407070955465",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Davis456",
+      "referredBy": "",
+      "passwordHash": "scrypt$b6395e720e2023312a7d7546215aa186$be9b1343fefb1687b227a6ad215172345eb10fce03b8b58b30f86e3cabad560a727fd328a63b70f9f2133d0e2160419bca0192a83cecd1bb4a874bc6d2b496cd",
+      "registrationTokenHash": "235c7f8441a8b4ac77eb9fa24bace1c1e2b1f656ccdfcb1b6ba62ad368fcf3fd",
+      "encryptedRegistrationToken": {
+        "iv": "cea7e86b69e454008e9357b2",
+        "tag": "84fd2e9b9d03466f4a5751ac5d37c0fe",
+        "data": "3414d64303cb6aaf68c9cf285e3c9e2da408305e1f30432f58b02d75860cedf5b9981db8c8fbb580055f72733cc12727776e40b70f92f4223507c2ce6c6a01b1"
+      },
+      "idempotencyKeyHash": "f387973e59b2d9c5b1e79bef57f64f1bf1ff69e4444e04170ffef40b5d875d30",
+      "status": "pending",
+      "createdAt": "2026-12-14T23:03:59.872Z",
+      "expiresAt": 1797375839872
     }
   ]
 }
