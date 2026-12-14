@@ -12929,9 +12929,9 @@
       "createdAt": "2026-12-14T16:01:02.264Z",
       "expiresAt": 1797350462264,
       "selectedPackage": "director",
-      "paymentId": "mt_1797264456966_6d4649c05bd335d8",
-      "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-14T16:07:38.102Z"
+      "paymentId": "mt_1797267537803_292a5dc6e105b16c",
+      "paymentMethod": "checkout",
+      "updatedAt": "2026-12-14T16:59:08.635Z"
     },
     {
       "id": "5b8b5c7d-c73c-4ac3-8436-917669f37953",
