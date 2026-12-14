@@ -13279,6 +13279,29 @@
       "paymentId": "mt_1797281484288_66fac3c340bda865",
       "paymentMethod": "checkout",
       "updatedAt": "2026-12-14T20:51:27.981Z"
+    },
+    {
+      "id": "7980e851-ff25-47e0-ae56-1466de0432e6",
+      "firstName": "Blessing",
+      "lastName": "Igbeb",
+      "fullName": "Blessing Igbeb",
+      "email": "blessing234@gmail.com",
+      "phone": "+23408145836442",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Blessing",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$f5a8d889aa51056265ba6fd55370a6ba$af7adb4d2dcca751537ec8d9941737b02fdc050ebc1afe21b4c92bbecf1f57bc5b0a805bf8300ddfef2b81e774784e4bb053fb283a75399865d8b2b766b48999",
+      "registrationTokenHash": "d7459fd14bcf56744c3be3cadacda397cf167a4e2d5333f9163cc986e783be2a",
+      "encryptedRegistrationToken": {
+        "iv": "1db10bce17bef1f6b0c1b204",
+        "tag": "bddb4b8770ad9e1751dd92cfe4d53806",
+        "data": "b7fd000046bf57b843d822ff599d1b4523e6f22382eeb45ac8d09c05b1932c99da94d579f2acfbf089934821efb1993f9a9752817443df086ab161a7affc4a38"
+      },
+      "idempotencyKeyHash": "e79fe829d5a1bbb94ec8dc0ea40f631b3cb3f1f2d3240b81788f05d9bed657ab",
+      "status": "pending",
+      "createdAt": "2026-12-14T20:52:15.126Z",
+      "expiresAt": 1797367935126
     }
   ]
 }
