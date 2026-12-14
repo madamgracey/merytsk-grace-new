@@ -6491,10 +6491,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-14T12:24:20.138Z"
+        },
+        {
+          "id": "earn_recommendation_1797251061240_fwm62pcxfl",
+          "reference": "recommendation_2026-12-14_2026-12-14-product-26-20",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-14T12:24:23.230Z"
         }
       ],
-      "total": 5250,
-      "updatedAt": "2026-12-14T12:24:20.138Z"
+      "total": 6300,
+      "updatedAt": "2026-12-14T12:24:23.230Z"
     }
   }
 }
