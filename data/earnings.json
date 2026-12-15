@@ -8041,10 +8041,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-15T12:07:35.726Z"
+        },
+        {
+          "id": "earn_recommendation_1797336457957_y907jq1vhb",
+          "reference": "recommendation_2026-12-15_2026-12-15-product-166-52",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-15T12:07:38.170Z"
         }
       ],
-      "total": 1090,
-      "updatedAt": "2026-12-15T12:07:35.726Z"
+      "total": 2140,
+      "updatedAt": "2026-12-15T12:07:38.170Z"
     }
   }
 }
