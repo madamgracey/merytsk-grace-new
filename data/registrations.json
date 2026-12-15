@@ -13788,6 +13788,29 @@
       "status": "pending",
       "createdAt": "2026-12-15T06:25:38.547Z",
       "expiresAt": 1797402338547
+    },
+    {
+      "id": "b45f5b4f-1ecf-455c-9d7c-0f4846186b3e",
+      "firstName": "Kjjggg",
+      "lastName": "Kkkjh",
+      "fullName": "Kjjggg Kkkjh",
+      "email": "kyass@gmail.com",
+      "phone": "+23409085666665",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Kkkkk",
+      "referredBy": "",
+      "passwordHash": "scrypt$b125d9d3d2814671ab8093ad87438183$e857852ec5ea027a55ec7d2b9fc97e196e4feaa3b42566378ac01d67550fcdd1a2a748671216dce939c26b196e53e6a95a0e71d653b8b601eac8d5fda0e5ae05",
+      "registrationTokenHash": "cf7e038f117ea4754b117ef605aa322e40bc31fcdb9f377b89cc5db5b6261c88",
+      "encryptedRegistrationToken": {
+        "iv": "acef3fa2503a365d88ccf8e8",
+        "tag": "3aa01bc93340fe7fa88e9b0af75609af",
+        "data": "e563b5b090bb895425f45cbe8e358d318d9800e33807963aab25685905b2a07a76604753b46fc4d9349f11830163a2c8cc16f1acfa1884c3449ac8f18361bdb7"
+      },
+      "idempotencyKeyHash": "c9fa88c927d9b583e30431e72799b5dc4ee74961cf946193d7c62243377baa26",
+      "status": "pending",
+      "createdAt": "2026-12-15T07:25:19.523Z",
+      "expiresAt": 1797405919523
     }
   ]
 }
