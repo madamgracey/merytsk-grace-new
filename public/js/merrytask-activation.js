@@ -225,10 +225,7 @@ pollTimer=null;
 }
 }
 
-/* DASHBOARD ACTIVATION SYNCHRONIZATION
-   Do not call C.saveActivation() here.
-   That function dispatches account-updated and causes
-   another activation refresh. */
+/* DASHBOARD ACTIVATION SYNCHRONIZATION */
 
 function syncDashboardActivation(active){
 const C=window.MerrytaskDashboardCoreV1;
@@ -600,15 +597,13 @@ account.status==="active"||
 account.status==="activated";
 
 if(accountIsActive){
-
 markActivated(account);
 return;
 }
 
-/* Preserve a previously verified activation. */
+/* Preserve a previously confirmed activation. */
 
 if(localState.activated===true){
-
 syncDashboardActivation(true);
 showNormalDashboardContent();
 return;
@@ -622,7 +617,17 @@ const result=await restoreActivationFromBackend();
 
 if(result.status==="active")return;
 
-if(result.status==="error"||result.status==="unauthorized"){
+if(result.status==="inactive"){
+syncDashboardActivation(false);
+}
+
+/* Do not hide the activation page on session or network failure. */
+
+if(
+result.status==="error"||
+result.status==="unauthorized"||
+result.status==="no-session"
+){
 
 if(getActivation().activated===true){
 syncDashboardActivation(true);
@@ -630,18 +635,14 @@ showNormalDashboardContent();
 return;
 }
 
-root.hidden=true;
-notifyGate(false);
-return;
+syncDashboardActivation(false);
+}
 }
 
-if(result.status==="no-session"){
-root.hidden=true;
-notifyGate(false);
-return;
-}
-
-}
+/*
+ * No confirmed activation exists.
+ * Always display package selection or pending payment details.
+ */
 
 const state=getActivation();
 
