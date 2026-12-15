@@ -11324,12 +11324,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "0a854381df1bcafa20effeb9936d60a14925561eab1ccdd36d9803368255514e",
       "activation": true,
       "createdAt": "2026-12-11T18:34:22.835Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T19:04:22.000Z"
+      "activationExpiresAt": "2026-12-11T19:04:22.000Z",
+      "supersededAt": "2026-12-15T02:30:26.454Z"
     },
     {
       "id": "mt_1797014094552_9703ae84266b43e8",
@@ -19391,6 +19392,36 @@
       "createdAt": "2026-12-14T23:35:03.224Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-15T00:05:03.000Z"
+    },
+    {
+      "id": "mt_1797301825496_1dce1e82fb6bbf74",
+      "registrationId": "0b36e5d7-6731-42ba-b02d-b81277c2757e",
+      "reference": "MVTPGC20261215033025ef377cd3",
+      "customerName": "AMAH CHIBUZOR",
+      "firstName": "AMAH",
+      "lastName": "CHIBUZOR",
+      "email": "amahchibuzor38@gmail.com",
+      "phone": "+23408126009346",
+      "username": "Kingtoking",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$b1a4ad001ebc2af58cfa59315e78895c$c1599e00c6220d3ed1e4e127eda5909248fdae3f462546d484213ef58923b793763f7094b9c9e4131147f461fbd47b2e320a8739f2c76e0b23ac5e7a3a9436f0",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "0322346679",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "f2cffaa5a76c7198d11bcf504a4dda7882349671065f36266ade826b3a6463d7",
+      "activation": true,
+      "createdAt": "2026-12-15T02:30:26.454Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-15T03:00:26.000Z"
     }
   ]
 }
