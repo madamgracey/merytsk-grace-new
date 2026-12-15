@@ -2179,6 +2179,26 @@
       "referredBy": "",
       "createdAt": "2026-12-15T11:18:58.283Z",
       "activatedAt": "2026-12-15T11:19:40.103Z"
+    },
+    {
+      "id": "mt_user_1797336618081_a5857c5e7197",
+      "firstName": "Fioffof",
+      "lastName": "Idfii",
+      "fullName": "Fioffof Idfii",
+      "name": "Fioffof Idfii",
+      "email": "lcdiux@gmail.com",
+      "phone": "+23409057767683",
+      "username": "Lckckcici",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9cda1d06141687af991c2a2533d6fadd$813153bbfa8064a87f42fbf310a94256d5052b00a964ca21ee374b6db08bc6d22237385efa07a1fdb8a52873e20a2e0a5d521e657c8da2acbde954dd5c579c2a",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797336550299_00d08d47af070827",
+      "referredBy": "kekekekek",
+      "createdAt": "2026-12-15T12:09:10.299Z",
+      "activatedAt": "2026-12-15T12:10:18.081Z"
     }
   ]
 }
