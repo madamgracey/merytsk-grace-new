@@ -34,6 +34,7 @@ let verifying=false;
 let pollTimer=null;
 let feesLoaded=false;
 let backendCheckPromise=null;
+let gateRefreshPromise=null;
 let activePaymentMethod=null;
 
 function readJSON(key){
@@ -224,23 +225,18 @@ pollTimer=null;
 }
 }
 
-/* SYNCHRONIZE DASHBOARD ACTIVATION STATE */
+/* DASHBOARD ACTIVATION SYNCHRONIZATION
+   Do not call C.saveActivation() here.
+   That function dispatches account-updated and causes
+   another activation refresh. */
 
-function syncDashboardActivation(active,user){
+function syncDashboardActivation(active){
 const C=window.MerrytaskDashboardCoreV1;
 
 if(!C)return;
 
 C.activationState=active?"active":"inactive";
 C.activationVerified=true;
-
-if(active&&typeof C.saveActivation==="function"&&user){
-try{
-C.saveActivation(user);
-}catch(error){
-console.error("Merrytask dashboard activation sync error:",error);
-}
-}
 }
 
 /* LOAD ADMIN SETTINGS */
@@ -493,7 +489,7 @@ if(item)selectedPackage=item;
 pending=false;
 stopPolling();
 
-syncDashboardActivation(true,user);
+syncDashboardActivation(true);
 showNormalDashboardContent();
 
 return restored;
@@ -554,10 +550,6 @@ activatedAt:restored.activatedAt
 }
 }));
 
-window.dispatchEvent(new CustomEvent("merrytask:account-updated",{
-detail:account
-}));
-
 return {status:"active",user};
 }
 
@@ -569,7 +561,7 @@ previous.status="pending";
 saveActivation(previous);
 
 localStorage.removeItem(ACTIVE_PACKAGE_KEY);
-syncDashboardActivation(false,user);
+syncDashboardActivation(false);
 
 return {status:"inactive",user};
 
@@ -587,7 +579,7 @@ return backendCheckPromise;
 
 /* REFRESH ACTIVATION GATE */
 
-async function refreshGate(){
+async function performRefreshGate(){
 const email=getEmail();
 
 if(!email){
@@ -602,35 +594,22 @@ return;
 const account=getAccount();
 const localState=getActivation();
 
-/*
- * Login only succeeds for active backend users.
- * A backend-authenticated active account can therefore
- * restore activation immediately without another request.
- */
-
 const accountIsActive=
 account.activated===true||
-account.status==="active";
+account.status==="active"||
+account.status==="activated";
 
 if(accountIsActive){
 
-const restored=markActivated(account);
-
-if(!localState.activated){
-saveActivation(restored);
-}
-
+markActivated(account);
 return;
 }
 
-/*
- * A previously confirmed activation remains valid locally.
- * Do not downgrade it because a request fails or times out.
- */
+/* Preserve a previously verified activation. */
 
 if(localState.activated===true){
 
-syncDashboardActivation(true,account);
+syncDashboardActivation(true);
 showNormalDashboardContent();
 return;
 }
@@ -645,19 +624,18 @@ if(result.status==="active")return;
 
 if(result.status==="error"||result.status==="unauthorized"){
 
-/* Do not convert a backend/network failure into inactivity. */
-
 if(getActivation().activated===true){
-syncDashboardActivation(true,getAccount());
+syncDashboardActivation(true);
 showNormalDashboardContent();
 return;
 }
 
+root.hidden=true;
+notifyGate(false);
+return;
 }
 
-/* Only a valid backend response showing inactive reaches here. */
-
-if(result.status!=="inactive"){
+if(result.status==="no-session"){
 root.hidden=true;
 notifyGate(false);
 return;
@@ -667,7 +645,7 @@ return;
 
 const state=getActivation();
 
-syncDashboardActivation(false,account);
+syncDashboardActivation(false);
 showActivationContent();
 
 if(state.packageId){
@@ -681,6 +659,18 @@ showPackages();
 }else{
 showPackages();
 }
+}
+
+/* SINGLE-FLIGHT GATE REFRESH */
+
+function refreshGate(){
+if(gateRefreshPromise)return gateRefreshPromise;
+
+gateRefreshPromise=performRefreshGate().finally(()=>{
+gateRefreshPromise=null;
+});
+
+return gateRefreshPromise;
 }
 
 /* CREATE PAYMENT */
@@ -961,7 +951,7 @@ state.status="activated";
 if(!saveActivation(state))return false;
 
 syncEarnPackage(state);
-syncDashboardActivation(true,updated);
+syncDashboardActivation(true);
 stopPolling();
 
 pending=false;
@@ -1105,7 +1095,7 @@ verifyPayment();
 "merrytask:signup",
 "merrytask:signup-saved"
 ].forEach(name=>{
-window.addEventListener(name,()=>refreshGate());
+window.addEventListener(name,refreshGate);
 });
 
 window.addEventListener("hashchange",refreshGate);
@@ -1132,9 +1122,13 @@ verify:verifyPayment,
 refreshFees:loadActivationFees,
 isActivated:()=>getActivation().activated===true||
 getAccount().activated===true||
-getAccount().status==="active",
-isLocked:()=>!!getEmail()&&!getActivation().activated&&
-getAccount().activated!==true&&getAccount().status!=="active",
+getAccount().status==="active"||
+getAccount().status==="activated",
+isLocked:()=>!!getEmail()&&
+!getActivation().activated&&
+getAccount().activated!==true&&
+getAccount().status!=="active"&&
+getAccount().status!=="activated",
 getStatus:getActivation,
 getPackages:()=>PACKAGES,
 applyVerifiedActivation:applyApprovedPayment,
