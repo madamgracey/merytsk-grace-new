@@ -2239,6 +2239,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-15T13:38:16.972Z",
       "activatedAt": "2026-12-15T13:45:19.451Z"
+    },
+    {
+      "id": "mt_user_1797342511383_14e9c6be5167",
+      "firstName": "Lakskskw",
+      "lastName": "Ksksksnejs",
+      "fullName": "Lakskskw Ksksksnejs",
+      "name": "Lakskskw Ksksksnejs",
+      "email": "ksksksk@gmail.com",
+      "phone": "+23409013454494",
+      "username": "Kekwkekeek",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$11a48be25c07beb3c0122007c5068706$3fa699a6bdabb520c82e81513b95cbd2b386f95a9b192d5b237b70ba405cbe233194eb53d1aeda95b42301925ee24f64092e593c8ce465356fb7f06a5f1d6d0c",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797342461612_52b97eb44453b8cd",
+      "referredBy": "",
+      "createdAt": "2026-12-15T13:47:41.612Z",
+      "activatedAt": "2026-12-15T13:48:31.383Z"
     }
   ]
 }
