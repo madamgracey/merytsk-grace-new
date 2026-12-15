@@ -13656,6 +13656,29 @@
       "paymentId": "mt_1797291302207_a87f8a2edfee5fec",
       "paymentMethod": "checkout",
       "updatedAt": "2026-12-14T23:35:03.224Z"
+    },
+    {
+      "id": "0b36e5d7-6731-42ba-b02d-b81277c2757e",
+      "firstName": "AMAH",
+      "lastName": "CHIBUZOR",
+      "fullName": "AMAH CHIBUZOR",
+      "email": "amahchibuzor38@gmail.com",
+      "phone": "+23408126009346",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Kingtoking",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$b1a4ad001ebc2af58cfa59315e78895c$c1599e00c6220d3ed1e4e127eda5909248fdae3f462546d484213ef58923b793763f7094b9c9e4131147f461fbd47b2e320a8739f2c76e0b23ac5e7a3a9436f0",
+      "registrationTokenHash": "886dc0dda68aad74a4436bd1ddc40d35b9fc6e3f541526dc16ff37dd83d858df",
+      "encryptedRegistrationToken": {
+        "iv": "e25859d5afd64cd6195c5517",
+        "tag": "d6e55e225b51e5e8e74278ffb3665f1d",
+        "data": "55ac3debddbc6857cd3beb496215708ea69832217440a2679da0da954d3c65402294cf01b86ffbb675efd5e14d60244746556e4f26630d61fe3fcf21decc4b4d"
+      },
+      "idempotencyKeyHash": "db9f890e588e1b500f39fa0243494150357dc001bcedb889c5829ec268d823a8",
+      "status": "pending",
+      "createdAt": "2026-12-15T02:30:19.866Z",
+      "expiresAt": 1797388219866
     }
   ]
 }
