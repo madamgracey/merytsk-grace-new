@@ -13765,6 +13765,29 @@
       "paymentId": "mt_1797307708810_f145d8cedac7cd6a",
       "paymentMethod": "checkout",
       "updatedAt": "2026-12-15T04:08:30.090Z"
+    },
+    {
+      "id": "c1446d66-6915-4380-9ed7-8aeaab1c571c",
+      "firstName": "Beauty",
+      "lastName": "Mfon",
+      "fullName": "Beauty Mfon",
+      "email": "meeva0487@gmail.com",
+      "phone": "+23407060986895",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "pretty",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$ea62807ece26ce09afc5b4b01dea085c$8a7f96fa3cfacbb46e7b3864c5fa46fcb7e51a0d1d33e59efe0db0c31aec77ac42035b8fa8cafe2c779101bc1ee758ab0bd455ac463e812dc565195c5e2c92cd",
+      "registrationTokenHash": "60ce3cf972ef410db05fcf9096298182ec463c1c9546eaba07254214adc8c737",
+      "encryptedRegistrationToken": {
+        "iv": "966a1cf6a35c2ce373d42b07",
+        "tag": "4f8b64afce9fd6f7c5b7ab0305280ba1",
+        "data": "a26c3247f5702e1305aeb02d26145e32ee57283e0ef9018558ab5367342471409221b39d28fad92cc75593980d92b52293859c8660c15f0ce46bcd95a1870f26"
+      },
+      "idempotencyKeyHash": "68313f525a20cec9d60ea8d09b7b1ee919a995220ff3d80146842fa45054f5a8",
+      "status": "pending",
+      "createdAt": "2026-12-15T06:25:38.547Z",
+      "expiresAt": 1797402338547
     }
   ]
 }
