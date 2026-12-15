@@ -2399,6 +2399,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-15T18:31:37.244Z",
       "activatedAt": "2026-12-15T18:32:34.966Z"
+    },
+    {
+      "id": "mt_user_1797367882686_1e2a5d1b1cf3",
+      "firstName": "Ajaye",
+      "lastName": "Olagbegi",
+      "fullName": "Ajaye Olagbegi",
+      "name": "Ajaye Olagbegi",
+      "email": "olagbegiajaye7@gmail.com",
+      "phone": "+23407062745989",
+      "username": "Ajaye12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$541beb5e16d0ded660b267c56190eaaa$7ae2875fa08e9ca0a3e0988b1629114b634cc5bd8afcf6f16f74137e8359ba0ae9664e4517885e76950f9a79fbbfcf31f5ce6e0d9d06b28ca940c36ec9a5c9ad",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797367383565_26f6f894a11906d3",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-15T20:43:03.565Z",
+      "activatedAt": "2026-12-15T20:51:22.685Z"
     }
   ]
 }
