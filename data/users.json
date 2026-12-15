@@ -2199,6 +2199,26 @@
       "referredBy": "kekekekek",
       "createdAt": "2026-12-15T12:09:10.299Z",
       "activatedAt": "2026-12-15T12:10:18.081Z"
+    },
+    {
+      "id": "mt_user_1797341544241_cd83584cd0c4",
+      "firstName": "Akakwj",
+      "lastName": "Ksksksn",
+      "fullName": "Akakwj Ksksksn",
+      "name": "Akakwj Ksksksn",
+      "email": "ioais@gmail.com",
+      "phone": "+23409061518191",
+      "username": "Kakwkwkwkw",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$74230828894012b32a35b4293e2dd0a8$bf5271926af9470a310a366d5ab777aee1fa825d8299b1963404009d84f73e5613de26328b65ffb61233d79eeb87822172536d06c9c6f44b4a23928cad06c063",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797341455453_915f3c2527137db2",
+      "referredBy": "",
+      "createdAt": "2026-12-15T13:30:55.453Z",
+      "activatedAt": "2026-12-15T13:32:24.241Z"
     }
   ]
 }
