@@ -19962,7 +19962,13 @@
       "activation": true,
       "createdAt": "2026-12-15T13:38:16.972Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-15T14:08:16.000Z"
+      "activationExpiresAt": "2026-12-15T14:08:16.000Z",
+      "webhookVerified": true,
+      "webhookEvent": "charge.success",
+      "webhookReceivedAt": "2026-12-15T13:44:18.250Z",
+      "webhookMode": "live",
+      "webhookAmountKobo": 550000,
+      "webhookCurrency": "NGN"
     }
   ]
 }
