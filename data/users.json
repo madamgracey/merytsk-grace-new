@@ -2339,6 +2339,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-15T15:13:41.429Z",
       "activatedAt": "2026-12-15T15:16:23.119Z"
+    },
+    {
+      "id": "mt_user_1797354079214_9e79768cf19e",
+      "firstName": "JUNIOR",
+      "lastName": "gwejonah",
+      "fullName": "JUNIOR gwejonah",
+      "name": "JUNIOR gwejonah",
+      "email": "ogbokuti@gmail.com",
+      "phone": "+23407037837982",
+      "username": "Juniorkuti",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$2f0161e316dc0342ff5f36f00baa0e0d$fee6c525d4fdbf93d8fe88c4eca5fd2c5fbb65332c52d7e7f7a597561db9eb492dfaea7ad4341e8501865369b84498b8e23fb06f4f725db830a64f8703cbbacc",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797353972755_c38fad2183ece80c",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-15T16:59:32.755Z",
+      "activatedAt": "2026-12-15T17:01:19.214Z"
     }
   ]
 }
