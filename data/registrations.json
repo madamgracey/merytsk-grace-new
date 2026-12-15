@@ -13738,6 +13738,29 @@
       "paymentId": "mt_1797306970451_224aa02091886479",
       "paymentMethod": "checkout",
       "updatedAt": "2026-12-15T03:56:11.339Z"
+    },
+    {
+      "id": "d22d1d74-2c6e-4c29-9709-27e8f27d6289",
+      "firstName": "Stephen",
+      "lastName": "Matthew",
+      "fullName": "Stephen Matthew",
+      "email": "stephenmatthew2008@gmail.com",
+      "phone": "+23409037755569",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Steven",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$9901ba08eadbd0b5b112f48b81a9d869$3ef57ed5e3053845f91e47a5d03373f73a6d20b5636182db249acc90d1821ddbbc09632c0788df242294c7a078f06ecba15ab51d8670667551de1eb49dfe9d2a",
+      "registrationTokenHash": "ac7b8ce195d1a6663635444a1caaf7eaa425f9b84225a4003ccff756322ef132",
+      "encryptedRegistrationToken": {
+        "iv": "139f861894ab8eedbd4f6df2",
+        "tag": "6cea17bb9a3a0ff9c16e3daee256eeb6",
+        "data": "c17741dbf07fbb85ccee3c392b2a10cd89fc76a2fea00c122fb5cea299c0d3e987813819a8b42232dc062cd3ac152c02bb48607036e1574aefe936809925c652"
+      },
+      "idempotencyKeyHash": "6038f35468a237631f3240b9b91f546c083f191e1c413773870622779a8ab7fc",
+      "status": "pending",
+      "createdAt": "2026-12-15T04:07:58.640Z",
+      "expiresAt": 1797394078640
     }
   ]
 }
