@@ -34,7 +34,6 @@ let verifying=false;
 let pollTimer=null;
 let feesLoaded=false;
 let backendCheckPromise=null;
-let lastBackendCheck=0;
 let activePaymentMethod=null;
 
 function readJSON(key){
@@ -108,14 +107,6 @@ return Array.from(array)
 .map(value=>value.toString(16).padStart(2,"0"))
 .join("");
 }
-
-/*
- * BACKWARD COMPATIBILITY
- *
- * Generate registrationId and registrationToken locally.
- * These are retained with the pending signup details.
- * No request is made to /api/register.
- */
 
 function ensureRegistrationIdentifiers(){
 const registration=getRegistration();
@@ -230,6 +221,25 @@ function stopPolling(){
 if(pollTimer){
 clearInterval(pollTimer);
 pollTimer=null;
+}
+}
+
+/* SYNCHRONIZE DASHBOARD ACTIVATION STATE */
+
+function syncDashboardActivation(active,user){
+const C=window.MerrytaskDashboardCoreV1;
+
+if(!C)return;
+
+C.activationState=active?"active":"inactive";
+C.activationVerified=true;
+
+if(active&&typeof C.saveActivation==="function"&&user){
+try{
+C.saveActivation(user);
+}catch(error){
+console.error("Merrytask dashboard activation sync error:",error);
+}
 }
 }
 
@@ -460,49 +470,7 @@ localStorage.setItem(ACCOUNT_KEY,JSON.stringify(account));
 return account;
 }
 
-async function restoreActivationFromBackend(){
-if(backendCheckPromise)return backendCheckPromise;
-
-const token=getToken();
-const email=getEmail();
-
-if(!token||!email)return false;
-
-backendCheckPromise=(async()=>{
-try{
-
-const response=await fetch(API+"/api/balances",{
-method:"GET",
-headers:{
-"Accept":"application/json",
-"Authorization":"Bearer "+token
-},
-cache:"no-store"
-});
-
-const data=await response.json().catch(()=>({}));
-
-if(!response.ok||!data.success||!data.user){
-if(response.status===401){
-console.warn("Merrytask session is invalid or expired.");
-}
-return false;
-}
-
-const user=data.user;
-
-if(String(user.email||"").trim().toLowerCase()!==email){
-console.error("Merrytask account email mismatch.");
-return false;
-}
-
-const account=saveBackendAccount(user);
-if(!account)return false;
-
-const activated=user.activated===true||user.status==="active";
-
-if(activated){
-
+function markActivated(user){
 const packageId=String(user.packageId||"").toLowerCase();
 const item=getPackage(packageId);
 const current=getActivation();
@@ -525,12 +493,62 @@ if(item)selectedPackage=item;
 pending=false;
 stopPolling();
 
+syncDashboardActivation(true,user);
 showNormalDashboardContent();
+
+return restored;
+}
+
+async function restoreActivationFromBackend(){
+if(backendCheckPromise)return backendCheckPromise;
+
+const token=getToken();
+const email=getEmail();
+
+if(!token||!email)return {status:"no-session"};
+
+backendCheckPromise=(async()=>{
+try{
+
+const response=await fetch(API+"/api/balances",{
+method:"GET",
+headers:{
+"Accept":"application/json",
+"Authorization":"Bearer "+token
+},
+cache:"no-store"
+});
+
+const data=await response.json().catch(()=>({}));
+
+if(response.status===401){
+return {status:"unauthorized"};
+}
+
+if(!response.ok||!data.success||!data.user){
+return {status:"error"};
+}
+
+const user=data.user;
+
+if(String(user.email||"").trim().toLowerCase()!==email){
+console.error("Merrytask account email mismatch.");
+return {status:"error"};
+}
+
+const account=saveBackendAccount(user);
+if(!account)return {status:"error"};
+
+const activated=user.activated===true||user.status==="active";
+
+if(activated){
+
+const restored=markActivated(user);
 
 window.dispatchEvent(new CustomEvent("merrytask:activation-restored",{
 detail:{
 email,
-packageId,
+packageId:restored.packageId,
 packageName:restored.packageName,
 activatedAt:restored.activatedAt
 }
@@ -540,27 +558,27 @@ window.dispatchEvent(new CustomEvent("merrytask:account-updated",{
 detail:account
 }));
 
-return true;
+return {status:"active",user};
 }
+
+/* Only a valid authenticated backend response can mark inactive. */
 
 const previous=getActivation();
-
-if(previous.activated===true){
 previous.activated=false;
+previous.status="pending";
 saveActivation(previous);
-}
 
 localStorage.removeItem(ACTIVE_PACKAGE_KEY);
+syncDashboardActivation(false,user);
 
-return false;
+return {status:"inactive",user};
 
 }catch(error){
 console.error("Merrytask backend activation restore error:",error);
-return false;
+return {status:"error"};
 
 }finally{
 backendCheckPromise=null;
-lastBackendCheck=Date.now();
 }
 })();
 
@@ -581,27 +599,75 @@ notifyGate(false);
 return;
 }
 
-const token=getToken();
+const account=getAccount();
+const localState=getActivation();
 
-if(token){
-const restored=await restoreActivationFromBackend();
-if(restored)return;
+/*
+ * Login only succeeds for active backend users.
+ * A backend-authenticated active account can therefore
+ * restore activation immediately without another request.
+ */
+
+const accountIsActive=
+account.activated===true||
+account.status==="active";
+
+if(accountIsActive){
+
+const restored=markActivated(account);
+
+if(!localState.activated){
+saveActivation(restored);
+}
+
+return;
 }
 
 /*
- * Do not unlock the dashboard based only on local activation data.
- * Backend confirmation is required.
+ * A previously confirmed activation remains valid locally.
+ * Do not downgrade it because a request fails or times out.
  */
+
+if(localState.activated===true){
+
+syncDashboardActivation(true,account);
+showNormalDashboardContent();
+return;
+}
+
+const token=getToken();
+
+if(token){
+
+const result=await restoreActivationFromBackend();
+
+if(result.status==="active")return;
+
+if(result.status==="error"||result.status==="unauthorized"){
+
+/* Do not convert a backend/network failure into inactivity. */
+
+if(getActivation().activated===true){
+syncDashboardActivation(true,getAccount());
+showNormalDashboardContent();
+return;
+}
+
+}
+
+/* Only a valid backend response showing inactive reaches here. */
+
+if(result.status!=="inactive"){
+root.hidden=true;
+notifyGate(false);
+return;
+}
+
+}
 
 const state=getActivation();
 
-if(state.activated===true){
-state.activated=false;
-saveActivation(state);
-}
-
-localStorage.removeItem(ACTIVE_PACKAGE_KEY);
-
+syncDashboardActivation(false,account);
 showActivationContent();
 
 if(state.packageId){
@@ -645,11 +711,6 @@ setMessage("The selected payment method is not available yet. Please contact sup
 return;
 }
 
-/*
- * READ THE LOCALLY SAVED SIGNUP DETAILS
- * AND GENERATE LEGACY REGISTRATION IDENTIFIERS.
- */
-
 const registration=ensureRegistrationIdentifiers();
 
 if(!registration){
@@ -690,14 +751,6 @@ setMessage("Generating your dedicated payment account...");
 
 try{
 
-/*
- * The new endpoint receives the actual signup details.
- * No call to /api/register is made.
- *
- * registrationId and registrationToken are also included
- * for backward compatibility with older integrations.
- */
-
 const payload={
 ...signup,
 registrationId:registration.registrationId,
@@ -708,9 +761,7 @@ paymentMethod:activePaymentMethod
 
 const response=await fetch(API+"/api/create-account",{
 method:"POST",
-headers:{
-"Content-Type":"application/json"
-},
+headers:{"Content-Type":"application/json"},
 body:JSON.stringify(payload)
 });
 
@@ -910,6 +961,7 @@ state.status="activated";
 if(!saveActivation(state))return false;
 
 syncEarnPackage(state);
+syncDashboardActivation(true,updated);
 stopPolling();
 
 pending=false;
@@ -1078,14 +1130,17 @@ window.MerrytaskActivationV1={
 refresh:refreshGate,
 verify:verifyPayment,
 refreshFees:loadActivationFees,
-isActivated:()=>getActivation().activated===true,
-isLocked:()=>!!getEmail()&&getActivation().activated!==true,
+isActivated:()=>getActivation().activated===true||
+getAccount().activated===true||
+getAccount().status==="active",
+isLocked:()=>!!getEmail()&&!getActivation().activated&&
+getAccount().activated!==true&&getAccount().status!=="active",
 getStatus:getActivation,
 getPackages:()=>PACKAGES,
 applyVerifiedActivation:applyApprovedPayment,
 restoreFromBackend:restoreActivationFromBackend,
 getPaymentMethod:()=>activePaymentMethod,
-getRegistration: getRegistration
+getRegistration:getRegistration
 };
 
 /* INITIALIZE */
