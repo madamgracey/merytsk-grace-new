@@ -2219,6 +2219,26 @@
       "referredBy": "",
       "createdAt": "2026-12-15T13:30:55.453Z",
       "activatedAt": "2026-12-15T13:32:24.241Z"
+    },
+    {
+      "id": "mt_user_1797342319451_4942d3321546",
+      "firstName": "Eyafe",
+      "lastName": "Modupe",
+      "fullName": "Eyafe Modupe",
+      "name": "Eyafe Modupe",
+      "email": "eyafemodupe571@gmail.com",
+      "phone": "+23408168575251",
+      "username": "Eyafe",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$5876d1defba6a02de8bbe594753d1d39$2a08fbce91902af0b7371178ad4d54e5417a29fcdb09a0a550c80e337092fcd9b72a8a2090621d2d76dda9844723f903945c9ffbf6a7638aab9137dd324f2bd0",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797341896972_a5ec5f236894edd1",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-15T13:38:16.972Z",
+      "activatedAt": "2026-12-15T13:45:19.451Z"
     }
   ]
 }
