@@ -34,7 +34,10 @@ let verifying=false;
 let pollTimer=null;
 let feesLoaded=false;
 let backendCheckPromise=null;
+let backendCheckPromiseKey="";
 let gateRefreshPromise=null;
+let gateRefreshQueued=false;
+let accountVersion=0;
 let activePaymentMethod=null;
 
 function readJSON(key){
@@ -430,12 +433,60 @@ root.hidden=true;
 notifyGate(false);
 }
 
+/* ACCOUNT STATE HELPERS */
+
+function accountIsActivated(account,state){
+return !!(
+(account&&(
+account.activated===true||
+account.status==="active"||
+account.status==="activated"
+))||
+(state&&state.activated===true)
+);
+}
+
+/*
+ * Render the activation page synchronously.
+ * Do not wait for a backend request before showing it.
+ */
+
+function displayCurrentActivation(){
+const email=getEmail();
+
+if(!email)return false;
+
+const account=getAccount();
+const state=getActivation();
+
+if(accountIsActivated(account,state)){
+return false;
+}
+
+syncDashboardActivation(false);
+showActivationContent();
+
+if(state.packageId&&state.payment&&state.payment.paymentId){
+const item=getPackage(state.packageId);
+
+if(item){
+showPayment(item);
+}else{
+showPackages();
+}
+}else{
+showPackages();
+}
+
+return true;
+}
+
 /* RESTORE ACCOUNT FROM BACKEND */
 
-function saveBackendAccount(user){
+function saveBackendAccount(user,expectedEmail){
 const email=String(user.email||"").trim().toLowerCase();
 
-if(!email||email!==getEmail())return false;
+if(!email||email!==expectedEmail||email!==getEmail())return false;
 
 const old=getAccount();
 
@@ -463,7 +514,9 @@ localStorage.setItem(ACCOUNT_KEY,JSON.stringify(account));
 return account;
 }
 
-function markActivated(user){
+function markActivated(user,expectedEmail){
+if(expectedEmail&&getEmail()!==expectedEmail)return null;
+
 const packageId=String(user.packageId||"").toLowerCase();
 const item=getPackage(packageId);
 const current=getActivation();
@@ -493,14 +546,20 @@ return restored;
 }
 
 async function restoreActivationFromBackend(){
-if(backendCheckPromise)return backendCheckPromise;
-
 const token=getToken();
 const email=getEmail();
 
 if(!token||!email)return {status:"no-session"};
 
-backendCheckPromise=(async()=>{
+const requestKey=email+"|"+token;
+
+if(backendCheckPromise&&backendCheckPromiseKey===requestKey){
+return backendCheckPromise;
+}
+
+backendCheckPromiseKey=requestKey;
+
+const request=(async()=>{
 try{
 
 const response=await fetch(API+"/api/balances",{
@@ -513,6 +572,10 @@ cache:"no-store"
 });
 
 const data=await response.json().catch(()=>({}));
+
+if(getEmail()!==email||getToken()!==token){
+return {status:"stale"};
+}
 
 if(response.status===401){
 return {status:"unauthorized"};
@@ -529,14 +592,15 @@ console.error("Merrytask account email mismatch.");
 return {status:"error"};
 }
 
-const account=saveBackendAccount(user);
-if(!account)return {status:"error"};
+const account=saveBackendAccount(user,email);
+if(!account)return {status:"stale"};
 
 const activated=user.activated===true||user.status==="active";
 
 if(activated){
 
-const restored=markActivated(user);
+const restored=markActivated(user,email);
+if(!restored)return {status:"stale"};
 
 window.dispatchEvent(new CustomEvent("merrytask:activation-restored",{
 detail:{
@@ -551,6 +615,8 @@ return {status:"active",user};
 }
 
 /* Only a valid authenticated backend response can mark inactive. */
+
+if(getEmail()!==email)return {status:"stale"};
 
 const previous=getActivation();
 previous.activated=false;
@@ -567,23 +633,27 @@ console.error("Merrytask backend activation restore error:",error);
 return {status:"error"};
 
 }finally{
+if(backendCheckPromise===request){
 backendCheckPromise=null;
+backendCheckPromiseKey="";
+}
 }
 })();
 
-return backendCheckPromise;
+backendCheckPromise=request;
+return request;
 }
 
 /* REFRESH ACTIVATION GATE */
 
 async function performRefreshGate(){
 const email=getEmail();
+const version=accountVersion;
 
 if(!email){
 root.hidden=true;
 selectedPackage=null;
 pending=false;
-localStorage.removeItem(ACTIVE_PACKAGE_KEY);
 notifyGate(false);
 return;
 }
@@ -591,29 +661,34 @@ return;
 const account=getAccount();
 const localState=getActivation();
 
-const accountIsActive=
-account.activated===true||
-account.status==="active"||
-account.status==="activated";
-
-if(accountIsActive){
-markActivated(account);
-return;
-}
-
-/* Preserve a previously confirmed activation. */
-
-if(localState.activated===true){
+if(accountIsActivated(account,localState)){
+if(account.activated===true||account.status==="active"||account.status==="activated"){
+markActivated(account,email);
+}else{
 syncDashboardActivation(true);
 showNormalDashboardContent();
+}
 return;
 }
+
+/*
+ * Important:
+ * Show the package page before awaiting backend authentication.
+ * This prevents the blank page during account changes.
+ */
+
+displayCurrentActivation();
 
 const token=getToken();
 
 if(token){
 
 const result=await restoreActivationFromBackend();
+
+/* An account switch happened while the request was running. */
+if(version!==accountVersion||email!==getEmail()){
+return;
+}
 
 if(result.status==="active")return;
 
@@ -626,7 +701,8 @@ syncDashboardActivation(false);
 if(
 result.status==="error"||
 result.status==="unauthorized"||
-result.status==="no-session"
+result.status==="no-session"||
+result.status==="stale"
 ){
 
 if(getActivation().activated===true){
@@ -636,42 +712,60 @@ return;
 }
 
 syncDashboardActivation(false);
+displayCurrentActivation();
+}
 }
 }
 
 /*
- * No confirmed activation exists.
- * Always display package selection or pending payment details.
+ * SINGLE-FLIGHT WITH QUEUED REFRESHES
+ *
+ * Events received during an existing refresh are queued.
+ * They are no longer silently discarded.
  */
 
-const state=getActivation();
-
-syncDashboardActivation(false);
-showActivationContent();
-
-if(state.packageId){
-const item=getPackage(state.packageId);
-
-if(item&&state.payment&&state.payment.paymentId){
-showPayment(item);
-}else{
-showPackages();
-}
-}else{
-showPackages();
-}
-}
-
-/* SINGLE-FLIGHT GATE REFRESH */
-
 function refreshGate(){
+gateRefreshQueued=true;
+
 if(gateRefreshPromise)return gateRefreshPromise;
 
-gateRefreshPromise=performRefreshGate().finally(()=>{
+gateRefreshPromise=(async()=>{
+do{
+gateRefreshQueued=false;
+await performRefreshGate();
+}while(gateRefreshQueued);
+})().finally(()=>{
 gateRefreshPromise=null;
+
+if(gateRefreshQueued){
+refreshGate();
+}
 });
 
 return gateRefreshPromise;
+}
+
+/*
+ * Handle a new login/signup immediately.
+ * This is deliberately synchronous so the activation page
+ * appears without waiting for the backend or fee request.
+ */
+
+function handleAccountChange(){
+accountVersion++;
+
+const email=getEmail();
+
+if(email){
+const account=getAccount();
+const state=getActivation();
+
+if(!accountIsActivated(account,state)){
+displayCurrentActivation();
+}
+}
+
+refreshGate();
 }
 
 /* CREATE PAYMENT */
@@ -1087,7 +1181,6 @@ verifyPayment();
 /* ACCOUNT AND NAVIGATION EVENTS */
 
 [
-"merrytask:dashboard-open",
 "merrytask:account-updated",
 "merrytask:account-created",
 "merrytask:login-success",
@@ -1096,8 +1189,11 @@ verifyPayment();
 "merrytask:signup",
 "merrytask:signup-saved"
 ].forEach(name=>{
-window.addEventListener(name,refreshGate);
+window.addEventListener(name,handleAccountChange);
 });
+
+/* Dashboard-open is also treated as an account transition. */
+window.addEventListener("merrytask:dashboard-open",handleAccountChange);
 
 window.addEventListener("hashchange",refreshGate);
 window.addEventListener("pageshow",refreshGate);
@@ -1111,7 +1207,7 @@ event.key===SESSION_KEY||
 event.key===REGISTRATION_KEY||
 (event.key&&event.key.startsWith(ACTIVATION_PREFIX))
 ){
-refreshGate();
+handleAccountChange();
 }
 });
 
@@ -1143,6 +1239,16 @@ getRegistration:getRegistration
 syncTheme();
 renderPackages();
 
-loadActivationFees().then(refreshGate);
+/* Render immediately if an account already exists. */
+displayCurrentActivation();
+
+/* Load settings in the background; do not delay gate rendering. */
+loadActivationFees().then(()=>{
+renderPackages();
+refreshGate();
+});
+
+/* Run the gate independently of the settings request. */
+refreshGate();
 
 })();
