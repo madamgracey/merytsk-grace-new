@@ -12793,12 +12793,13 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "e84e55f2e4c9c57d566b63641f803ce62090532b085c774e556ea49159c90447",
       "activation": true,
       "createdAt": "2026-12-11T22:15:32.682Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T22:45:32.000Z"
+      "activationExpiresAt": "2026-12-11T22:45:32.000Z",
+      "supersededAt": "2026-12-15T18:09:11.003Z"
     },
     {
       "id": "mt_1797027458271_e09c0e82a6de36fd",
@@ -20648,6 +20649,38 @@
       "createdAt": "2026-12-15T18:00:03.320Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-15T18:30:03.000Z"
+    },
+    {
+      "id": "mt_1797358151003_f05eec3cd65d84f7",
+      "reference": "MVTPGC20261215190910a246ba08",
+      "customerName": "Elizabeth Ekpotu",
+      "firstName": "Elizabeth",
+      "lastName": "Ekpotu",
+      "fullName": "Elizabeth Ekpotu",
+      "name": "Elizabeth Ekpotu",
+      "email": "analisa@omagu.com",
+      "phone": "+23407070707702",
+      "username": "lisa68",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$b599ec2f292e2737bde572f80d97e86f$02b7985b45156b6b4d03f3239e54141003611c4202be4df00651917dbe7b44e7ac7607be7bac57346588fffc5991538e95f35230469089e2f35d1c2951a2bb88",
+      "referredBy": "queen01",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "1629158435",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "d4df6e98aa08a832d8f7b23ab1021d59d42ef769bbf2105b3f2f84ba62cd3cc1",
+      "activation": true,
+      "createdAt": "2026-12-15T18:09:11.003Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-15T18:39:10.000Z"
     }
   ]
 }
