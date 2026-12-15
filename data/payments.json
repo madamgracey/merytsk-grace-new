@@ -11082,12 +11082,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "ae63fdf12fb8df59aa0f9558b948473e73b5a3cb091c0a028a5dafadfe436ddf",
       "activation": true,
       "createdAt": "2026-12-11T17:49:50.311Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T18:19:50.000Z"
+      "activationExpiresAt": "2026-12-11T18:19:50.000Z",
+      "supersededAt": "2026-12-15T11:21:16.070Z"
     },
     {
       "id": "mt_1797011696843_0c30a37d3d175a49",
@@ -19579,6 +19580,38 @@
       "createdAt": "2026-12-15T11:18:58.283Z",
       "processedAt": "2026-12-15T11:19:40.103Z",
       "activationExpiresAt": "2026-12-15T11:48:58.000Z"
+    },
+    {
+      "id": "mt_1797333676070_db300480c8a8702b",
+      "reference": "MVTPGC202612151221157c6f5de4",
+      "customerName": "Ola Jumoke",
+      "firstName": "Ola",
+      "lastName": "Jumoke",
+      "fullName": "Ola Jumoke",
+      "name": "Ola Jumoke",
+      "email": "olanrewajualabi101@gmail.com",
+      "phone": "+23408053018184",
+      "username": "jummy",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$02e3b60de1e61790c68e80c4df761f5d$efe776c0c2326b018cca7cd20a17fd70655a7222eeb29f248f38aaea27eb116c6468de77ad88fb5bc4e2bc7c4589a3a15307b9deeaf5903a0b5ce757340df998",
+      "referredBy": "netife",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "1305687859",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "4421e4d297265c01dbcaac48860f4705131e04ef168981417eefee9a7af28983",
+      "activation": true,
+      "createdAt": "2026-12-15T11:21:16.070Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-15T11:51:16.000Z"
     }
   ]
 }
