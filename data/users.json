@@ -2359,6 +2359,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-15T16:59:32.755Z",
       "activatedAt": "2026-12-15T17:01:19.214Z"
+    },
+    {
+      "id": "mt_user_1797355039379_1dd9dc13141e",
+      "firstName": "Raphael",
+      "lastName": "Idum",
+      "fullName": "Raphael Idum",
+      "name": "Raphael Idum",
+      "email": "raphaelidummouka@gmail.com",
+      "phone": "+23408116011229",
+      "username": "Raphael",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$cdab21f0cb88a4a1cacf5e709e461b05$e1bd0caea588dacec8cd2be4ff91dc84c3e4a0f1e2920800c1b29aff1435bf02f61bf34bbce496d97fdaf7743756db3cac32efa14fd61043eb703e3c07af3186",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797354701391_7d563a39a4b8f4bb",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-15T17:11:41.391Z",
+      "activatedAt": "2026-12-15T17:17:19.379Z"
     }
   ]
 }
