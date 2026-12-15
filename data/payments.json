@@ -20945,12 +20945,13 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "5fa7ec9837b9b236085c171b696f668887afe9c7a2dd81914027223369184cac",
       "activation": true,
       "createdAt": "2026-12-15T19:13:09.765Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-15T19:43:09.000Z"
+      "activationExpiresAt": "2026-12-15T19:43:09.000Z",
+      "supersededAt": "2026-12-15T20:43:03.565Z"
     },
     {
       "id": "mt_1797362456416_a28ef4423f2aa147",
@@ -21111,6 +21112,38 @@
       "createdAt": "2026-12-15T20:29:45.141Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-15T20:59:45.000Z"
+    },
+    {
+      "id": "mt_1797367383565_26f6f894a11906d3",
+      "reference": "MVTPGC20261215214302cf101551",
+      "customerName": "Ajaye Olagbegi",
+      "firstName": "Ajaye",
+      "lastName": "Olagbegi",
+      "fullName": "Ajaye Olagbegi",
+      "name": "Ajaye Olagbegi",
+      "email": "olagbegiajaye7@gmail.com",
+      "phone": "+23407062745989",
+      "username": "Ajaye12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$541beb5e16d0ded660b267c56190eaaa$7ae2875fa08e9ca0a3e0988b1629114b634cc5bd8afcf6f16f74137e8359ba0ae9664e4517885e76950f9a79fbbfcf31f5ce6e0d9d06b28ca940c36ec9a5c9ad",
+      "referredBy": "queen01",
+      "packageId": "novice",
+      "amount": 5500,
+      "amountKobo": 550000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "2922969571",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "11b7a443b54c580024d54afe4b9fc7ca680aa5ccf1f9e6d894d3c05d6f65224c",
+      "activation": true,
+      "createdAt": "2026-12-15T20:43:03.565Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-15T21:13:03.000Z"
     }
   ]
 }
