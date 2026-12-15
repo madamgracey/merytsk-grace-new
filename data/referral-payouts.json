@@ -359,8 +359,9 @@
       "bank": "First City Monument Bank",
       "accountNumber": "8415555568",
       "accountName": "TEST BIZ",
-      "status": "Pending",
-      "createdAt": "2026-12-15T12:24:48.700Z"
+      "status": "Rejected",
+      "createdAt": "2026-12-15T12:24:48.700Z",
+      "processedAt": "2026-12-15T20:44:27.273Z"
     }
   ]
 }
