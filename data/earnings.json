@@ -8049,10 +8049,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-15T12:07:38.170Z"
+        },
+        {
+          "id": "earn_recommendation_1797336460602_hcvc1cbjij",
+          "reference": "recommendation_2026-12-15_2026-12-15-product-13-182",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-15T12:07:41.110Z"
         }
       ],
-      "total": 2140,
-      "updatedAt": "2026-12-15T12:07:38.170Z"
+      "total": 3190,
+      "updatedAt": "2026-12-15T12:07:41.110Z"
     }
   }
 }
