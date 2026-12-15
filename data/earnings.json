@@ -8441,10 +8441,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-15T23:19:31.077Z"
+        },
+        {
+          "id": "earn_upload_1797376805174_beyokfnb3l",
+          "reference": "upload_2026-12-16_2",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-15T23:20:05.823Z"
         }
       ],
-      "total": 39370,
-      "updatedAt": "2026-12-15T23:19:31.077Z"
+      "total": 40460,
+      "updatedAt": "2026-12-15T23:20:05.823Z"
     },
     "mt_user_1797289870877_446e042d96ca": {
       "transactions": [
