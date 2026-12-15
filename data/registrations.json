@@ -13711,6 +13711,29 @@
       "paymentMethod": "checkout",
       "updatedAt": "2026-12-15T03:28:07.571Z",
       "activatedAt": "2026-12-15T03:29:25.987Z"
+    },
+    {
+      "id": "9eee7f20-52ed-48c3-a0a3-abc36daf77e0",
+      "firstName": "Emma",
+      "lastName": "Emperor",
+      "fullName": "Emma Emperor",
+      "email": "ochejidaniel2026@gmail.com",
+      "phone": "+23408156879052",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ewqazx",
+      "referredBy": "Kingtoking",
+      "passwordHash": "scrypt$c784ce7e12b16ac7c137f788aa3b1158$05fb89d71735263f04e7bb0ff8148216f05bf03ca43dc839c4b0fa4a13933a9ae9775298025a3a593816deecd2c901a9a1c9610423a123df13dc0c8e1aecfdf7",
+      "registrationTokenHash": "658eff0cb990077b930f240cede3b0f0d3e45f153d0ed32a558b78d82c33c312",
+      "encryptedRegistrationToken": {
+        "iv": "71fd7443bf03c75c9d11e7a2",
+        "tag": "af66c3a32cf8df8668ad2abe4d47a75a",
+        "data": "ca7e2bde3d133deb44b36edb2d162a1875aad5abb21f5ee8f86d58190d7310e968763d2387d89553d30d9ddfa1c780ffafca02b94dc38bcddc1eb4b1262c796e"
+      },
+      "idempotencyKeyHash": "6db58f2e4c3f9d033f6a8f5678ba9ef0d28431732be1ccf152b9b1b2c84ae490",
+      "status": "pending",
+      "createdAt": "2026-12-15T03:56:04.633Z",
+      "expiresAt": 1797393364633
     }
   ]
 }
