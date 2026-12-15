@@ -19982,7 +19982,6 @@
       "username": "Kekwkekeek",
       "country": "Nigeria",
       "countryCode": "+234",
-      "passwordHash": "scrypt$11a48be25c07beb3c0122007c5068706$3fa699a6bdabb520c82e81513b95cbd2b386f95a9b192d5b237b70ba405cbe233194eb53d1aeda95b42301925ee24f64092e593c8ce465356fb7f06a5f1d6d0c",
       "referredBy": "",
       "packageId": "creator",
       "amount": 20500,
@@ -19994,11 +19993,11 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "approved",
       "statusTokenHash": "6a5dcec06650813bd6741c572feae00af7aef4501c9ca5f3e486e3bd6a6a6216",
       "activation": true,
       "createdAt": "2026-12-15T13:47:41.612Z",
-      "processedAt": null,
+      "processedAt": "2026-12-15T13:48:31.383Z",
       "activationExpiresAt": "2026-12-15T14:17:41.000Z"
     }
   ]
