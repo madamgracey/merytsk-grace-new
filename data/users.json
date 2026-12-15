@@ -2299,6 +2299,26 @@
       "referredBy": "",
       "createdAt": "2026-12-15T13:55:06.711Z",
       "activatedAt": "2026-12-15T13:55:52.403Z"
+    },
+    {
+      "id": "mt_user_1797345980096_2561b644aadc",
+      "firstName": "Ameksk",
+      "lastName": "Jsjsjs",
+      "fullName": "Ameksk Jsjsjs",
+      "name": "Ameksk Jsjsjs",
+      "email": "iajaiw@gmail.com",
+      "phone": "+23409016454844",
+      "username": "Lakakwkwwk",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$bc1ff12f8081892bd288d1cef645fac9$c8c6cfc9052eab2027be88d1842fa562cc2445e41ae19bf95e842802a2db07284c39578229376d882cd31fdaf382a4b2609d40a5e3644e9de2ad046aee1db89b",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797345942171_558222b37ded414d",
+      "referredBy": "",
+      "createdAt": "2026-12-15T14:45:42.171Z",
+      "activatedAt": "2026-12-15T14:46:20.096Z"
     }
   ]
 }
