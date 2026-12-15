@@ -11963,12 +11963,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "6dfbb85a7c99cf3a7486119f5bfe30b95b0aca051b96eef939643fa92d8d3e22",
       "activation": true,
       "createdAt": "2026-12-11T20:46:19.787Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T21:16:19.000Z"
+      "activationExpiresAt": "2026-12-11T21:16:19.000Z",
+      "supersededAt": "2026-12-15T15:46:32.833Z"
     },
     {
       "id": "mt_1797022263665_45127e8bc96cc6d6",
@@ -20220,6 +20221,38 @@
       "createdAt": "2026-12-15T15:13:41.429Z",
       "processedAt": "2026-12-15T15:16:23.119Z",
       "activationExpiresAt": "2026-12-15T15:43:41.000Z"
+    },
+    {
+      "id": "mt_1797349592832_3bb6374966e7047e",
+      "reference": "MVTPGC202612151646320ef9e965",
+      "customerName": "Ezekiel Samuel",
+      "firstName": "Ezekiel",
+      "lastName": "Samuel",
+      "fullName": "Ezekiel Samuel",
+      "name": "Ezekiel Samuel",
+      "email": "ezekielolayinkasamuel@gmail.com",
+      "phone": "+23408112257871",
+      "username": "olayinka",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$53d3e26a2804ae30d39250b5d334daa1$c3ccc9bc928627a1c6ec37db82cdedabccbc313ebdb87c8aee23f10637d597b92e12a9cd810cb4ba29da02b27c43bf2252ffd78be1b8df8d01ac35fdb6bedb4d",
+      "referredBy": "queen01",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "1900275725",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "e8e81e05121481ce5dca4fc99bdb9e42ace0c2c0c007f5537f4ba97bb9757694",
+      "activation": true,
+      "createdAt": "2026-12-15T15:46:32.833Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-15T16:16:32.000Z"
     }
   ]
 }
