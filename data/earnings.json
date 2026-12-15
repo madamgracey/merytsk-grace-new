@@ -8551,10 +8551,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-15T23:02:15.086Z"
+        },
+        {
+          "id": "earn_recommendation_1797375743503_ysrfcm98ww",
+          "reference": "recommendation_2026-12-16_2026-12-15-product-166-52",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-15T23:02:26.094Z"
         }
       ],
-      "total": 5410,
-      "updatedAt": "2026-12-15T23:02:15.086Z"
+      "total": 6460,
+      "updatedAt": "2026-12-15T23:02:26.094Z"
     }
   }
 }
