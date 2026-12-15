@@ -2139,6 +2139,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-14T23:08:00.339Z",
       "activatedAt": "2026-12-14T23:11:10.877Z"
+    },
+    {
+      "id": "mt_user_1797305365987_d914a0b194af",
+      "firstName": "AMAH",
+      "lastName": "CHIBUZOR",
+      "fullName": "AMAH CHIBUZOR",
+      "name": "AMAH CHIBUZOR",
+      "email": "chibuzoramah13@gmail.com",
+      "phone": "+23408126009346",
+      "username": "Kingtoking",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d0f8c71cb02f4eaf2e5bf702fbc6414f$775f5fc47b000a3ccc7f5c365755e475a395b10c9bbd11ef11fd801a64d1e216fb2306bc35414da799da7c0d53ca8d6d46702152e2207aacaba1833dbbb5beca",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797305286226_75207b289a5fa669",
+      "referredBy": "Queen01",
+      "createdAt": "2026-12-15T03:28:00.750Z",
+      "activatedAt": "2026-12-15T03:29:25.987Z"
     }
   ]
 }
