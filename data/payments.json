@@ -22462,12 +22462,13 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "348b038483a1033d58ccf155ca9b6c2bcd4b2c7089f79a6bcc84d2856134ff4f",
       "activation": true,
       "createdAt": "2026-12-16T19:27:38.766Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-16T19:57:38.000Z"
+      "activationExpiresAt": "2026-12-16T19:57:38.000Z",
+      "supersededAt": "2026-12-16T20:17:45.350Z"
     },
     {
       "id": "mt_1797449552244_70bbaeb400d4e95e",
@@ -22537,6 +22538,38 @@
       "createdAt": "2026-12-16T20:12:12.897Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-16T20:42:12.000Z"
+    },
+    {
+      "id": "mt_1797452265350_4ae08c8243742024",
+      "reference": "MVTPGC202612162117446166d5de",
+      "customerName": "Hamzat Balikis",
+      "firstName": "Hamzat",
+      "lastName": "Balikis",
+      "fullName": "Hamzat Balikis",
+      "name": "Hamzat Balikis",
+      "email": "hamzatbalikis88@gmail.com",
+      "phone": "+23409116549322",
+      "username": "holuwaseun",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$f48349c1c7c4737accff32fa18eecf58$ddaf006c315e8c4889634930e20b3c3fe80e9ecf394700aa7f03d80ec8fd8a5de2286a8ffd3d6fa2aa1da9518c82e93ba92d1ce83d66f3516f4ab93979a944fb",
+      "referredBy": "queen01",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "3605525860",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "96616489263f48f3de2f314cb92710ec569da362e43d638a93a61e02d20aad73",
+      "activation": true,
+      "createdAt": "2026-12-16T20:17:45.350Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-16T20:47:45.000Z"
     }
   ]
 }
