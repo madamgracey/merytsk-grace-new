@@ -13280,12 +13280,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 2010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "d3d6bfa3f6b1198113440e87acd4a3ed87f719a2c5ede202c98e2d850e84938e",
       "activation": true,
       "createdAt": "2026-12-12T05:57:31.183Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-12T06:27:30.000Z"
+      "activationExpiresAt": "2026-12-12T06:27:30.000Z",
+      "supersededAt": "2026-12-16T09:54:58.451Z"
     },
     {
       "id": "mt_1797055162435_b00bbb688cc1b0e6",
@@ -21609,6 +21610,38 @@
       "createdAt": "2026-12-16T09:49:22.628Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-16T10:19:22.000Z"
+    },
+    {
+      "id": "mt_1797414898451_55447a445eefcb9d",
+      "reference": "MVTPGC202612161054577ca8e3af",
+      "customerName": "Gabriella Eze",
+      "firstName": "Gabriella",
+      "lastName": "Eze",
+      "fullName": "Gabriella Eze",
+      "name": "Gabriella Eze",
+      "email": "gabriellaeze98@gmail.com",
+      "phone": "+23408141837413",
+      "username": "Ella",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$4a800a832a92479d657aeef052aebf72$89ff37f8395bb3cb2371b288bf0de02e1b4d42a0a58809e1b989ca8ff6b5fe692e5338da192338956367044b64a07811631c6fbd2a9f8a1ac4cee9063956d439",
+      "referredBy": "queen01",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "0522448359",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "5033ccfba806b2a8444fe22f93f03110407eaa79f09178e3f7f5192fb6e537c3",
+      "activation": true,
+      "createdAt": "2026-12-16T09:54:58.451Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-16T10:24:58.000Z"
     }
   ]
 }
