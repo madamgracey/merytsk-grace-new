@@ -2459,6 +2459,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-16T06:15:38.010Z",
       "activatedAt": "2026-12-16T06:17:14.222Z"
+    },
+    {
+      "id": "mt_user_1797433624358_b7b1dfaaaf1e",
+      "firstName": "nuhu",
+      "lastName": "Ndako",
+      "fullName": "nuhu Ndako",
+      "name": "nuhu Ndako",
+      "email": "nuhundako0@gmail.com",
+      "phone": "+23408130301471",
+      "username": "ndako",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d8a504322f03969361095a787d081b13$9427d06581481326728800e4a83687b2b2aa3f4e7330d0a715c8a358782aa227d98362f6ea3dfede6b89691fffade60a775c4db88b587c5a0c172162d62cb8cd",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797433443196_a7350f8a5bd579ff",
+      "referredBy": "",
+      "createdAt": "2026-12-16T15:04:03.196Z",
+      "activatedAt": "2026-12-16T15:07:04.358Z"
     }
   ]
 }
