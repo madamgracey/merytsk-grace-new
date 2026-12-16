@@ -2559,6 +2559,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-16T19:32:32.244Z",
       "activatedAt": "2026-12-16T19:33:28.496Z"
+    },
+    {
+      "id": "mt_user_1797453112258_e2578c66f58c",
+      "firstName": "Debby",
+      "lastName": "Adachi",
+      "fullName": "Debby Adachi",
+      "name": "Debby Adachi",
+      "email": "debbyadachi@gmail.com",
+      "phone": "+23407063461986",
+      "username": "debby12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e316df2dcb0c18ab63600b7671b3925f$47078871598f67dd18d0da347ae0609f2dc5c678e50b61b73993b006f250afb860e28c6a93fcccecd97e93c27e69d2aed85c7f5a89a8d6f51d84afd2cb12a24c",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797453042884_879c2415c86bf492",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-16T20:30:42.884Z",
+      "activatedAt": "2026-12-16T20:31:52.258Z"
     }
   ]
 }
