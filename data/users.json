@@ -2799,6 +2799,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-16T22:08:04.164Z",
       "activatedAt": "2026-12-16T22:10:26.155Z"
+    },
+    {
+      "id": "mt_user_1797460640110_cacdbd8c5251",
+      "firstName": "Haruna",
+      "lastName": "Sylvia",
+      "fullName": "Haruna Sylvia",
+      "name": "Haruna Sylvia",
+      "email": "harunasylvia123@gmail.com",
+      "phone": "+23408138192711",
+      "username": "Sylvia12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$1e000d8d3958e99d671a9f27cf375e47$79226a42b9b54cc7cda4a9185aa5446d95e89f59f239e8be98e57d4c71bbe79e684ca1d922c63653d774a49256c517c3e6b01e05c24067f9c291a0cd8720eacf",
+      "packageId": "master",
+      "activationAmount": 15500,
+      "status": "active",
+      "paymentId": "mt_1797460461659_811fb15cfb2c5fc8",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-16T22:34:21.659Z",
+      "activatedAt": "2026-12-16T22:37:20.110Z"
     }
   ]
 }
