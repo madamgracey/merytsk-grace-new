@@ -2719,6 +2719,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-16T21:23:18.651Z",
       "activatedAt": "2026-12-16T21:24:58.022Z"
+    },
+    {
+      "id": "mt_user_1797457603026_b1a34e0659fe",
+      "firstName": "Adebimpe",
+      "lastName": "Christianah",
+      "fullName": "Adebimpe Christianah",
+      "name": "Adebimpe Christianah",
+      "email": "adebimpe718@gmail.com",
+      "phone": "+23407011680054",
+      "username": "Temmy12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$391669b29c30dad233eb88acfa3da14e$ecd6655b970fbd47351fd3dd4f41c30c47699287ce0017b41afda318a72015a53ea7a004265f1d6143d089e97267eb89295ebf9e42bc43056743777fdbd06d69",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797457467275_b943eb5fa2159a58",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-16T21:44:27.275Z",
+      "activatedAt": "2026-12-16T21:46:43.026Z"
     }
   ]
 }
