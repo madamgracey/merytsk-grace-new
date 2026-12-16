@@ -2779,6 +2779,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-16T21:59:39.163Z",
       "activatedAt": "2026-12-16T22:03:12.612Z"
+    },
+    {
+      "id": "mt_user_1797459026155_2b1b79e669fe",
+      "firstName": "Omobude",
+      "lastName": "Princess",
+      "fullName": "Omobude Princess",
+      "name": "Omobude Princess",
+      "email": "pr7766111@gmail.com",
+      "phone": "+23409136459252",
+      "username": "Princexsha",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9c97daa54b7be7b4bc1c155c094eec5d$d18bc2853b1eba52a10741c82ca5c66abea6d187233050366e792962506992a70539bf102e641560949cfa574ab62a4389cca8bde1aee6c1d4648041310ef32b",
+      "packageId": "master",
+      "activationAmount": 15500,
+      "status": "active",
+      "paymentId": "mt_1797458884164_c14a42c562033182",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-16T22:08:04.164Z",
+      "activatedAt": "2026-12-16T22:10:26.155Z"
     }
   ]
 }
