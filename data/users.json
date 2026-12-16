@@ -2479,6 +2479,26 @@
       "referredBy": "",
       "createdAt": "2026-12-16T15:04:03.196Z",
       "activatedAt": "2026-12-16T15:07:04.358Z"
+    },
+    {
+      "id": "mt_user_1797435843718_2b4d6cc9091a",
+      "firstName": "Mozeed",
+      "lastName": "Mahbub",
+      "fullName": "Mozeed Mahbub",
+      "name": "Mozeed Mahbub",
+      "email": "adeoyerasheedat11@gmail.com",
+      "phone": "+23409160299032",
+      "username": "Oluwani11",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$b631ed8c64d844aeb6563856fb020ad3$02e75039b124547d2cd0cd7bc0532f669d826d9916489f2f6ce2e76bf3457f24cc0d85afaa2dd309d5fbb0bfb9185cdb8d22086180a1b77a3f5ae2a0f3dbb44c",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797435715616_f813705297937f9c",
+      "referredBy": "haramiide1",
+      "createdAt": "2026-12-16T15:41:55.616Z",
+      "activatedAt": "2026-12-16T15:44:03.718Z"
     }
   ]
 }
