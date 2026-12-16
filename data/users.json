@@ -2819,6 +2819,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-16T22:34:21.659Z",
       "activatedAt": "2026-12-16T22:37:20.110Z"
+    },
+    {
+      "id": "mt_user_1797461379640_81969fb853b5",
+      "firstName": "Berry",
+      "lastName": "Daniel",
+      "fullName": "Berry Daniel",
+      "name": "Berry Daniel",
+      "email": "danieldavid405288@gmail.com",
+      "phone": "+23409125793638",
+      "username": "Berry",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$b7575fcdc5685978b31eb3001364da04$131527126456459beddee569b3eacc3b6ba54a5051f876b7a346622e3d6da09e579689d23639514f289fcbd559f720e13043a57da5755158e68bbf6b9eca2e70",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797461308928_81ef2d946a0ab22a",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-16T22:48:28.928Z",
+      "activatedAt": "2026-12-16T22:49:39.640Z"
     }
   ]
 }
