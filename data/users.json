@@ -2859,6 +2859,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-16T23:00:15.027Z",
       "activatedAt": "2026-12-16T23:02:32.071Z"
+    },
+    {
+      "id": "mt_user_1797464475026_db797d17a122",
+      "firstName": "Okafor",
+      "lastName": "Anita",
+      "fullName": "Okafor Anita",
+      "name": "Okafor Anita",
+      "email": "sparktechnonology@gmail.com",
+      "phone": "+23408081429263",
+      "username": "Anita12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d71770fb98d45181fdf3b63debf59f83$a47f29e52b7393de2e18a4cda3a40743bb9ce3e2a2997e795c88687ef550e36ca0d53a323ef0bb5165360f34c0aa6098292476f7b4506953e0060dcac7e1b626",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797464177979_b7e58c546e83b25e",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-16T23:36:17.979Z",
+      "activatedAt": "2026-12-16T23:41:15.026Z"
     }
   ]
 }
