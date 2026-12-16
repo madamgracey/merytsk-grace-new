@@ -2619,6 +2619,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-16T20:37:28.223Z",
       "activatedAt": "2026-12-16T20:40:39.703Z"
+    },
+    {
+      "id": "mt_user_1797453922566_fb6cc8263149",
+      "firstName": "Queen",
+      "lastName": "Mandy",
+      "fullName": "Queen Mandy",
+      "name": "Queen Mandy",
+      "email": "queen99@gmail.com",
+      "phone": "+23408068984673",
+      "username": "Queen24",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$fb0e4ae918b0a74555b5f1835d860333$a8fd6c40600ac1726ee2d015136ae590d52dde541393cb79ff0ee38ec4a63077cbf9aa3fc5fcb95ab3a4ea7cc19e0466b90b9c53b3f9cbf383c5e4874fb53940",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797453851900_700ff9589afbfc86",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-16T20:44:11.900Z",
+      "activatedAt": "2026-12-16T20:45:22.566Z"
     }
   ]
 }
