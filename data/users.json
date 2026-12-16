@@ -2839,6 +2839,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-16T22:48:28.928Z",
       "activatedAt": "2026-12-16T22:49:39.640Z"
+    },
+    {
+      "id": "mt_user_1797462152071_c9c46282a02d",
+      "firstName": "Solomon",
+      "lastName": "Amos",
+      "fullName": "Solomon Amos",
+      "name": "Solomon Amos",
+      "email": "amossolomon365@gmail.com",
+      "phone": "+23408077204489",
+      "username": "BIGNSA",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$df118794556fd5f34330d557b20a275d$47884d7aea3b2b05e06a403a8427c5c842ba09ad1244d2cdbe1d82607f02d79242fb22d701f8a54f0e4a2832026266aaf0e78f2c601b9fb05a2f1ebf1803d1c2",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797462015027_eec416d1bbf85f67",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-16T23:00:15.027Z",
+      "activatedAt": "2026-12-16T23:02:32.071Z"
     }
   ]
 }
