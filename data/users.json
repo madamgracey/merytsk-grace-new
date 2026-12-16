@@ -2539,6 +2539,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-16T19:13:34.866Z",
       "activatedAt": "2026-12-16T19:15:50.243Z"
+    },
+    {
+      "id": "mt_user_1797449608496_539b793c477f",
+      "firstName": "OFFIONG-AWAN",
+      "lastName": "ASUQUO",
+      "fullName": "OFFIONG-AWAN ASUQUO",
+      "name": "OFFIONG-AWAN ASUQUO",
+      "email": "offiongawana@gmail.com",
+      "phone": "+23408164059321",
+      "username": "gigi",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d934342fae3ee31ac494ac7b2af587fc$e6008323f21f4f64b4d85a320e39d167c923276dfc4ea825759865d23fbbb109892f736723bf8852f962cbee756e7b8edbca4345f6dcc40fc87eff634b19ba8d",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797449552244_70bbaeb400d4e95e",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-16T19:32:32.244Z",
+      "activatedAt": "2026-12-16T19:33:28.496Z"
     }
   ]
 }
