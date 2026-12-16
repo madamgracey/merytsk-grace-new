@@ -2439,6 +2439,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-16T05:22:12.135Z",
       "activatedAt": "2026-12-16T05:24:49.034Z"
+    },
+    {
+      "id": "mt_user_1797401834222_734ede351b0f",
+      "firstName": "Kalu",
+      "lastName": "Victoria",
+      "fullName": "Kalu Victoria",
+      "name": "Kalu Victoria",
+      "email": "kaluvictoria112@gmail.com",
+      "phone": "+23408064437217",
+      "username": "mandy12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$823de5cbcd67ab128f86af7a812dcefe$28480c4c5dba096900aa5d87318e83934b84fd757fd631af98128ddfffd4238fe9dce8043e6bc22d768433c49ceb81dd996cd47c41bff16b2d0a668e6b0f572e",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797401738010_855621db5e051cc6",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-16T06:15:38.010Z",
+      "activatedAt": "2026-12-16T06:17:14.222Z"
     }
   ]
 }
