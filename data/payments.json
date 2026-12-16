@@ -21541,12 +21541,13 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "64d5fb0f20c1a861435df7672cfe4c170161f017c5d1508613193c3527b4d09d",
       "activation": true,
       "createdAt": "2026-12-16T09:08:21.416Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-16T09:38:21.000Z"
+      "activationExpiresAt": "2026-12-16T09:38:21.000Z",
+      "supersededAt": "2026-12-16T12:49:41.434Z"
     },
     {
       "id": "mt_1797413876746_0b936b406d647715",
@@ -21707,6 +21708,38 @@
       "createdAt": "2026-12-16T11:27:37.683Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-16T11:57:37.000Z"
+    },
+    {
+      "id": "mt_1797425381434_422434de4d16f664",
+      "reference": "MVTPGC202612161349401d041e1c",
+      "customerName": "DIVINE Joy",
+      "firstName": "DIVINE",
+      "lastName": "Joy",
+      "fullName": "DIVINE Joy",
+      "name": "DIVINE Joy",
+      "email": "divinejoychinenye@gmail.com",
+      "phone": "+23408085028665",
+      "username": "divinejoy",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$ecfa907ed0f3c27ff3419b5ba156e3b5$45a841bae9e5ea950d85d7f7586dc6c9be0413c5f6349a60569fec1d8e9f21c2db6d440f60ff3c69af93e29d3365571c4b9647395ad948ad3ccecf458f3ebc0a",
+      "referredBy": "queen01",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "2209520479",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "5e0414e7782587c76a20a861a0478a669339db685e6836625a426458abae0dba",
+      "activation": true,
+      "createdAt": "2026-12-16T12:49:41.434Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-16T13:19:41.000Z"
     }
   ]
 }
