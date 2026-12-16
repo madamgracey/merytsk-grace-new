@@ -9663,10 +9663,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-16T16:16:39.616Z"
+        },
+        {
+          "id": "earn_upload_1797437880248_svvsxe3mxe",
+          "reference": "upload_2026-12-16_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-16T16:18:02.067Z"
         }
       ],
-      "total": 4200,
-      "updatedAt": "2026-12-16T16:16:39.616Z"
+      "total": 5290,
+      "updatedAt": "2026-12-16T16:18:02.067Z"
     }
   }
 }
