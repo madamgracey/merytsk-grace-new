@@ -10049,16 +10049,48 @@
           "createdAt": "2026-12-16T21:34:07.560Z"
         },
         {
-          "id": "earn_recommendation_1797456909283_end3qfhac7",
-          "reference": "recommendation_2026-12-16_2026-12-16-product-39-137",
+          "id": "earn_recommendation_1797456870836_br1sbbgqpx",
+          "reference": "recommendation_2026-12-16_2026-12-16-product-83-160",
           "title": "Which product would you choose?",
           "type": "recommendation",
           "amount": 1050,
-          "createdAt": "2026-12-16T21:35:09.792Z"
+          "createdAt": "2026-12-16T21:34:31.658Z"
+        },
+        {
+          "id": "earn_recommendation_1797456880099_cipsj09zr5",
+          "reference": "recommendation_2026-12-16_2026-12-16-product-158-163",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-16T21:34:40.732Z"
+        },
+        {
+          "id": "earn_recommendation_1797456892699_omoy5pkmye",
+          "reference": "recommendation_2026-12-16_2026-12-16-product-105-134",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-16T21:34:53.193Z"
+        },
+        {
+          "id": "earn_recommendation_1797456903948_uh584jvdlm",
+          "reference": "recommendation_2026-12-16_2026-12-16-product-114-135",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-16T21:35:04.439Z"
+        },
+        {
+          "id": "earn_recommendation_1797456917356_n1nw6s1gv8",
+          "reference": "recommendation_2026-12-16_2026-12-16-product-159-142",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-16T21:35:18.787Z"
         }
       ],
-      "total": 8640,
-      "updatedAt": "2026-12-16T21:35:09.792Z"
+      "total": 12840,
+      "updatedAt": "2026-12-16T21:35:18.787Z"
     }
   }
 }
