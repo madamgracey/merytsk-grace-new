@@ -2699,6 +2699,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-16T21:07:15.634Z",
       "activatedAt": "2026-12-16T21:17:41.752Z"
+    },
+    {
+      "id": "mt_user_1797456298022_562e1d963090",
+      "firstName": "Joan",
+      "lastName": "Cletus",
+      "fullName": "Joan Cletus",
+      "name": "Joan Cletus",
+      "email": "avwerosuocletus38@gmail.com",
+      "phone": "+23407055544924",
+      "username": "Joan22",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d92df4fe18bde738be99fe7b9f487b9c$d761db9fa735d6b744201c1625cb38651c56656f3ed991e5bf1ebec44d5470f97ff9ef984b467462f84b505b3a72e2a672d49f2ed12a1ec22c27d227dc6d6282",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797456198651_686280b0453baae6",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-16T21:23:18.651Z",
+      "activatedAt": "2026-12-16T21:24:58.022Z"
     }
   ]
 }
