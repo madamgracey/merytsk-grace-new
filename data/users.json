@@ -2579,6 +2579,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-16T20:30:42.884Z",
       "activatedAt": "2026-12-16T20:31:52.258Z"
+    },
+    {
+      "id": "mt_user_1797453560097_b775a42224d3",
+      "firstName": "Grace",
+      "lastName": "Chizaram",
+      "fullName": "Grace Chizaram",
+      "name": "Grace Chizaram",
+      "email": "gracechizaramollawa@gmail.com",
+      "phone": "+23407079439269",
+      "username": "Grace",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$7f363b1aa8dcd302286b94b0465b246c$c076a4729092f59e425c4926d79cf120b341f43c2ba9480061d6bbe58c3555f7f3d73cc47484c76eb501490829941056c06ae3eeb3b40bde4d57196b162f10a8",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797453477572_7c3b35c3ec0696b2",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-16T20:37:57.573Z",
+      "activatedAt": "2026-12-16T20:39:20.097Z"
     }
   ]
 }
