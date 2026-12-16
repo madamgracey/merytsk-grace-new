@@ -2639,6 +2639,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-16T20:44:11.900Z",
       "activatedAt": "2026-12-16T20:45:22.566Z"
+    },
+    {
+      "id": "mt_user_1797454038054_a27109bf6e31",
+      "firstName": "Boluwatife",
+      "lastName": "Precious",
+      "fullName": "Boluwatife Precious",
+      "name": "Boluwatife Precious",
+      "email": "kanyinsolamii816@gmail.com",
+      "phone": "+23407046149201",
+      "username": "Tifehh",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e611297cf7b1d0959c1231d721a50145$5700a4f5e299575390d3de18a2b8e510527059a8f669f8ec47e64723bc5145ee06782b81f84b655d57d1424d638ba409c5fe071542b0cf220c973b1974c838fd",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797453855255_4e5509769ebc7ee1",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-16T20:44:15.255Z",
+      "activatedAt": "2026-12-16T20:47:18.054Z"
     }
   ]
 }
