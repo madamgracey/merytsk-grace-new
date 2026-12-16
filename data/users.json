@@ -2519,6 +2519,26 @@
       "referredBy": "",
       "createdAt": "2026-12-16T16:12:31.834Z",
       "activatedAt": "2026-12-16T16:14:49.048Z"
+    },
+    {
+      "id": "mt_user_1797448550244_02ed51a7e823",
+      "firstName": "Ochuko",
+      "lastName": "Endurance",
+      "fullName": "Ochuko Endurance",
+      "name": "Ochuko Endurance",
+      "email": "ochukoendurance8@gmail.com",
+      "phone": "+23408078859263",
+      "username": "End80",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$b24e9f6a2d5098d7ba51922e6d407f77$9824fba3171b9217e3d591713e76e0325a743db2dd2dd92ec349aa16b9a037c18582383cb16dc16f7796d1f0f1f021da21438cebc5ade11b4b539082f19b1243",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797448414866_0b257e773f6f04d9",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-16T19:13:34.866Z",
+      "activatedAt": "2026-12-16T19:15:50.243Z"
     }
   ]
 }
