@@ -10469,10 +10469,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-16T22:35:20.653Z"
+        },
+        {
+          "id": "earn_upload_1797460621983_tf42yq60n2",
+          "reference": "upload_2026-12-16_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-16T22:37:04.067Z"
         }
       ],
-      "total": 4200,
-      "updatedAt": "2026-12-16T22:35:20.653Z"
+      "total": 5290,
+      "updatedAt": "2026-12-16T22:37:04.067Z"
     }
   }
 }
