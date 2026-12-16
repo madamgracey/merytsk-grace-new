@@ -9671,10 +9671,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-16T16:18:02.067Z"
+        },
+        {
+          "id": "earn_upload_1797437884595_krbcmkjhbp",
+          "reference": "upload_2026-12-16_2",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-16T16:18:06.285Z"
         }
       ],
-      "total": 5290,
-      "updatedAt": "2026-12-16T16:18:02.067Z"
+      "total": 6380,
+      "updatedAt": "2026-12-16T16:18:06.285Z"
     }
   }
 }
