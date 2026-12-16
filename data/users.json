@@ -2499,6 +2499,26 @@
       "referredBy": "haramiide1",
       "createdAt": "2026-12-16T15:41:55.616Z",
       "activatedAt": "2026-12-16T15:44:03.718Z"
+    },
+    {
+      "id": "mt_user_1797437689048_16ff692be5ac",
+      "firstName": "Fatima",
+      "lastName": "Alfa",
+      "fullName": "Fatima Alfa",
+      "name": "Fatima Alfa",
+      "email": "alfafatima355@gmail.com",
+      "phone": "+23408028061211",
+      "username": "Fatima",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$75bc86127720ffa31a02b98c2edf1d36$a9e4555a0d8018ba570cf4e414b61fa7689d8a9e6eca7db63b51a006d02b29253aa4a28e83cdd5f5decb697a74de2a93c68238d75ab9ed5fa4cfc69cf376ea88",
+      "packageId": "master",
+      "activationAmount": 15500,
+      "status": "active",
+      "paymentId": "mt_1797437551834_e7cecfb414934b75",
+      "referredBy": "",
+      "createdAt": "2026-12-16T16:12:31.834Z",
+      "activatedAt": "2026-12-16T16:14:49.048Z"
     }
   ]
 }
