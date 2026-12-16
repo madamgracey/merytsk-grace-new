@@ -2659,6 +2659,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-16T20:44:15.255Z",
       "activatedAt": "2026-12-16T20:47:18.054Z"
+    },
+    {
+      "id": "mt_user_1797454979281_524ced4e918b",
+      "firstName": "Angel",
+      "lastName": "Chigbo",
+      "fullName": "Angel Chigbo",
+      "name": "Angel Chigbo",
+      "email": "joychigbo461@gmail.com",
+      "phone": "+23407017299405",
+      "username": "Chizy50",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9b4f52fc93b651f1f947105cc98c0d0c$79ef707a2a7d6a0e5d5ffe840836482641364cca02e0ed6e52af6399476a7660c342beefb9f43bae93147a8d015adf12be2695f7730526d1eb76de9233f63258",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797454761693_68b043d2e0ecf801",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-16T20:59:21.693Z",
+      "activatedAt": "2026-12-16T21:02:59.281Z"
     }
   ]
 }
