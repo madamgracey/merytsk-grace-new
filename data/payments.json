@@ -18356,12 +18356,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "766cf7d508b1e9cbd9f1920a7ef4b345a8bc7b71c5ee68fa2e656f70afba9c49",
       "activation": true,
       "createdAt": "2026-12-14T13:40:13.266Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-14T14:10:13.000Z"
+      "activationExpiresAt": "2026-12-14T14:10:13.000Z",
+      "supersededAt": "2026-12-16T21:36:26.727Z"
     },
     {
       "id": "mt_1797257977179_d522cb5c7087239d",
@@ -23214,6 +23215,38 @@
       "createdAt": "2026-12-16T21:30:55.653Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-16T22:00:55.000Z"
+    },
+    {
+      "id": "mt_1797456986727_d20cb40c94ab72fa",
+      "reference": "MVTPGC20261216223625b1982e33",
+      "customerName": "Godspower Victor",
+      "firstName": "Godspower",
+      "lastName": "Victor",
+      "fullName": "Godspower Victor",
+      "name": "Godspower Victor",
+      "email": "godstimeedeken97@gmail.com",
+      "phone": "+23409037688578",
+      "username": "Vicky123",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$12dcfa707ae4337fdcd04a2e4c1a3832$8296e89adbb549eea925d25fc27811d9bd4a9b9d0e9aed829d8e18bd05548259ec934cfbca998863dfc5d9696f36cafc8a90cf37b70207fa5d2b671f6886baaa",
+      "referredBy": "queen01",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "0146018301",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "cf4a9f23551eefab229c91e85c00be8ad0f8e9e443330f66f9663c4d481e88f5",
+      "activation": true,
+      "createdAt": "2026-12-16T21:36:26.727Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-16T22:06:26.000Z"
     }
   ]
 }
