@@ -23274,12 +23274,13 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "cf0b3673d25c309745e6b834b65bbd9850c5c677bf2bfd9a8ede3e0a68274ee8",
       "activation": true,
       "createdAt": "2026-12-16T21:40:28.367Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-16T22:10:28.000Z"
+      "activationExpiresAt": "2026-12-16T22:10:28.000Z",
+      "supersededAt": "2026-12-16T22:29:21.512Z"
     },
     {
       "id": "mt_1797457388378_8e4725533180d6f3",
@@ -23454,6 +23455,38 @@
       "createdAt": "2026-12-16T22:24:25.127Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-16T22:54:25.000Z"
+    },
+    {
+      "id": "mt_1797460161512_e7c35aed55e9b18b",
+      "reference": "MVTPGC202612162329209054c61c",
+      "customerName": "Damilola Emmanuel",
+      "firstName": "Damilola",
+      "lastName": "Emmanuel",
+      "fullName": "Damilola Emmanuel",
+      "name": "Damilola Emmanuel",
+      "email": "emmanueldamilola001@gmail.com",
+      "phone": "+23408148624670",
+      "username": "Edamilola1",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d69a4c6353b2608991b4e76e9ff35e5d$d62ba7351fe7789b1d8e79684c594dbca99348c84861144fb5db798c56f9271416657fe1dd737d41168d408bba9f0ae1707171396d0fb351079ad4c9e855ad9b",
+      "referredBy": "queen01",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "0229461426",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "e0608e0e71372a8f29d94e777ddebc905d65a10ad6787ddc7c59ac59ba90b156",
+      "activation": true,
+      "createdAt": "2026-12-16T22:29:21.512Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-16T22:59:21.000Z"
     }
   ]
 }
