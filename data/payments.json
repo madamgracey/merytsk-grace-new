@@ -19743,12 +19743,13 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "e119b0418c98070f675c7480946151c38ed4c928eaa9cb2461f5f9ba5cab098a",
       "activation": true,
       "createdAt": "2026-12-15T12:57:23.545Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-15T13:27:23.000Z"
+      "activationExpiresAt": "2026-12-15T13:27:23.000Z",
+      "supersededAt": "2026-12-16T14:40:40.802Z"
     },
     {
       "id": "mt_1797339446795_f1c3674577eabd74",
@@ -21939,6 +21940,38 @@
       "createdAt": "2026-12-16T14:36:17.372Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-16T15:06:17.000Z"
+    },
+    {
+      "id": "mt_1797432040802_f283d36f00ec9c88",
+      "reference": "MVTPGC202612161540402c426917",
+      "customerName": "Anita Bensi",
+      "firstName": "Anita",
+      "lastName": "Bensi",
+      "fullName": "Anita Bensi",
+      "name": "Anita Bensi",
+      "email": "anitaosueke94@gmail.com",
+      "phone": "+23408052520745",
+      "username": "Blissfully",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$fcedad4dfef2969ca17b8a45ef444b20$1cbdb4f0a1507661d9bce5d79962c6c36cfdb29f32df8c23017d88c8519b9ea2c9c94eefe39da99f93d4ad6224349c849aa2bbebabac3ee8d3143e5bc0e249df",
+      "referredBy": "queen01",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "1189621437",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "8a47789797ee59fc1bf3e1fd3ebe4c79613302248dfc15810402ff0e5ead8d97",
+      "activation": true,
+      "createdAt": "2026-12-16T14:40:40.802Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-16T15:10:40.000Z"
     }
   ]
 }
