@@ -2679,6 +2679,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-16T20:59:21.693Z",
       "activatedAt": "2026-12-16T21:02:59.281Z"
+    },
+    {
+      "id": "mt_user_1797455861752_111aa2b621ce",
+      "firstName": "Oguma",
+      "lastName": "Friday",
+      "fullName": "Oguma Friday",
+      "name": "Oguma Friday",
+      "email": "jessicabukowski934@gmil.com",
+      "phone": "+23407010582569",
+      "username": "Rosie12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$664c5ef9451a3686d7849b102835f16a$539208fc468143db75873a315caff55ff5977ad1bb012c4db0146233026f338950f333c1d4abf3ea2c6436657c79b284ba9c853ab8f56c10e22c7f86083be22c",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797455235634_83d6bff0e054296b",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-16T21:07:15.634Z",
+      "activatedAt": "2026-12-16T21:17:41.752Z"
     }
   ]
 }
