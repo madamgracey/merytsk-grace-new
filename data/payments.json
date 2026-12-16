@@ -23294,7 +23294,6 @@
       "username": "Princepaul",
       "country": "Nigeria",
       "countryCode": "+234",
-      "passwordHash": "scrypt$65b2fe6c0ab650539a2f8ad264489bf7$513c860be07b77888a0625243e5cfd6aa228483d893751a0317e66d9e6964fef4f649fd923fa26458226e33ece35821f72086266072bdc057a6298d60f3eb8e7",
       "referredBy": "queen01",
       "packageId": "trial",
       "amount": 3500,
@@ -23306,11 +23305,11 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "approved",
       "statusTokenHash": "fa98c532477f4ac9e33871d59e0ac613c9b82ff603ad0370046c33e989332b8d",
       "activation": true,
       "createdAt": "2026-12-16T21:43:08.378Z",
-      "processedAt": null,
+      "processedAt": "2026-12-16T21:54:08.890Z",
       "activationExpiresAt": "2026-12-16T22:13:08.000Z"
     },
     {
