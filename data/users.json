@@ -2599,6 +2599,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-16T20:37:57.573Z",
       "activatedAt": "2026-12-16T20:39:20.097Z"
+    },
+    {
+      "id": "mt_user_1797453639704_72408d52d939",
+      "firstName": "Blessing",
+      "lastName": "Blessed",
+      "fullName": "Blessing Blessed",
+      "name": "Blessing Blessed",
+      "email": "e4003422@gmail.com",
+      "phone": "+23408129164279",
+      "username": "Blessing20",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9a24559a9628d412c4bca320c54904ba$7973edf5cb904f74cc9d2d5f25f9d6085a891241f9809edc0c429720669c0d5d4f29d50b7e39395c4e78b82871af5859a5c83a07c26438b51b729df136af423d",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797453448223_83abcc3f500e9273",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-16T20:37:28.223Z",
+      "activatedAt": "2026-12-16T20:40:39.703Z"
     }
   ]
 }
