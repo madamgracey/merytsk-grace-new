@@ -480,12 +480,23 @@ $("confirmRecommendation").addEventListener("click",()=>{
   toast("Recommendation completed! ₦1,050 added to your balance.");
 });
 
+/* UPDATED DASHBOARD NAVIGATION */
+function navigateMerrytask(page){
+  location.hash = "#" + page;
+
+  document.dispatchEvent(new CustomEvent("merrytask:navigate",{
+    detail:{page}
+  }));
+}
+
 $("backButton").addEventListener("click",()=>{
-  if(history.length>1)history.back();else location.hash="#dashboard";
+  navigateMerrytask("dashboard");
 });
+
 $("upgradeButton").addEventListener("click",()=>{
-  location.hash="#activation";
+  navigateMerrytask("activation");
 });
+
 $("viewAll").addEventListener("click",()=>{
   renderHistory.expanded=!renderHistory.expanded;renderHistory();
 });
