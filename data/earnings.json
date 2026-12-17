@@ -6245,10 +6245,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-17T05:14:05.315Z"
+        },
+        {
+          "id": "earn_recommendation_1797484454005_oys24t4lpo",
+          "reference": "recommendation_2026-12-17_2026-12-17-product-103-120",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-17T05:14:14.160Z"
         }
       ],
-      "total": 99050,
-      "updatedAt": "2026-12-17T05:14:05.315Z"
+      "total": 100100,
+      "updatedAt": "2026-12-17T05:14:14.160Z"
     },
     "mt_user_1797025743817_f8193d4177d5": {
       "transactions": [
