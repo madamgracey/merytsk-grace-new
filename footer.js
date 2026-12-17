@@ -1,5 +1,5 @@
 
-/* MERRYTASK GLOBAL FOOTER V2 */
+/* MERRYTask GLOBAL FOOTER */
 (() => {
   'use strict';
 
@@ -13,11 +13,12 @@
 
   css.textContent = `
     #${ROOT_ID} {
-      --ft-bg: var(--card, #ffffff);
-      --ft-border: var(--line, #e6e7ed);
-      --ft-muted: #898d99;
-      --ft-active: var(--navy, #15143f);
-      --ft-gold: var(--gold, #ffbf32);
+      --ft-bg: #ffffff;
+      --ft-border: #e6e7ed;
+      --ft-muted: #747987;
+      --ft-active: #15143f;
+      --ft-gold: #ffbf32;
+      --ft-active-bg: #15143f;
 
       position: fixed;
       z-index: 9999;
@@ -26,7 +27,7 @@
       transform: translateX(-50%);
       width: 100%;
       max-width: 900px;
-      height: 76px;
+      height: calc(72px + env(safe-area-inset-bottom));
       padding: 4px 12px env(safe-area-inset-bottom);
       display: grid;
       grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -35,14 +36,16 @@
       border-top: 1px solid var(--ft-border);
       font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
       box-sizing: border-box;
+      -webkit-font-smoothing: antialiased;
     }
 
     :root[data-theme="dark"] #${ROOT_ID} {
       --ft-bg: #191b23;
       --ft-border: #303440;
       --ft-muted: #a4a8b5;
-      --ft-active: #f5f0e6;
-      --ft-gold: #f8b719;
+      --ft-active: #f0f1f5;
+      --ft-gold: #e9b84f;
+      --ft-active-bg: #34394b;
     }
 
     #${ROOT_ID} *,
@@ -53,15 +56,15 @@
 
     #${ROOT_ID} .ft-item {
       position: relative;
+      min-width: 0;
       width: 100%;
       height: 100%;
-      min-width: 0;
-      padding: 3px 0;
+      padding: 3px 0 2px;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 5px;
+      gap: 4px;
       border: 0;
       background: transparent;
       color: var(--ft-muted);
@@ -71,8 +74,8 @@
     }
 
     #${ROOT_ID} .ft-icon-wrap {
-      width: 38px;
-      height: 38px;
+      width: 34px;
+      height: 34px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -82,9 +85,8 @@
     }
 
     #${ROOT_ID} .ft-icon {
-      width: 25px;
-      height: 25px;
-      display: block;
+      width: 23px;
+      height: 23px;
       fill: none;
       stroke: currentColor;
       stroke-width: 1.9;
@@ -93,10 +95,11 @@
     }
 
     #${ROOT_ID} .ft-label {
-      font-size: 14px;
+      font-size: 12px;
       font-weight: 750;
       line-height: 1;
-      letter-spacing: -.35px;
+      letter-spacing: -.3px;
+      white-space: nowrap;
     }
 
     #${ROOT_ID} .ft-item.active {
@@ -104,23 +107,24 @@
     }
 
     #${ROOT_ID} .ft-item.active .ft-icon-wrap {
-      width: 48px;
-      height: 48px;
+      width: 43px;
+      height: 43px;
       color: #ffffff;
-      background: #171442;
+      background: var(--ft-active-bg);
     }
 
     :root[data-theme="dark"] #${ROOT_ID} .ft-item.active .ft-icon-wrap {
-      color: #171442;
-      background: #f8b719;
+      color: #171a2b;
+      background: var(--ft-gold);
     }
 
     #${ROOT_ID} .ft-item.active .ft-icon {
-      width: 26px;
-      height: 26px;
+      width: 23px;
+      height: 23px;
+      stroke-width: 2.1;
     }
 
-    /* Center Loan icon */
+    /* Center Loan item */
     #${ROOT_ID} .ft-item.loan-item {
       justify-content: flex-start;
       gap: 3px;
@@ -128,23 +132,19 @@
     }
 
     #${ROOT_ID} .ft-item.loan-item .ft-icon-wrap {
-      width: 66px;
-      height: 66px;
+      width: 60px;
+      height: 60px;
       margin-top: -20px;
-      color: #171442;
+      color: #15143f;
       background: var(--ft-gold);
-      border: 7px solid var(--ft-bg);
-      box-shadow: 0 5px 18px rgba(20, 20, 40, .08);
+      border: 6px solid var(--ft-bg);
+      box-shadow: 0 5px 18px rgba(21, 20, 63, .09);
     }
 
     #${ROOT_ID} .ft-item.loan-item .ft-icon {
-      width: 37px;
-      height: 37px;
+      width: 34px;
+      height: 34px;
       stroke-width: 1.9;
-    }
-
-    #${ROOT_ID} .ft-item.loan-item .ft-label {
-      margin-top: 0;
     }
 
     #${ROOT_ID} .ft-item.loan-item.active {
@@ -152,52 +152,50 @@
     }
 
     #${ROOT_ID} .ft-item.loan-item.active .ft-icon-wrap {
-      color: #171442;
+      color: #15143f;
       background: var(--ft-gold);
-    }
-
-    @media (min-width: 541px) {
-      #${ROOT_ID} {
-        padding-left: 34px;
-        padding-right: 34px;
-      }
     }
 
     @media (max-width: 540px) {
       #${ROOT_ID} {
-        height: 72px;
-        padding-left: 9px;
-        padding-right: 9px;
-      }
-
-      #${ROOT_ID} .ft-label {
-        font-size: 13px;
+        height: calc(70px + env(safe-area-inset-bottom));
+        padding-left: 7px;
+        padding-right: 7px;
       }
 
       #${ROOT_ID} .ft-icon-wrap {
-        width: 35px;
-        height: 35px;
+        width: 32px;
+        height: 32px;
       }
 
       #${ROOT_ID} .ft-icon {
-        width: 24px;
-        height: 24px;
+        width: 22px;
+        height: 22px;
+      }
+
+      #${ROOT_ID} .ft-label {
+        font-size: 11px;
       }
 
       #${ROOT_ID} .ft-item.active .ft-icon-wrap {
-        width: 46px;
-        height: 46px;
+        width: 41px;
+        height: 41px;
       }
 
       #${ROOT_ID} .ft-item.loan-item .ft-icon-wrap {
-        width: 66px;
-        height: 66px;
+        width: 58px;
+        height: 58px;
       }
     }
 
     @media (max-width: 380px) {
       #${ROOT_ID} .ft-label {
-        font-size: 12px;
+        font-size: 10px;
+      }
+
+      #${ROOT_ID} .ft-item.loan-item .ft-icon-wrap {
+        width: 54px;
+        height: 54px;
       }
     }
   `;
@@ -211,13 +209,14 @@
       <path d="M9.5 21v-7h5v7"/>
     `,
 
-    /* Modern Earn icon: simple rising activity bars with trend arrow */
+    /* Redesigned Earn icon: modern rising activity chart */
     earn: `
-      <path d="M4 19V13"/>
-      <path d="M10 19V9"/>
-      <path d="M16 19V5"/>
-      <path d="m4 9 5-4 5 2 6-5"/>
-      <path d="M15 2h5v5"/>
+      <rect x="3" y="3" width="18" height="18" rx="4"/>
+      <path d="M7 16.5v-3"/>
+      <path d="M12 16.5V9"/>
+      <path d="M17 16.5V6"/>
+      <path d="m6.5 9 3.2-2.5 3.1 1.8 4.7-3"/>
+      <path d="M15.5 5.3h2v2"/>
     `,
 
     loan: `
