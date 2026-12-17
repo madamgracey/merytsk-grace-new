@@ -1,5 +1,5 @@
- 
-/* MERRYTASK GLOBAL FOOTER */
+
+/* MERRYTASK GLOBAL FOOTER V2 */
 (() => {
   'use strict';
 
@@ -13,11 +13,11 @@
 
   css.textContent = `
     #${ROOT_ID} {
-      --ft-bg: #ffffff;
-      --ft-border: #eeeeF2;
+      --ft-bg: var(--card, #ffffff);
+      --ft-border: var(--line, #e6e7ed);
       --ft-muted: #898d99;
-      --ft-active: #171442;
-      --ft-gold: #ffc33d;
+      --ft-active: var(--navy, #15143f);
+      --ft-gold: var(--gold, #ffbf32);
 
       position: fixed;
       z-index: 9999;
@@ -26,21 +26,21 @@
       transform: translateX(-50%);
       width: 100%;
       max-width: 900px;
-      height: 94px;
-      padding: 0 14px env(safe-area-inset-bottom);
+      height: 76px;
+      padding: 4px 12px env(safe-area-inset-bottom);
       display: grid;
-      grid-template-columns: repeat(5, 1fr);
+      grid-template-columns: repeat(5, minmax(0, 1fr));
       align-items: center;
       background: var(--ft-bg);
       border-top: 1px solid var(--ft-border);
-      font-family: Inter, Arial, sans-serif;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
       box-sizing: border-box;
     }
 
     :root[data-theme="dark"] #${ROOT_ID} {
-      --ft-bg: #111111;
-      --ft-border: #292929;
-      --ft-muted: #a8a29a;
+      --ft-bg: #191b23;
+      --ft-border: #303440;
+      --ft-muted: #a4a8b5;
       --ft-active: #f5f0e6;
       --ft-gold: #f8b719;
     }
@@ -55,12 +55,13 @@
       position: relative;
       width: 100%;
       height: 100%;
-      padding: 5px 0 7px;
+      min-width: 0;
+      padding: 3px 0;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 7px;
+      gap: 5px;
       border: 0;
       background: transparent;
       color: var(--ft-muted);
@@ -70,30 +71,32 @@
     }
 
     #${ROOT_ID} .ft-icon-wrap {
-      width: 48px;
-      height: 48px;
+      width: 38px;
+      height: 38px;
       display: flex;
       align-items: center;
       justify-content: center;
       border-radius: 50%;
       flex-shrink: 0;
+      transition: background .2s ease, color .2s ease;
     }
 
     #${ROOT_ID} .ft-icon {
-      width: 31px;
-      height: 31px;
+      width: 25px;
+      height: 25px;
+      display: block;
       fill: none;
       stroke: currentColor;
-      stroke-width: 2;
+      stroke-width: 1.9;
       stroke-linecap: round;
       stroke-linejoin: round;
     }
 
     #${ROOT_ID} .ft-label {
-      font-size: 16px;
+      font-size: 14px;
       font-weight: 750;
       line-height: 1;
-      letter-spacing: -.4px;
+      letter-spacing: -.35px;
     }
 
     #${ROOT_ID} .ft-item.active {
@@ -101,8 +104,8 @@
     }
 
     #${ROOT_ID} .ft-item.active .ft-icon-wrap {
-      width: 58px;
-      height: 58px;
+      width: 48px;
+      height: 48px;
       color: #ffffff;
       background: #171442;
     }
@@ -113,31 +116,35 @@
     }
 
     #${ROOT_ID} .ft-item.active .ft-icon {
-      width: 32px;
-      height: 32px;
+      width: 26px;
+      height: 26px;
     }
 
-    /* Center Loan button */
+    /* Center Loan icon */
     #${ROOT_ID} .ft-item.loan-item {
       justify-content: flex-start;
-      gap: 8px;
+      gap: 3px;
       padding-top: 0;
     }
 
     #${ROOT_ID} .ft-item.loan-item .ft-icon-wrap {
-      width: 80px;
-      height: 80px;
-      margin-top: -29px;
+      width: 66px;
+      height: 66px;
+      margin-top: -20px;
       color: #171442;
       background: var(--ft-gold);
-      border: 8px solid var(--ft-bg);
-      box-shadow: 0 8px 28px rgba(20, 20, 40, .10);
+      border: 7px solid var(--ft-bg);
+      box-shadow: 0 5px 18px rgba(20, 20, 40, .08);
     }
 
     #${ROOT_ID} .ft-item.loan-item .ft-icon {
-      width: 47px;
-      height: 47px;
-      stroke-width: 2;
+      width: 37px;
+      height: 37px;
+      stroke-width: 1.9;
+    }
+
+    #${ROOT_ID} .ft-item.loan-item .ft-label {
+      margin-top: 0;
     }
 
     #${ROOT_ID} .ft-item.loan-item.active {
@@ -149,20 +156,42 @@
       background: var(--ft-gold);
     }
 
+    @media (min-width: 541px) {
+      #${ROOT_ID} {
+        padding-left: 34px;
+        padding-right: 34px;
+      }
+    }
+
     @media (max-width: 540px) {
       #${ROOT_ID} {
-        height: 94px;
-        padding-left: 8px;
-        padding-right: 8px;
+        height: 72px;
+        padding-left: 9px;
+        padding-right: 9px;
       }
 
       #${ROOT_ID} .ft-label {
-        font-size: 14px;
+        font-size: 13px;
+      }
+
+      #${ROOT_ID} .ft-icon-wrap {
+        width: 35px;
+        height: 35px;
+      }
+
+      #${ROOT_ID} .ft-icon {
+        width: 24px;
+        height: 24px;
+      }
+
+      #${ROOT_ID} .ft-item.active .ft-icon-wrap {
+        width: 46px;
+        height: 46px;
       }
 
       #${ROOT_ID} .ft-item.loan-item .ft-icon-wrap {
-        width: 80px;
-        height: 80px;
+        width: 66px;
+        height: 66px;
       }
     }
 
@@ -182,12 +211,13 @@
       <path d="M9.5 21v-7h5v7"/>
     `,
 
+    /* Modern Earn icon: simple rising activity bars with trend arrow */
     earn: `
-      <rect x="3.5" y="2.5" width="17" height="19" rx="3"/>
-      <path d="m7 8 1.7 1.7L11.5 7"/>
-      <path d="M13.5 8H17"/>
-      <path d="m7 15 1.7 1.7 2.8-2.7"/>
-      <path d="M13.5 15H17"/>
+      <path d="M4 19V13"/>
+      <path d="M10 19V9"/>
+      <path d="M16 19V5"/>
+      <path d="m4 9 5-4 5 2 6-5"/>
+      <path d="M15 2h5v5"/>
     `,
 
     loan: `
