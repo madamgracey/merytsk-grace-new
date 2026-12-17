@@ -1,5 +1,5 @@
    b
-/* MERRYTask GLOBAL FOOTER — ACTIVATION-GATED */
+/* MERRYTask GLOBAL LFOOTER — ACTIVATION-GATED */
 (() => {
   'use strict';
 
