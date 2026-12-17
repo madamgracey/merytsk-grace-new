@@ -1,1 +1,738 @@
-i
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Merrytask Dashboard</title>
+<style>
+:root{
+  --bg:#ffffff;
+  --card:#ffffff;
+  --surface:#f7f7fa;
+  --ink:#17171d;
+  --muted:#747987;
+  --line:#e6e7ed;
+  --navy:#15143f;
+  --gold:#ffbf32;
+  --pale:#fff2cf;
+  --lav:#efedff;
+  --wallet-bg:linear-gradient(125deg,#fff3d3 0%,#ffebbb 100%);
+  --wallet-ink:#171638;
+  --wallet-border:#f3dfad;
+  --wallet-shadow:0 8px 24px rgba(21,20,63,.06);
+  --ref-bg:#fff2cf;
+  --ref-ink:#15143f;
+  --ref-sub:#55536c;
+  --raffle-bg:#efedff;
+  --raffle-ink:#15143f;
+  --gift-bg:#15143f;
+  --gift-ink:#ffbf32;
+  --check-bg:#ffffff;
+  --check-day:#4b48b5;
+  --claim-bg:#20202b;
+  --claim-ink:#ffffff;
+  --box-bg:#15143f;
+  --box-ink:#ffffff;
+  --box-muted:#c8c8e8;
+  --package-benefit:#25254c;
+  --tag-bg:#efedff;
+  --tag-ink:#15143f;
+  --payment-hero:#15143f;
+  --payment-status:#efedff;
+  --account-bg:#efedff;
+  --account-ink:#15143f;
+  --pulse-bg:#fff2d6;
+  --pulse-ink:#c28a00;
+}
+:root[data-theme=dark]{
+  --bg:#101116;
+  --card:#191b23;
+  --surface:#20232d;
+  --ink:#f0f1f5;
+  --muted:#a4a8b5;
+  --line:#303440;
+  --navy:#171a2b;
+  --gold:#e9b84f;
+  --pale:#292b35;
+  --lav:#242735;
+  --wallet-bg:linear-gradient(135deg,#252a38 0%,#202533 55%,#1b202c 100%);
+  --wallet-ink:#f5f0df;
+  --wallet-border:#3b4352;
+  --wallet-shadow:0 10px 28px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.035);
+  --ref-bg:#252a38;
+  --ref-ink:#f5f0df;
+  --ref-sub:#c0c4d0;
+  --raffle-bg:#242735;
+  --raffle-ink:#f0f1f5;
+  --gift-bg:#34394b;
+  --gift-ink:#f1c66b;
+  --check-bg:#191b23;
+  --check-day:#343a57;
+  --claim-bg:#34394a;
+  --claim-ink:#f5f5f7;
+  --box-bg:#202536;
+  --box-ink:#f5f5f7;
+  --box-muted:#c0c5d4;
+  --package-benefit:#e5e7ef;
+  --tag-bg:#30364a;
+  --tag-ink:#e9d49c;
+  --payment-hero:#252b3b;
+  --payment-status:#292e3d;
+  --account-bg:#292f40;
+  --account-ink:#f2e8cc;
+  --pulse-bg:#383544;
+  --pulse-ink:#e8c16c;
+}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  font-size:14px;
+  letter-spacing:-.25px;
+  -webkit-font-smoothing:antialiased;
+}
+button{font:inherit;cursor:pointer}
+.shell{
+  width:100%;
+  max-width:900px;
+  margin:0 auto;
+  min-height:100vh;
+  padding-bottom:85px;
+}
+.header{
+  min-height:70px;
+  padding:12px 34px;
+  display:flex;
+  align-items:center;
+  gap:9px;
+  background:var(--card);
+  border-bottom:1px solid var(--line);
+  position:sticky;
+  top:0;
+  z-index:5;
+}
+.logo{width:40px;height:44px;flex-shrink:0}
+.brand{
+  font-size:21px;
+  font-weight:900;
+  letter-spacing:-.8px;
+  margin-right:auto;
+}
+.headbtn{
+  height:42px;
+  min-width:42px;
+  padding:0 10px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:var(--surface);
+  color:var(--ink);
+  font-size:14px;
+  font-weight:800;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:6px;
+}
+.headbtn svg{width:19px;height:19px}
+.content,.activation{padding:25px 34px 35px}
+.title{
+  font-size:clamp(27px,5vw,34px);
+  line-height:1.12;
+  letter-spacing:-1.2px;
+  font-weight:900;
+  margin:12px 0 9px;
+}
+.sub{
+  font-size:15px;
+  line-height:1.55;
+  color:var(--muted);
+  margin:0 0 24px;
+}
+.wallet{
+  border-radius:22px;
+  background:var(--wallet-bg);
+  border:1px solid var(--wallet-border);
+  box-shadow:var(--wallet-shadow);
+  padding:20px;
+  display:grid;
+  grid-template-columns:82px 1fr;
+  gap:14px;
+  align-items:center;
+  margin-bottom:22px;
+  color:var(--wallet-ink);
+}
+.walletart{width:78px;max-width:100%}
+.walletart rect:first-child{
+  fill:var(--surface);
+  stroke:var(--wallet-ink);
+}
+.walletart circle{fill:var(--pulse-bg)}
+.eyebrow{
+  font-size:11px;
+  letter-spacing:1px;
+  font-weight:900;
+  color:var(--wallet-ink);
+  margin:0 0 7px;
+}
+.balance{
+  font-size:clamp(27px,6vw,36px);
+  font-weight:950;
+  letter-spacing:-1.5px;
+  color:var(--wallet-ink);
+  margin:0 0 5px;
+}
+.walletcopy{
+  font-size:13px;
+  line-height:1.45;
+  color:var(--wallet-ink);
+  opacity:.82;
+  margin:0;
+}
+.actions{
+  grid-column:1/-1;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+  margin-top:3px;
+}
+.btn{
+  border:0;
+  border-radius:12px;
+  min-height:50px;
+  padding:11px 14px;
+  background:var(--gold);
+  color:#252016;
+  font-size:14px;
+  font-weight:900;
+}
+.btn.alt{
+  background:var(--card);
+  border:1px solid var(--line);
+  color:var(--ink);
+}
+.referral{
+  display:block;
+  width:100%;
+  border:0;
+  background:transparent;
+  padding:0;
+  margin:0 0 22px;
+  border-radius:20px;
+  overflow:hidden;
+}
+.referral svg{width:100%;display:block}
+.referral .ref-bg{fill:var(--ref-bg)}
+.referral .ref-title{fill:var(--ref-ink)}
+.referral .ref-sub{fill:var(--ref-sub)}
+.raffle{
+  background:var(--raffle-bg);
+  border:1px solid var(--line);
+  border-radius:20px;
+  padding:19px;
+  color:var(--raffle-ink);
+  margin-bottom:27px;
+}
+.raffletop{display:flex;align-items:center;gap:12px}
+.gift{
+  width:58px;
+  height:58px;
+  flex-shrink:0;
+  border-radius:16px;
+  background:var(--gift-bg);
+  display:grid;
+  place-items:center;
+  color:var(--gift-ink);
+  font-size:29px;
+}
+.rafflelabel{font-size:12px;font-weight:900;letter-spacing:.5px;margin:0}
+.raffleamount{font-size:25px;font-weight:950;margin:3px 0}
+.rafflenote{font-size:13px;color:var(--muted);margin:12px 0 0}
+.raffle .btn{
+  margin-left:auto;
+  min-height:40px;
+  padding:9px 16px;
+  background:var(--gift-bg)!important;
+  color:var(--gift-ink)!important;
+}
+.sectiontitle{font-size:22px;font-weight:900;letter-spacing:-.6px;margin:0 0 5px}
+.section-sub{font-size:13px;color:var(--muted);margin:0 0 17px}
+.checkin{
+  border:1px solid var(--line);
+  border-radius:19px;
+  overflow:hidden;
+  display:grid;
+  grid-template-columns:78px 1fr auto;
+  align-items:center;
+  min-height:88px;
+  background:var(--check-bg);
+  margin-bottom:35px;
+}
+.days{
+  height:100%;
+  min-height:88px;
+  background:var(--check-day);
+  color:white;
+  display:grid;
+  align-content:center;
+  justify-items:center;
+  font-weight:900;
+}
+.days b{font-size:29px}
+.days span{font-size:11px;letter-spacing:1px}
+.checkcopy{padding:12px}
+.checkcopy b{font-size:13px;line-height:1.35}
+.checkcopy span{display:block;color:var(--muted);font-size:12px;margin-top:5px}
+.claim{
+  margin:8px 10px 8px 0;
+  background:var(--claim-bg);
+  color:var(--claim-ink);
+  border:0;
+  border-radius:11px;
+  padding:12px;
+  font-size:12px;
+  font-weight:900;
+}
+.box{
+  background:var(--box-bg);
+  border:1px solid var(--line);
+  border-radius:26px;
+  padding:20px;
+  color:var(--box-ink);
+}
+.boxart{width:100%;display:block;margin:0 auto 16px}
+.instant{
+  display:inline-block;
+  background:var(--gold);
+  color:#252016;
+  padding:9px 13px;
+  border-radius:10px;
+  font-size:12px;
+  font-weight:900;
+  margin-bottom:17px;
+}
+.box h2{
+  font-size:clamp(30px,7vw,40px);
+  line-height:1.06;
+  letter-spacing:-1.4px;
+  margin:0 0 12px;
+}
+.box h2 span{color:var(--gold)}
+.box p{font-size:14px;color:var(--box-muted);margin:0 0 19px}
+.box .btn{width:100%;min-height:52px}
+.hidden{display:none!important}
+.kicker{
+  font-size:12px;
+  letter-spacing:1.5px;
+  font-weight:900;
+  color:var(--muted);
+  margin:20px 0 12px;
+}
+.package{
+  border:1px solid var(--line);
+  border-radius:22px;
+  background:var(--card);
+  padding:22px;
+  margin-bottom:17px;
+  box-shadow:0 5px 20px rgba(0,0,0,.035);
+}
+.phead{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.package h2{font-size:25px;letter-spacing:-.8px;margin:0}
+.psub{font-size:13px;color:var(--muted);margin:3px 0}
+.tag{
+  background:var(--tag-bg);
+  color:var(--tag-ink);
+  padding:7px 10px;
+  border-radius:20px;
+  font-size:11px;
+  font-weight:900;
+}
+.rule{height:1px;background:var(--line);margin:18px 0}
+.price{font-size:36px;font-weight:950;letter-spacing:-1.5px;margin:0 0 18px}
+.benefits{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:11px}
+.benefits li{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  color:var(--package-benefit);
+  font-size:13px;
+  font-weight:700;
+}
+:root[data-theme=dark] .benefits li{color:var(--ink)}
+.pulse{
+  width:29px;
+  height:29px;
+  flex-shrink:0;
+  border-radius:50%;
+  background:var(--pulse-bg);
+  display:grid;
+  place-items:center;
+  color:var(--pulse-ink);
+  font-size:17px;
+  animation:pulse 1.5s infinite;
+}
+@keyframes pulse{50%{opacity:.45;transform:scale(.9)}}
+.package .btn{width:100%;min-height:52px;font-size:14px}
+.payment{
+  border:1px solid var(--line);
+  border-radius:22px;
+  overflow:hidden;
+  background:var(--card);
+  margin-top:20px;
+}
+.payhero{background:var(--payment-hero);color:#f5f5f7;padding:23px}
+.payhero small{font-size:11px;font-weight:900;color:#c8ccda;letter-spacing:.8px}
+.payhero h2{font-size:26px;margin:8px 0}
+.payhero strong{font-size:37px}
+.status{
+  background:var(--payment-status);
+  color:var(--ink);
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  padding:13px 18px;
+  font-size:11px;
+  font-weight:900;
+}
+.transfer{padding:17px}
+.transferbox{
+  border:1px solid var(--line);
+  border-radius:17px;
+  padding:17px;
+  background:var(--card);
+}
+.transferbox h3{color:var(--muted);font-size:14px}
+.account{
+  background:var(--account-bg);
+  padding:17px;
+  border-radius:15px;
+  color:var(--account-ink);
+  font-size:24px;
+  font-weight:950;
+}
+.account small{display:block;color:var(--muted);font-size:11px;margin-bottom:9px}
+.detail{
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  margin:15px 0;
+  color:var(--muted);
+  font-size:13px;
+}
+.detail b{color:var(--ink);text-align:right}
+.instruction{
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:15px;
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.6;
+  margin-top:19px;
+}
+.warning{color:var(--muted);font-size:12px;line-height:1.6;margin:17px 0}
+.confirm{width:100%;min-height:53px;font-size:14px}
+.change{
+  width:100%;
+  height:52px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:var(--card);
+  color:var(--ink);
+  font-size:14px;
+  font-weight:900;
+  margin-top:16px;
+}
+button:disabled{opacity:.55;cursor:not-allowed}
+@media(max-width:540px){
+  .header{padding:10px 20px;min-height:64px}
+  .logo{width:36px;height:40px}
+  .brand{font-size:19px}
+  .headbtn{height:39px;min-width:39px;padding:0 8px}
+  .content,.activation{padding:22px 20px 30px}
+  .wallet{grid-template-columns:70px 1fr;padding:17px;gap:11px;border-radius:19px}
+  .walletart{width:67px}
+  .balance{font-size:29px}
+  .walletcopy{font-size:12px}
+  .eyebrow{font-size:10px}
+  .btn{font-size:13px;min-height:47px}
+  .checkin{grid-template-columns:66px 1fr auto;min-height:78px}
+  .days{min-height:78px}
+  .days b{font-size:26px}
+  .checkcopy{padding:9px}
+  .checkcopy b{font-size:12px}
+  .checkcopy span{font-size:11px}
+  .claim{font-size:11px;padding:11px 9px;margin-right:8px}
+  .package{padding:19px;border-radius:19px}
+  .package h2{font-size:23px}
+  .psub{font-size:12px}
+  .price{font-size:33px}
+  .benefits li{font-size:12px}
+  .package .btn{min-height:49px;font-size:13px}
+  .payhero{padding:20px}
+  .payhero h2{font-size:23px}
+  .payhero strong{font-size:33px}
+  .transfer{padding:13px}
+  .transferbox{padding:14px}
+  .account{font-size:21px}
+  .detail{font-size:12px}
+}
+@media(max-width:380px){
+  .header{padding-left:17px;padding-right:17px}
+  .content,.activation{padding-left:17px;padding-right:17px}
+  .wallet{grid-template-columns:60px 1fr;padding:14px}
+  .walletart{width:58px}
+  .balance{font-size:26px}
+  .brand{font-size:17px}
+  .headbtn{min-width:36px}
+}
+</style>
+</head>
+<body>
+<div class="shell" id="merrytask-dashboard">
+<header class="header">
+<svg class="logo" viewBox="0 0 64 70"><path d="M32 2 60 13v43L32 68 4 56V13Z" fill="#ffbf32"/><path d="M16 51V20l16 13 16-13v31h-8V35L32 45 24 35v16Z" fill="white"/><path d="m32 8 7 12h-5l4 7-6-4-6 4 4-7h-5Z" fill="#124c39"/></svg>
+<div class="brand">MERRYTASK</div>
+<button class="headbtn" aria-label="Notifications">♧</button>
+<button class="headbtn" id="theme" aria-label="Toggle theme">☼</button>
+<button class="headbtn" id="logout">⇥ LOG OUT</button>
+</header>
+
+<main class="content" id="home">
+<h1 class="title">Your wallet</h1>
+<p class="sub">Your cash and bonus money, ready when you are</p>
+
+<section class="wallet">
+<svg class="walletart" viewBox="0 0 130 145" fill="none"><rect x="24" y="12" width="84" height="120" rx="14" fill="white" stroke="#24245c" stroke-width="5"/><path d="M48 35h40M48 48h28m-31 28 14 12 14-10 17 14" stroke="#4946b1" stroke-width="6" stroke-linecap="round"/><circle cx="76" cy="83" r="19" fill="#fff1cb"/><path d="M67 83h17m-7-7 7 7-7 7" stroke="#efaa20" stroke-width="4"/><g fill="#ffbf32" stroke="#d99a00" stroke-width="3"><ellipse cx="29" cy="23" rx="14" ry="10" transform="rotate(-45 29 23)"/><ellipse cx="108" cy="28" rx="14" ry="10" transform="rotate(42 108 28)"/><ellipse cx="23" cy="72" rx="14" ry="9" transform="rotate(-65 23 72)"/><ellipse cx="111" cy="75" rx="14" ry="9" transform="rotate(-55 111 75)"/></g></svg>
+<div>
+<p class="eyebrow">READY TO WITHDRAW</p>
+<p class="balance" id="balance">₦0.00</p>
+<p class="walletcopy">Your available balance can be withdrawn.</p>
+</div>
+<div class="actions">
+<button class="btn" data-route="earn">EARN</button>
+<button class="btn alt" data-route="withdraw">CASH OUT</button>
+</div>
+</section>
+
+<button class="referral" data-route="refer" aria-label="Refer and Earn">
+<svg viewBox="0 0 700 220">
+<defs>
+<linearGradient id="rb"><stop stop-color="var(--ref-bg)"/><stop offset="1" stop-color="var(--ref-bg)"/></linearGradient>
+<linearGradient id="bag"><stop stop-color="#1598ff"/><stop offset="1" stop-color="#0753d8"/></linearGradient>
+</defs>
+<rect class="ref-bg" width="700" height="220" rx="28"/>
+<text class="ref-title" x="62" y="90" font-size="83" font-weight="1000">Refer &amp;</text>
+<text class="ref-title" x="62" y="166" font-size="83" font-weight="1000">Earn</text>
+<text class="ref-sub" x="67" y="195" font-size="17" font-weight="600">Make extra income when you invite a friend.</text>
+<g transform="translate(490 28) rotate(-9 80 80)">
+<path d="M40 62V43a40 40 0 0 1 80 0v19" fill="none" stroke="#e8a500" stroke-width="16"/>
+<rect x="16" y="58" width="140" height="112" rx="17" fill="url(#bag)"/>
+<rect x="54" y="88" width="115" height="96" rx="15" fill="#168aff"/>
+<text x="108" y="158" fill="#ffcf24" font-size="72" font-weight="1000">%</text>
+</g>
+</svg>
+</button>
+
+<section class="raffle">
+<div class="raffletop">
+<div class="gift">♔</div>
+<div><p class="rafflelabel">RAFFLE REWARDS</p><p class="raffleamount" id="raffleBalance">₦0.00</p></div>
+<button class="btn" data-route="raffle">VIEW</button>
+</div>
+<p class="rafflenote">All Raffle Rewards is unlocked</p>
+</section>
+
+<h2 class="sectiontitle">Daily Check-in</h2>
+<p class="section-sub">Receive rewards for each new day login</p>
+<div class="checkin">
+<div class="days"><b>01</b><span>DAYS</span></div>
+<div class="checkcopy"><b>A little token of appreciation to you</b><span>Claim ₦800</span></div>
+<button class="claim" id="claim">CLAIM</button>
+</div>
+
+<section class="box">
+<svg class="boxart" viewBox="0 0 640 390"><rect width="640" height="390" rx="28" fill="#15143f"/><path d="m320 0 62 170L560 70 440 220l200 60H400L320 390 240 280H0l200-60L80 70l178 100Z" fill="#302f72"/><path d="M190 190 320 145l130 45-130 52Z" fill="#ffe58a"/><path d="M190 190v125l130 48V237Z" fill="#f2a13b"/><path d="M450 190v125l-130 48V237Z" fill="#f8bf43"/><path d="M320 145v92" stroke="#ed7d32" stroke-width="34"/><path d="M306 153c-95-110-30-170 4-111 20 35 10 73 10 103 22-73 89-67 76-20-9 34-54 61-76 79Z" fill="#f08032"/><path d="m188 160 18-36 18 36-18 36Z" fill="#ffcf42"/><path d="m450 120 42-20m-28 39 42-7" stroke="#8de3ef" stroke-width="10" stroke-linecap="round"/></svg>
+<div class="instant">ϟ &nbsp; INSTANT</div>
+<h2>Open a box.<br><span>Win in seconds.</span></h2>
+<p>Boxes from ₦100 to ₦10,000.</p>
+<button class="btn" data-route="raffle">OPEN A BOX</button>
+</section>
+</main>
+
+<section class="activation hidden" id="activation">
+<div id="packagesView">
+<p class="kicker">ACCOUNT ACTIVATION</p>
+<h1 class="title">Choose your package</h1>
+<p class="sub">Activate your account to unlock Merrytask and start earning.</p>
+<div id="packages"></div>
+</div>
+<div id="paymentView" class="hidden">
+<p class="kicker">ACTIVATION PAYMENT</p>
+<h1 class="title">Complete your activation</h1>
+<p class="sub">Transfer the exact amount to the account details below.</p>
+<div id="payment"></div>
+<button class="change" id="change">← Change Package</button>
+</div>
+</section>
+</div>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s);
+const K='merrytask_demo_account_v1',PK='merrytask_active_package_v1',TH='merrytask_theme_v1',B='merrytask_total_balance_v1',R='merrytask_raffle_balance_v1',C='merrytask_daily_claim_v1';
+const ps=[
+['Creator','Premium Package',20500,'TOP PACKAGE',['Instant Withdrawal','Daily Earnings 14,000','3Million Reward Box','Weekly Bonus ₦50,000']],
+['Master','Advanced Package',15500,'POPULAR',['Instant Withdrawal','Daily Earnings 9,000','1Million Reward Box','Weekly Bonus ₦30,000']],
+['Director','Professional Package',10500,'',['Daily Earnings 4,000','600k Reward Box','Weekly Bonus ₦10,000']],
+['Novice','Starter Package',5500,'',['Daily Earnings 1,900','No Reward Box','Weekly Bonus ₦3,000']],
+['Trial','Entry Package',3500,'',['Daily Earnings 900','No Reward Box','You can Upgrade','No Weekly Bonus']]
+];
+
+const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
+const acct=()=>get(K,{});
+const fmt=n=>'₦'+Number(n||0).toLocaleString('en-NG',{minimumFractionDigits:2,maximumFractionDigits:2});
+
+function theme(){
+const current=localStorage.getItem(TH)||'light';
+document.documentElement.dataset.theme=current;
+$('#theme').textContent=current==='dark'?'☾':'☼';
+}
+
+function gate(){
+let active=acct().activated===true;
+$('#home').classList.toggle('hidden',!active);
+$('#activation').classList.toggle('hidden',active);
+if(!active)drawPackages();else balances();
+document.dispatchEvent(new CustomEvent('merrytask:activation-lock',{detail:{locked:!active}}));
+}
+
+function drawPackages(){
+$('#packages').innerHTML=ps.map((p,i)=>`
+<article class="package">
+<div class="phead"><div><h2>${p[0]}</h2><p class="psub">${p[1]}</p></div>${p[3]?`<span class="tag">${p[3]}</span>`:''}</div>
+<div class="rule"></div><p class="price">₦${p[2].toLocaleString('en-NG')}</p>
+<ul class="benefits">${p[4].map(x=>`<li><span class="pulse">✦</span>${x}</li>`).join('')}</ul>
+<button class="btn" data-p="${i}">CHOOSE PACKAGE</button>
+</article>`).join('');
+$('#packages').querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>select(+b.dataset.p));
+}
+
+function select(i){
+localStorage.setItem(PK,JSON.stringify(ps[i]));
+$('#packagesView').classList.add('hidden');
+$('#paymentView').classList.remove('hidden');
+let p=ps[i];
+$('#payment').innerHTML=`
+<div class="payment">
+<div class="payhero"><small>SELECTED PACKAGE</small><h2>${p[0]}</h2><strong>${fmt(p[2])}</strong></div>
+<div class="status"><span>PAYMENT STATUS</span><span>AWAITING PAYMENT</span></div>
+<div class="transfer"><div class="transferbox">
+<h3>▤ &nbsp; TRANSFER TO</h3>
+<div class="account"><small>ACCOUNT NUMBER</small>0000000000</div>
+<div class="detail"><span>Bank</span><b>Bank details coming soon</b></div>
+<div class="detail"><span>Account name</span><b>MERRYTASK</b></div>
+<div class="detail"><span>Amount</span><b>${fmt(p[2])}</b></div>
+<div class="instruction">Open your banking app and transfer the <b>exact amount</b> to the account displayed above. Your activation will be confirmed automatically once your payment is verified.</div>
+</div>
+<p class="warning">ⓘ &nbsp; Only transfer to the account details displayed on this page. Your account will unlock after successful payment verification.</p>
+<button class="btn confirm" id="made">I HAVE MADE PAYMENT</button>
+<p style="text-align:center;color:var(--muted);font-size:12px">Transfer the exact amount to the account details displayed above.</p>
+</div></div>`;
+$('#made').onclick=()=>{
+let a=acct();
+a.activated=true;
+a.package=p[0];
+a.activatedAt=new Date().toISOString();
+localStorage.setItem(K,JSON.stringify(a));
+document.dispatchEvent(new CustomEvent('merrytask:account-activated',{detail:{account:a}}));
+gate();
+};
+scrollTo(0,0);
+}
+
+$('#change').onclick=()=>{
+$('#paymentView').classList.add('hidden');
+$('#packagesView').classList.remove('hidden');
+drawPackages();
+scrollTo(0,0);
+};
+
+function balances(){
+$('#balance').textContent=fmt(get(B,0));
+$('#raffleBalance').textContent=fmt(get(R,0));
+}
+
+$('#claim').onclick=()=>{
+let today=new Date().toLocaleDateString('en-CA',{timeZone:'Africa/Lagos'});
+if(get(C,'')===today)return;
+localStorage.setItem(C,JSON.stringify(today));
+localStorage.setItem(B,JSON.stringify(Number(get(B,0))+800));
+balances();
+$('#claim').textContent='CLAIMED';
+$('#claim').disabled=true;
+document.dispatchEvent(new CustomEvent('merrytask:balance-updated'));
+};
+
+let today=new Date().toLocaleDateString('en-CA',{timeZone:'Africa/Lagos'});
+if(get(C,'')===today){
+$('#claim').textContent='CLAIMED';
+$('#claim').disabled=true;
+}
+
+document.querySelectorAll('[data-route]').forEach(b=>b.onclick=()=>{
+let page=b.dataset.route;
+location.hash='#'+page;
+document.dispatchEvent(new CustomEvent('merrytask:navigate',{detail:{page}}));
+});
+
+$('#theme').onclick=()=>{
+localStorage.setItem(TH,(localStorage.getItem(TH)||'light')==='light'?'dark':'light');
+theme();
+document.dispatchEvent(new CustomEvent('merrytask:theme-changed',{detail:{theme:localStorage.getItem(TH)}}));
+};
+
+$('#logout').onclick=()=>{
+localStorage.removeItem(K);
+localStorage.removeItem('merrytask_session_token_v1');
+localStorage.removeItem('merrytask_pending_registration_v1');
+localStorage.removeItem(PK);
+location.hash='#signup';
+document.dispatchEvent(new CustomEvent('merrytask:logout'));
+let f=document.querySelector('#signup,#merrytask-signup,[data-merrytask-signup]');
+if(f){
+f.style.display='';
+f.scrollIntoView({behavior:'smooth'});
+}else{
+alert('Logged out. Connect this event to your signup form.');
+}
+};
+
+window.addEventListener('storage',e=>{
+if([K,B,R].includes(e.key)){
+gate();
+balances();
+}
+});
+
+['merrytask:account-updated','merrytask:login-success','merrytask:signup-saved'].forEach(e=>document.addEventListener(e,gate));
+
+theme();
+gate();
+balances();
+
+window.MerrytaskDashboard={
+refresh:gate,
+activateForTesting(){
+let a=acct();
+a.activated=true;
+localStorage.setItem(K,JSON.stringify(a));
+gate();
+}
+};
+})();
+</script>
+</body>
+</html>
