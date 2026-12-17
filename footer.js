@@ -1,12 +1,58 @@
 
-/* MERRYTask GLOBAL FOOTER */
+/* MERRYTask GLOBAL FOOTER — ACTIVATION-GATED */
 (() => {
   'use strict';
 
   const ROOT_ID = 'merrytask-global-footer';
   const STYLE_ID = 'merrytask-global-footer-css';
 
+  const ACCOUNT_KEY = 'merrytask_frontend_account_v1';
+  const LOGGED_OUT_KEY = 'merrytask_logged_out_v1';
+  const THEME_KEY = 'merrytask_theme_v1';
+  const APP_THEME_KEY = 'merrytask_app_theme_v1';
+
   if (document.getElementById(ROOT_ID)) return;
+
+  const $ = (selector, root = document) => root.querySelector(selector);
+
+  function getAccount() {
+    try {
+      return JSON.parse(localStorage.getItem(ACCOUNT_KEY) || '{}') || {};
+    } catch {
+      return {};
+    }
+  }
+
+  function isActivated() {
+    return getAccount().activated === true;
+  }
+
+  function isLoggedOut() {
+    try {
+      return sessionStorage.getItem(LOGGED_OUT_KEY) === '1';
+    } catch {
+      return false;
+    }
+  }
+
+  function canNavigate(page) {
+    if (isLoggedOut()) {
+      location.hash = '#login';
+      return false;
+    }
+
+    if (!isActivated()) {
+      if (page !== 'activation') location.hash = '#activation';
+
+      document.dispatchEvent(new CustomEvent('merrytask:navigate', {
+        detail: { page: 'activation' }
+      }));
+
+      return false;
+    }
+
+    return true;
+  }
 
   const css = document.createElement('style');
   css.id = STYLE_ID;
@@ -124,7 +170,6 @@
       stroke-width: 2.1;
     }
 
-    /* Center Loan item */
     #${ROOT_ID} .ft-item.loan-item {
       justify-content: flex-start;
       gap: 3px;
@@ -209,7 +254,6 @@
       <path d="M9.5 21v-7h5v7"/>
     `,
 
-    /* Redesigned Earn icon: modern rising activity chart */
     earn: `
       <rect x="3" y="3" width="18" height="18" rx="4"/>
       <path d="M7 16.5v-3"/>
@@ -275,7 +319,13 @@
   }
 
   function updateActive() {
-    const page = getCurrentPage();
+    let page = getCurrentPage();
+
+    if (isLoggedOut()) {
+      page = 'login';
+    } else if (!isActivated() && page !== 'activation') {
+      page = 'activation';
+    }
 
     footer.querySelectorAll('[data-page]').forEach(button => {
       const active = button.dataset.page === page;
@@ -284,41 +334,99 @@
     });
   }
 
+  function navigate(page) {
+    if (!canNavigate(page)) {
+      updateActive();
+      return;
+    }
+
+    location.hash = '#' + page;
+
+    document.dispatchEvent(new CustomEvent('merrytask:navigate', {
+      detail: { page }
+    }));
+
+    updateActive();
+  }
+
   footer.addEventListener('click', event => {
     const button = event.target.closest('[data-page]');
     if (!button) return;
 
-    const page = button.dataset.page;
-
-    location.hash = '#' + page;
-
-    document.dispatchEvent(
-      new CustomEvent('merrytask:navigate', {
-        detail: { page }
-      })
-    );
-
-    updateActive();
+    navigate(button.dataset.page);
   });
 
   function syncTheme() {
-    const theme = localStorage.getItem('merrytask_theme_v1') || 'light';
+    const theme =
+      localStorage.getItem(APP_THEME_KEY) ||
+      localStorage.getItem(THEME_KEY) ||
+      'light';
+
     document.documentElement.dataset.theme = theme;
   }
 
-  window.addEventListener('hashchange', updateActive);
+  function enforceRoute() {
+    const page = getCurrentPage();
+
+    if (isLoggedOut()) {
+      if (page !== 'login') location.hash = '#login';
+      updateActive();
+      return;
+    }
+
+    if (!isActivated() && page !== 'activation' && page !== 'login') {
+      location.hash = '#activation';
+
+      document.dispatchEvent(new CustomEvent('merrytask:navigate', {
+        detail: { page: 'activation' }
+      }));
+    }
+
+    updateActive();
+  }
+
+  window.addEventListener('hashchange', () => {
+    enforceRoute();
+  });
 
   window.addEventListener('storage', event => {
-    if (event.key === 'merrytask_theme_v1') syncTheme();
+    if (
+      event.key === ACCOUNT_KEY ||
+      event.key === LOGGED_OUT_KEY
+    ) {
+      enforceRoute();
+    }
+
+    if (
+      event.key === THEME_KEY ||
+      event.key === APP_THEME_KEY
+    ) {
+      syncTheme();
+    }
   });
 
   document.addEventListener('merrytask:theme-changed', syncTheme);
 
+  document.addEventListener('merrytask:account-activated', () => {
+    updateActive();
+  });
+
+  document.addEventListener('merrytask:login-success', () => {
+    updateActive();
+  });
+
+  document.addEventListener('merrytask:logout', () => {
+    updateActive();
+  });
+
   syncTheme();
-  updateActive();
+  enforceRoute();
 
   window.MerrytaskFooter = {
-    refresh: updateActive,
+    refresh: enforceRoute,
+    setActive: page => {
+      if (canNavigate(page)) updateActive();
+    },
     element: footer
   };
 })();
