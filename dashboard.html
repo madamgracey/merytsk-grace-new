@@ -24,24 +24,59 @@
   --account-bg:#efedff;--account-ink:#15143f;
   --pulse-bg:#fff2d6;--pulse-ink:#c28a00;
 }
-:root[data-theme=dark]{
-  --bg:#101116;--card:#191b23;--surface:#20232d;--ink:#f0f1f5;
-  --muted:#a4a8b5;--line:#303440;--navy:#171a2b;
-  --gold:#e9b84f;--pale:#292b35;--lav:#242735;
-  --wallet-bg:linear-gradient(135deg,#252a38 0%,#202533 55%,#1b202c 100%);
-  --wallet-ink:#f5f0df;--wallet-border:#3b4352;
-  --wallet-shadow:0 10px 28px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.035);
-  --ref-bg:#252a38;--ref-ink:#f5f0df;--ref-sub:#c0c4d0;
-  --raffle-bg:#242735;--raffle-ink:#f0f1f5;
-  --gift-bg:#34394b;--gift-ink:#f1c66b;
-  --check-bg:#191b23;--check-day:#343a57;
-  --claim-bg:#34394a;--claim-ink:#f5f5f7;
-  --box-bg:#202536;--box-ink:#f5f5f7;--box-muted:#c0c5d4;
-  --package-benefit:#e5e7ef;--tag-bg:#30364a;--tag-ink:#e9d49c;
-  --payment-hero:#252b3b;--payment-status:#292e3d;
-  --account-bg:#292f40;--account-ink:#f2e8cc;
-  --pulse-bg:#383544;--pulse-ink:#e8c16c;
+
+/* MERRYTASK EARN PAGE DARK THEME */
+:root[data-theme="dark"]{
+  --bg:#101018;
+  --card:#191923;
+  --surface:#292438;
+  --ink:#F7F5EF;
+  --muted:#A8A8B5;
+  --line:#30303B;
+  --navy:#F7F5EF;
+  --gold:#F8C34F;
+  --pale:#332B1B;
+  --lav:#29283B;
+
+  --wallet-bg:linear-gradient(135deg,#292438 0%,#242230 55%,#1c1b27 100%);
+  --wallet-ink:#F7F5EF;
+  --wallet-border:#393947;
+  --wallet-shadow:0 12px 32px rgba(0,0,0,.22);
+
+  --ref-bg:#292438;
+  --ref-ink:#F7F5EF;
+  --ref-sub:#B8B8C9;
+
+  --raffle-bg:#24233E;
+  --raffle-ink:#F7F5EF;
+
+  --gift-bg:#332B1B;
+  --gift-ink:#F8C34F;
+
+  --check-bg:#191923;
+  --check-day:#29283B;
+
+  --claim-bg:#332B1B;
+  --claim-ink:#F7F5EF;
+
+  --box-bg:#191923;
+  --box-ink:#F7F5EF;
+  --box-muted:#B8B8C9;
+
+  --package-benefit:#F7F5EF;
+  --tag-bg:#29283B;
+  --tag-ink:#F8C34F;
+
+  --payment-hero:#191923;
+  --payment-status:#292438;
+
+  --account-bg:#292438;
+  --account-ink:#F7F5EF;
+
+  --pulse-bg:#332B1B;
+  --pulse-ink:#F8C34F;
 }
+
 *{box-sizing:border-box}
 html{background:var(--bg)}
 body{
@@ -127,7 +162,6 @@ button{font:inherit;cursor:pointer}
 .price{font-size:36px;font-weight:950;letter-spacing:-1.5px;margin:0 0 18px}
 .benefits{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:11px}
 .benefits li{display:flex;align-items:center;gap:10px;color:var(--package-benefit);font-size:13px;font-weight:700}
-:root[data-theme=dark] .benefits li{color:var(--ink)}
 .pulse{width:29px;height:29px;flex-shrink:0;border-radius:50%;background:var(--pulse-bg);display:grid;place-items:center;color:var(--pulse-ink);font-size:17px;animation:pulse 1.5s infinite}
 @keyframes pulse{50%{opacity:.45;transform:scale(.9)}}
 .package .btn{width:100%;min-height:52px;font-size:14px}
@@ -148,6 +182,7 @@ button{font:inherit;cursor:pointer}
 .confirm{width:100%;min-height:53px;font-size:14px}
 .change{width:100%;height:52px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font-size:14px;font-weight:900;margin-top:16px}
 button:disabled{opacity:.55;cursor:not-allowed}
+
 @media(max-width:540px){
   .header{padding:10px 20px;min-height:64px}
   .logo{width:36px;height:40px}.brand{font-size:19px}
@@ -281,6 +316,7 @@ const $=s=>document.querySelector(s);
 const K='merrytask_demo_account_v1';
 const PK='merrytask_active_package_v1';
 const TH='merrytask_theme_v1';
+const APP_TH='merrytask_app_theme_v1';
 const B='merrytask_total_balance_v1';
 const R='merrytask_raffle_balance_v1';
 const C='merrytask_daily_claim_v1';
@@ -321,8 +357,15 @@ function hideLogin(){
   if(form)form.style.display='none';
 }
 
+/* Read the same theme preference as earn.html. */
+function getTheme(){
+  return localStorage.getItem(APP_TH) ||
+         localStorage.getItem(TH) ||
+         'light';
+}
+
 function theme(){
-  const current=localStorage.getItem(TH)||'light';
+  const current=getTheme();
   document.documentElement.dataset.theme=current;
   $('#theme').textContent=current==='dark'?'☾':'☼';
 }
@@ -435,11 +478,17 @@ document.querySelectorAll('[data-route]').forEach(b=>{
   };
 });
 
+/* Keep both pages on the same saved theme. */
 $('#theme').onclick=()=>{
-  const next=(localStorage.getItem(TH)||'light')==='light'?'dark':'light';
+  const next=getTheme()==='light'?'dark':'light';
+
+  localStorage.setItem(APP_TH,next);
   localStorage.setItem(TH,next);
+
   theme();
-  document.dispatchEvent(new CustomEvent('merrytask:theme-changed',{detail:{theme:next}}));
+  document.dispatchEvent(new CustomEvent('merrytask:theme-changed',{
+    detail:{theme:next}
+  }));
 };
 
 /* LOGOUT: clear this browsing session only; preserve account activation. */
@@ -468,7 +517,8 @@ window.addEventListener('storage',e=>{
     gate();
     balances();
   }
-  if(e.key===TH)theme();
+
+  if(e.key===TH||e.key===APP_TH)theme();
 });
 
 ['merrytask:account-updated','merrytask:login-success','merrytask:signup-saved'].forEach(eventName=>{
@@ -506,7 +556,7 @@ window.MerrytaskDashboard={
 };
 })();
 </script>
- 
+
 <script>
 /* MERRYTASK PAGE NAVIGATION */
 (() => {
@@ -621,7 +671,7 @@ window.MerrytaskDashboard={
   }
 })();
 </script>
- 
+
 <script src="./footer.js"></script>
 </body>
 </html>
