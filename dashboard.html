@@ -313,7 +313,7 @@ button:disabled{opacity:.55;cursor:not-allowed}
 'use strict';
 
 const $=s=>document.querySelector(s);
-const K='merrytask_demo_account_v1';
+const K='merrytask_frontend_account_v1';
 const PK='merrytask_active_package_v1';
 const TH='merrytask_theme_v1';
 const APP_TH='merrytask_app_theme_v1';
@@ -572,7 +572,7 @@ window.MerrytaskDashboard={
   function isActivated() {
     try {
       const account = JSON.parse(
-        localStorage.getItem('merrytask_demo_account_v1') || '{}'
+        localStorage.getItem('merrytask_frontend_account_v1') || '{}'
       );
       return account.activated === true;
     } catch {
