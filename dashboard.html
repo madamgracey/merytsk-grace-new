@@ -506,6 +506,122 @@ window.MerrytaskDashboard={
 };
 })();
 </script>
+ 
+<script>
+/* MERRYTASK PAGE NAVIGATION */
+(() => {
+  'use strict';
+
+  const shell = document.getElementById('merrytask-dashboard');
+  const header = shell.querySelector('.header');
+  const home = document.getElementById('home');
+  const activation = document.getElementById('activation');
+
+  let earnFrame = null;
+
+  function isActivated() {
+    try {
+      const account = JSON.parse(
+        localStorage.getItem('merrytask_demo_account_v1') || '{}'
+      );
+      return account.activated === true;
+    } catch {
+      return false;
+    }
+  }
+
+  function openEarn() {
+    if (!isActivated()) {
+      location.hash = '#activation';
+      return;
+    }
+
+    if (!earnFrame) {
+      earnFrame = document.createElement('iframe');
+      earnFrame.src = './earn.html';
+      earnFrame.title = 'Merrytask Earn';
+      earnFrame.style.cssText = `
+        display:block;
+        width:100%;
+        height:calc(100dvh - 72px);
+        min-height:500px;
+        border:0;
+        background:var(--bg);
+      `;
+      earnFrame.id = 'merrytask-earn-frame';
+      shell.appendChild(earnFrame);
+    }
+
+    header.classList.add('hidden');
+    home.classList.add('hidden');
+    activation.classList.add('hidden');
+    earnFrame.classList.remove('hidden');
+  }
+
+  function openDashboard() {
+    if (earnFrame) earnFrame.classList.add('hidden');
+
+    header.classList.remove('hidden');
+    home.classList.remove('hidden');
+    activation.classList.add('hidden');
+  }
+
+  function openActivation() {
+    if (earnFrame) earnFrame.classList.add('hidden');
+
+    header.classList.remove('hidden');
+    home.classList.add('hidden');
+    activation.classList.remove('hidden');
+  }
+
+  function navigate(page) {
+    if (page === 'earn') {
+      openEarn();
+    } else if (page === 'dashboard') {
+      openDashboard();
+    } else if (page === 'activation') {
+      openActivation();
+    } else {
+      if (earnFrame) earnFrame.classList.add('hidden');
+      header.classList.remove('hidden');
+      home.classList.remove('hidden');
+    }
+  }
+
+  document.addEventListener('merrytask:navigate', event => {
+    navigate(event.detail?.page);
+  });
+
+  window.addEventListener('hashchange', () => {
+    const page = location.hash.replace(/^#/, '').split('?')[0] || 'dashboard';
+    navigate(page);
+  });
+
+  window.addEventListener('message', event => {
+    if (event.origin !== location.origin) return;
+
+    if (event.data === 'merrytask:earn-back') {
+      location.hash = '#dashboard';
+    }
+
+    if (event.data === 'merrytask:earn-upgrade') {
+      location.hash = '#activation';
+    }
+  });
+
+  document.addEventListener('merrytask:logout', () => {
+    if (earnFrame) earnFrame.classList.add('hidden');
+  });
+
+  window.MerrytaskPageRouter = { navigate };
+
+  const initialPage = location.hash.replace(/^#/, '').split('?')[0];
+  if (initialPage === 'earn') {
+    navigate('earn');
+  }
+})();
+</script>
+ 
 <script src="./footer.js"></script>
 </body>
 </html>
