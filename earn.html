@@ -144,35 +144,26 @@ h1{font-size:20px}
     <button class="upgrade" id="upgradeButton">Upgrade</button>
   </div>
 </header>
-
 <main>
   <section class="earn-card">
     <div class="profile">
       <div class="avatar"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c.5-4.2 3.4-6.5 8-6.5s7.5 2.3 8 6.5"/></svg></div>
-      <span id="username">User</span>
-      <div class="info">i</div>
+      <span id="username">User</span><div class="info">i</div>
     </div>
     <div class="earn-label">YOUR EARNINGS</div>
     <div class="earn-total"><small>₦</small><span id="earningsTotal">0.00</span></div>
-    <div class="avatars">
-      <div class="emoji-avatar">👩🏽‍🎤</div><div class="emoji-avatar">🧑🏻‍🎓</div><div class="emoji-avatar">👨🏿‍💻</div><div class="emoji-avatar">👩🏼</div><div class="emoji-avatar">🧔🏽</div>
-    </div>
+    <div class="avatars"><div class="emoji-avatar">👩🏽‍🎤</div><div class="emoji-avatar">🧑🏻‍🎓</div><div class="emoji-avatar">👨🏿‍💻</div><div class="emoji-avatar">👩🏼</div><div class="emoji-avatar">🧔🏽</div></div>
   </section>
-
   <section class="section">
     <div class="section-head"><h2>Last Transaction</h2><button class="view-all" id="viewAll">View All</button></div>
-    <div id="transactions" class="transaction-list">
-      <div class="empty">No earnings yet. Complete a task to get started.</div>
-    </div>
+    <div id="transactions" class="transaction-list"><div class="empty">No earnings yet. Complete a task to get started.</div></div>
   </section>
-
   <section class="section">
     <h2>Upload &amp; Earn</h2>
     <div class="upload-box">
       <label class="file-drop" for="uploadFile" id="fileDrop">
         <div class="upload-icon"><svg viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg></div>
-        <strong id="fileTitle">Choose an image or video</strong>
-        <span id="fileHint">Tap to browse your device</span>
+        <strong id="fileTitle">Choose an image or video</strong><span id="fileHint">Tap to browse your device</span>
       </label>
       <input class="file-input" id="uploadFile" type="file" accept="image/*,video/*">
     </div>
@@ -183,14 +174,12 @@ h1{font-size:20px}
     </div>
     <button class="primary" id="uploadSubmit">Yes! I want to Upload this Image/Video</button>
   </section>
-
   <section class="recommend-section">
     <h2>Recommend Products &amp; Earn</h2>
     <div id="recommendTasks"><div class="empty" style="margin-top:14px">Loading today's product recommendations...</div></div>
   </section>
 </main>
 </div>
-
 <div class="toast" id="toast"></div>
 <div class="modal-backdrop" id="recommendModal">
   <div class="modal">
@@ -202,312 +191,234 @@ h1{font-size:20px}
     <button class="primary modal-submit" id="confirmRecommendation">I select this product!</button>
   </div>
 </div>
-
 <script>
 "use strict";
 
-const MT = {
-  ACCOUNT_KEY: "merrytask_demo_account_v1",
-  REGISTERED_KEY: "merrytask_registered_account_v1",
-  PACKAGE_KEY: "merrytask_active_package_v1",
-  THEME_KEYS: ["merrytask_app_theme_v1","merrytask_theme_v1"],
-  EARNINGS_KEY: "merrytask_earn_page_earnings_v1",
-  TASKS_KEY: "merrytask_earn_daily_tasks_v1",
-  HISTORY_KEY: "merrytask_earn_transactions_v1",
-  LIMITS_KEY: "merrytask_earn_daily_limits_v1",
-  RECOMMEND_API: "/api/recommendation-tasks",
-  UPLOAD_REWARD: 1090,
-  RECOMMEND_REWARD: 1050,
-  TIME_ZONE: "Africa/Lagos"
+const MT={
+ACCOUNT_KEY:"merrytask_demo_account_v1",
+REGISTERED_KEY:"merrytask_registered_account_v1",
+PACKAGE_KEY:"merrytask_active_package_v1",
+THEME_KEYS:["merrytask_app_theme_v1","merrytask_theme_v1"],
+EARNINGS_KEY:"merrytask_earn_page_earnings_v1",
+TASKS_KEY:"merrytask_earn_daily_tasks_v1",
+HISTORY_KEY:"merrytask_earn_transactions_v1",
+LIMITS_KEY:"merrytask_earn_daily_limits_v1",
+RECOMMEND_API:"/api/recommendation-tasks",
+UPLOAD_REWARD:1090,
+RECOMMEND_REWARD:1050,
+TIME_ZONE:"Africa/Lagos"
 };
+const $=id=>document.getElementById(id);
+const safeJSON=(value,fallback)=>{try{return value?JSON.parse(value):fallback}catch(_){return fallback}};
+const money=value=>Number(value||0).toLocaleString("en-NG",{minimumFractionDigits:2,maximumFractionDigits:2});
+const dayKey=()=>new Intl.DateTimeFormat("en-CA",{timeZone:MT.TIME_ZONE,year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
 
-const $ = id => document.getElementById(id);
-const safeJSON = (value, fallback) => {
-  try { return value ? JSON.parse(value) : fallback; } catch (_) { return fallback; }
-};
-const money = value => Number(value || 0).toLocaleString("en-NG",{minimumFractionDigits:2,maximumFractionDigits:2});
-const dayKey = () => new Intl.DateTimeFormat("en-CA",{
-  timeZone:MT.TIME_ZONE,year:"numeric",month:"2-digit",day:"2-digit"
-}).format(new Date());
-
-function getAccount(){
-  return safeJSON(localStorage.getItem(MT.ACCOUNT_KEY),{}) || {};
-}
+function getAccount(){return safeJSON(localStorage.getItem(MT.ACCOUNT_KEY),{})||{}}
 function getPackage(){
-  const saved = localStorage.getItem(MT.PACKAGE_KEY);
-  const account = getAccount();
-  const value = saved || account.activePackage || account.package || account.packageName || "";
-  if(typeof value === "object" && value) return String(value.name || value.id || value.package || "").toLowerCase();
-  return String(value).toLowerCase().replace(/[^a-z]/g,"");
+const saved=localStorage.getItem(MT.PACKAGE_KEY),account=getAccount();
+const value=saved||account.activePackage||account.package||account.packageName||"";
+if(typeof value==="object"&&value)return String(value.name||value.id||value.package||"").toLowerCase();
+return String(value).toLowerCase().replace(/[^a-z]/g,"");
 }
 function getPlanLimits(){
-  const plan = getPackage();
-  const plans = {
-    creator:{upload:6,recommend:7},
-    master:{upload:4,recommend:5},
-    director:{upload:2,recommend:2},
-    novice:{upload:1,recommend:1},
-    trial:{upload:1,recommend:1}
-  };
-  return plans[plan] || {upload:0,recommend:0};
+const plans={creator:{upload:6,recommend:7},master:{upload:4,recommend:5},director:{upload:2,recommend:2},novice:{upload:1,recommend:1},trial:{upload:1,recommend:1}};
+return plans[getPackage()]||{upload:0,recommend:0};
 }
 function getLimits(){
-  const today = dayKey();
-  let data = safeJSON(localStorage.getItem(MT.LIMITS_KEY),{});
-  if(data.date !== today) data = {date:today,upload:0,recommend:[]};
-  if(!Array.isArray(data.recommend)) data.recommend = [];
-  return data;
+const today=dayKey();let data=safeJSON(localStorage.getItem(MT.LIMITS_KEY),{});
+if(data.date!==today)data={date:today,upload:0,recommend:[]};
+if(!Array.isArray(data.recommend))data.recommend=[];
+return data;
 }
-function saveLimits(data){localStorage.setItem(MT.LIMITS_KEY,JSON.stringify(data));}
-function getEarned(){return Number(localStorage.getItem(MT.EARNINGS_KEY) || 0);}
-function setEarned(value){
-  localStorage.setItem(MT.EARNINGS_KEY,String(value));
-  $("earningsTotal").textContent = money(value);
-}
-function getHistory(){return safeJSON(localStorage.getItem(MT.HISTORY_KEY),[]).slice(0,100);}
-function saveHistory(items){localStorage.setItem(MT.HISTORY_KEY,JSON.stringify(items.slice(0,100)));renderHistory();}
+function saveLimits(data){localStorage.setItem(MT.LIMITS_KEY,JSON.stringify(data))}
+function getEarned(){return Number(localStorage.getItem(MT.EARNINGS_KEY)||0)}
+function setEarned(value){localStorage.setItem(MT.EARNINGS_KEY,String(value));$("earningsTotal").textContent=money(value)}
+function getHistory(){return safeJSON(localStorage.getItem(MT.HISTORY_KEY),[]).slice(0,100)}
+function saveHistory(items){localStorage.setItem(MT.HISTORY_KEY,JSON.stringify(items.slice(0,100)));renderHistory()}
 function toast(message){
-  const el=$("toast");el.textContent=message;el.classList.add("show");
-  clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.classList.remove("show"),2800);
+const el=$("toast");el.textContent=message;el.classList.add("show");
+clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.classList.remove("show"),2800);
 }
 function username(){
-  const account=getAccount();
-  const registered=safeJSON(localStorage.getItem(MT.REGISTERED_KEY),{});
-  return account.username || account.fullName || account.name ||
-    registered.username || registered.fullName || registered.name || "User";
+const account=getAccount(),registered=safeJSON(localStorage.getItem(MT.REGISTERED_KEY),{});
+return account.username||account.fullName||account.name||registered.username||registered.fullName||registered.name||"User";
 }
-function applyTheme(){
-  let theme="light";
-  for(const key of MT.THEME_KEYS){
-    const value=localStorage.getItem(key);
-    if(value){theme=value;break;}
-  }
-  if(theme==="dark") document.documentElement.dataset.theme="dark";
-  else document.documentElement.dataset.theme="light";
+function getTheme(){
+for(const key of MT.THEME_KEYS){const value=localStorage.getItem(key);if(value==="dark"||value==="light")return value}
+return "light";
+}
+function applyTheme(themeValue=getTheme()){
+const value=themeValue==="dark"?"dark":"light";
+document.documentElement.dataset.theme=value;
+}
+function syncTheme(themeValue){
+const value=themeValue==="dark"?"dark":"light";
+MT.THEME_KEYS.forEach(key=>localStorage.setItem(key,value));
+applyTheme(value);
+document.dispatchEvent(new CustomEvent("merrytask:theme-changed",{detail:{theme:value}}));
 }
 function toggleTheme(){
-  const next=document.documentElement.dataset.theme==="dark"?"light":"dark";
-  document.documentElement.dataset.theme=next;
-  MT.THEME_KEYS.forEach(key=>localStorage.setItem(key,next));
-  document.dispatchEvent(new CustomEvent("merrytask:theme-changed",{detail:{theme:next}}));
+const next=getTheme()==="dark"?"light":"dark";
+syncTheme(next);
+if(window.parent&&window.parent!==window){
+window.parent.postMessage({type:"merrytask:theme-change",theme:next},location.origin);
 }
-function renderHeader(){
-  $("username").textContent=username();
-  $("earningsTotal").textContent=money(getEarned());
 }
+function renderHeader(){$("username").textContent=username();$("earningsTotal").textContent=money(getEarned())}
 function renderCounts(){
-  const limits=getPlanLimits(),used=getLimits();
-  $("uploadCount").textContent=Math.max(0,limits.upload-used.upload);
+const limits=getPlanLimits(),used=getLimits();
+$("uploadCount").textContent=Math.max(0,limits.upload-used.upload);
 }
 function renderHistory(){
-  const items=getHistory();
-  const expanded=!!renderHistory.expanded;
-  const shown=items.slice(0,expanded?5:1);
-  $("viewAll").style.display=items.length>1?"":"none";
-  $("viewAll").textContent=expanded?"Show Less":"View All";
-  if(!shown.length){
-    $("transactions").innerHTML='<div class="empty">No earnings yet. Complete a task to get started.</div>';
-    return;
-  }
-  $("transactions").innerHTML=shown.map(item=>{
-    const isUpload=item.type==="upload";
-    const icon=isUpload
-      ?'<svg viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></svg>'
-      :'<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h10M7 17h6"/></svg>';
-    return `<div class="transaction"><div class="tx-icon">${icon}</div><div class="tx-info"><div class="tx-title">${isUpload?"Upload & Earn":"Product Recommendation"}</div><div class="tx-date">${escapeHTML(item.date || "")}</div></div><div class="tx-amount">+₦${money(item.amount)}</div></div>`;
-  }).join("");
+const items=getHistory(),expanded=!!renderHistory.expanded,shown=items.slice(0,expanded?5:1);
+$("viewAll").style.display=items.length>1?"":"none";
+$("viewAll").textContent=expanded?"Show Less":"View All";
+if(!shown.length){$("transactions").innerHTML='<div class="empty">No earnings yet. Complete a task to get started.</div>';return}
+$("transactions").innerHTML=shown.map(item=>{
+const isUpload=item.type==="upload";
+const icon=isUpload?'<svg viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></svg>':'<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h10M7 17h6"/></svg>';
+return `<div class="transaction"><div class="tx-icon">${icon}</div><div class="tx-info"><div class="tx-title">${isUpload?"Upload & Earn":"Product Recommendation"}</div><div class="tx-date">${escapeHTML(item.date||"")}</div></div><div class="tx-amount">+₦${money(item.amount)}</div></div>`;
+}).join("");
 }
-function escapeHTML(value){
-  return String(value).replace(/[&<>"']/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
-}
-
+function escapeHTML(value){return String(value).replace(/[&<>"']/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]))}
 function creditDashboard(amount,source){
-  const api=window.MerrytaskDashboardV1;
-  if(api && typeof api.addToBalance==="function"){
-    api.addToBalance(amount,source);
-    return true;
-  }
-  const email=String(getAccount().email || "").trim().toLowerCase();
-  if(email){
-    const key="merrytask_general_balance_v1_"+email.replace(/[^a-z0-9]/g,"");
-    const current=Number(localStorage.getItem(key)||0);
-    localStorage.setItem(key,String(current+amount));
-    document.dispatchEvent(new CustomEvent("merrytask:balance-updated",{detail:{amount,source}}));
-    return true;
-  }
-  toast("Dashboard balance connection is not available yet.");
-  return false;
+const api=window.MerrytaskDashboardV1;
+if(api&&typeof api.addToBalance==="function"){api.addToBalance(amount,source);return true}
+const email=String(getAccount().email||"").trim().toLowerCase();
+if(email){
+const key="merrytask_general_balance_v1_"+email.replace(/[^a-z0-9]/g,"");
+localStorage.setItem(key,String(Number(localStorage.getItem(key)||0)+amount));
+document.dispatchEvent(new CustomEvent("merrytask:balance-updated",{detail:{amount,source}}));
+return true;
+}
+toast("Dashboard balance connection is not available yet.");return false;
 }
 function recordEarning(type,amount,description){
-  const next=getEarned()+amount;
-  setEarned(next);
-  const history=getHistory();
-  history.unshift({
-    id:Date.now()+"-"+Math.random().toString(36).slice(2,7),
-    type,amount,description,
-    date:new Intl.DateTimeFormat("en-NG",{
-      timeZone:MT.TIME_ZONE,dateStyle:"medium",timeStyle:"short"
-    }).format(new Date())
-  });
-  saveHistory(history);
+setEarned(getEarned()+amount);
+const history=getHistory();
+history.unshift({id:Date.now()+"-"+Math.random().toString(36).slice(2,7),type,amount,description,date:new Intl.DateTimeFormat("en-NG",{timeZone:MT.TIME_ZONE,dateStyle:"medium",timeStyle:"short"}).format(new Date())});
+saveHistory(history);
 }
 
 let selectedFile=null;
 $("uploadFile").addEventListener("change",event=>{
-  selectedFile=event.target.files && event.target.files[0] || null;
-  if(!selectedFile)return;
-  $("fileTitle").textContent=selectedFile.name;
-  $("fileHint").textContent=selectedFile.type.startsWith("video/")?"Video selected":"Image selected";
-  const old=$("fileDrop").querySelector("img,video");
-  if(old)old.remove();
-  const url=URL.createObjectURL(selectedFile);
-  let preview;
-  if(selectedFile.type.startsWith("video/")){
-    preview=document.createElement("video");preview.src=url;preview.controls=true;
-  }else{
-    preview=document.createElement("img");preview.src=url;
-  }
-  $("fileDrop").appendChild(preview);
+selectedFile=event.target.files&&event.target.files[0]||null;if(!selectedFile)return;
+$("fileTitle").textContent=selectedFile.name;
+$("fileHint").textContent=selectedFile.type.startsWith("video/")?"Video selected":"Image selected";
+const old=$("fileDrop").querySelector("img,video");if(old)old.remove();
+const url=URL.createObjectURL(selectedFile);let preview;
+if(selectedFile.type.startsWith("video/")){preview=document.createElement("video");preview.src=url;preview.controls=true}
+else{preview=document.createElement("img");preview.src=url}
+$("fileDrop").appendChild(preview);
 });
 $("uploadSubmit").addEventListener("click",()=>{
-  const limits=getPlanLimits(),used=getLimits();
-  if(used.upload>=limits.upload){
-    toast("Daily upload limit reached. Upgrade your package to earn more.");
-    $("upgradeButton").classList.add("pulse");
-    return;
-  }
-  if(!selectedFile){toast("Please choose an image or video first.");return;}
-  if(!creditDashboard(MT.UPLOAD_REWARD,"earn-upload"))return;
-  used.upload++;saveLimits(used);
-  recordEarning("upload",MT.UPLOAD_REWARD,"Upload & Earn");
-  selectedFile=null;$("uploadFile").value="";
-  $("fileTitle").textContent="Choose an image or video";
-  $("fileHint").textContent="Tap to browse your device";
-  const preview=$("fileDrop").querySelector("img,video");if(preview)preview.remove();
-  renderCounts();
-  toast("Upload task completed! ₦1,090 added to your balance.");
+const limits=getPlanLimits(),used=getLimits();
+if(used.upload>=limits.upload){toast("Daily upload limit reached. Upgrade your package to earn more.");$("upgradeButton").classList.add("pulse");return}
+if(!selectedFile){toast("Please choose an image or video first.");return}
+if(!creditDashboard(MT.UPLOAD_REWARD,"earn-upload"))return;
+used.upload++;saveLimits(used);recordEarning("upload",MT.UPLOAD_REWARD,"Upload & Earn");
+selectedFile=null;$("uploadFile").value="";
+$("fileTitle").textContent="Choose an image or video";$("fileHint").textContent="Tap to browse your device";
+const preview=$("fileDrop").querySelector("img,video");if(preview)preview.remove();
+renderCounts();toast("Upload task completed! ₦1,090 added to your balance.");
 });
 
-let recommendationTasks=[];
-let selectedTask=null;
-let selectedProduct=null;
+let recommendationTasks=[],selectedTask=null,selectedProduct=null;
 async function loadRecommendations(){
-  const container=$("recommendTasks");
-  try{
-    const response=await fetch(MT.RECOMMEND_API,{method:"GET",headers:{Accept:"application/json"},cache:"no-store"});
-    if(!response.ok)throw new Error("Unable to load today's recommendations.");
-    const result=await response.json();
-    if(!result.success || !Array.isArray(result.tasks))throw new Error("Invalid recommendation response.");
-    recommendationTasks=result.tasks;
-    localStorage.setItem(MT.TASKS_KEY,JSON.stringify({date:result.date,tasks:recommendationTasks}));
-    renderRecommendations();
-  }catch(error){
-    const cached=safeJSON(localStorage.getItem(MT.TASKS_KEY),{});
-    if(cached.date===dayKey() && Array.isArray(cached.tasks)){
-      recommendationTasks=cached.tasks;renderRecommendations();
-    }else{
-      container.innerHTML='<div class="empty" style="margin-top:14px">Unable to load today’s product recommendations. Please try again later.</div>';
-    }
-  }
+const container=$("recommendTasks");
+try{
+const response=await fetch(MT.RECOMMEND_API,{method:"GET",headers:{Accept:"application/json"},cache:"no-store"});
+if(!response.ok)throw new Error("Unable to load today's recommendations.");
+const result=await response.json();
+if(!result.success||!Array.isArray(result.tasks))throw new Error("Invalid recommendation response.");
+recommendationTasks=result.tasks;
+localStorage.setItem(MT.TASKS_KEY,JSON.stringify({date:result.date,tasks:recommendationTasks}));
+renderRecommendations();
+}catch(error){
+const cached=safeJSON(localStorage.getItem(MT.TASKS_KEY),{});
+if(cached.date===dayKey()&&Array.isArray(cached.tasks)){recommendationTasks=cached.tasks;renderRecommendations()}
+else container.innerHTML='<div class="empty" style="margin-top:14px">Unable to load today’s product recommendations. Please try again later.</div>';
+}
 }
 function renderRecommendations(){
-  const limits=getPlanLimits(),used=getLimits();
-  const completed=new Set(used.recommend);
-  const available=recommendationTasks.filter(task=>!completed.has(task.id)).slice(0,limits.recommend);
-  const container=$("recommendTasks");
-  if(limits.recommend===0){
-    container.innerHTML='<div class="empty" style="margin-top:14px">Your current package does not include recommendation tasks. Upgrade your package to unlock this feature.</div>';
-    return;
-  }
-  if(!available.length){
-    container.innerHTML='<div class="empty" style="margin-top:14px">You have completed today’s recommendation tasks. Come back tomorrow for new products.</div>';
-    return;
-  }
-  container.innerHTML=available.map(task=>`
-    <article class="task-card">
-      <div class="pending"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Pending</div>
-      <div class="products">
-        <div class="product"><img src="${escapeHTML(task.productA.image)}" alt="${escapeHTML(task.productA.name)}" loading="lazy"><div class="product-name">${escapeHTML(task.productA.name)}</div></div>
-        <div class="versus">VS</div>
-        <div class="product"><img src="${escapeHTML(task.productB.image)}" alt="${escapeHTML(task.productB.name)}" loading="lazy"><div class="product-name">${escapeHTML(task.productB.name)}</div></div>
-      </div>
-      <div class="question">Which product would you choose?</div>
-      <div class="estimate">Est. ₦${money(MT.RECOMMEND_REWARD)} per task</div>
-      <button class="complete" data-task-id="${escapeHTML(task.id)}">Complete</button>
-    </article>`).join("");
-  container.querySelectorAll("[data-task-id]").forEach(button=>{
-    button.addEventListener("click",()=>openRecommendation(button.dataset.taskId));
-  });
+const limits=getPlanLimits(),used=getLimits(),completed=new Set(used.recommend);
+const available=recommendationTasks.filter(task=>!completed.has(task.id)).slice(0,limits.recommend);
+const container=$("recommendTasks");
+if(limits.recommend===0){container.innerHTML='<div class="empty" style="margin-top:14px">Your current package does not include recommendation tasks. Upgrade your package to unlock this feature.</div>';return}
+if(!available.length){container.innerHTML='<div class="empty" style="margin-top:14px">You have completed today’s recommendation tasks. Come back tomorrow for new products.</div>';return}
+container.innerHTML=available.map(task=>`
+<article class="task-card">
+<div class="pending"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Pending</div>
+<div class="products">
+<div class="product"><img src="${escapeHTML(task.productA.image)}" alt="${escapeHTML(task.productA.name)}" loading="lazy"><div class="product-name">${escapeHTML(task.productA.name)}</div></div>
+<div class="versus">VS</div>
+<div class="product"><img src="${escapeHTML(task.productB.image)}" alt="${escapeHTML(task.productB.name)}" loading="lazy"><div class="product-name">${escapeHTML(task.productB.name)}</div></div>
+</div>
+<div class="question">Which product would you choose?</div>
+<div class="estimate">Est. ₦${money(MT.RECOMMEND_REWARD)} per task</div>
+<button class="complete" data-task-id="${escapeHTML(task.id)}">Complete</button>
+</article>`).join("");
+container.querySelectorAll("[data-task-id]").forEach(button=>button.addEventListener("click",()=>openRecommendation(button.dataset.taskId)));
 }
 function openRecommendation(taskId){
-  const limits=getPlanLimits(),used=getLimits();
-  if(used.recommend.length>=limits.recommend){
-    toast("Daily recommendation limit reached. Upgrade your package to earn more.");
-    $("upgradeButton").classList.add("pulse");return;
-  }
-  selectedTask=recommendationTasks.find(task=>task.id===taskId);
-  if(!selectedTask)return;
-  selectedProduct=null;
-  $("modalProducts").innerHTML=[selectedTask.productA,selectedTask.productB].map((product,index)=>`
-    <div class="modal-product" data-choice="${index}">
-      <img src="${escapeHTML(product.image)}" alt="${escapeHTML(product.name)}">
-      <strong>${escapeHTML(product.name)}</strong>
-      <button type="button">Select this product</button>
-    </div>`).join("");
-  $("modalProducts").querySelectorAll(".modal-product").forEach(card=>{
-    card.querySelector("button").addEventListener("click",()=>{
-      selectedProduct=Number(card.dataset.choice);
-      $("modalProducts").querySelectorAll(".modal-product").forEach(item=>item.classList.toggle("selected",item===card));
-    });
-  });
-  $("recommendModal").classList.add("open");
+const limits=getPlanLimits(),used=getLimits();
+if(used.recommend.length>=limits.recommend){toast("Daily recommendation limit reached. Upgrade your package to earn more.");$("upgradeButton").classList.add("pulse");return}
+selectedTask=recommendationTasks.find(task=>task.id===taskId);if(!selectedTask)return;
+selectedProduct=null;
+$("modalProducts").innerHTML=[selectedTask.productA,selectedTask.productB].map((product,index)=>`
+<div class="modal-product" data-choice="${index}">
+<img src="${escapeHTML(product.image)}" alt="${escapeHTML(product.name)}">
+<strong>${escapeHTML(product.name)}</strong><button type="button">Select this product</button>
+</div>`).join("");
+$("modalProducts").querySelectorAll(".modal-product").forEach(card=>{
+card.querySelector("button").addEventListener("click",()=>{
+selectedProduct=Number(card.dataset.choice);
+$("modalProducts").querySelectorAll(".modal-product").forEach(item=>item.classList.toggle("selected",item===card));
+});
+});
+$("recommendModal").classList.add("open");
 }
-function closeRecommendation(){$("recommendModal").classList.remove("open");}
+function closeRecommendation(){$("recommendModal").classList.remove("open")}
 $("closeModal").addEventListener("click",closeRecommendation);
-$("recommendModal").addEventListener("click",event=>{
-  if(event.target===$("recommendModal"))closeRecommendation();
-});
+$("recommendModal").addEventListener("click",event=>{if(event.target===$("recommendModal"))closeRecommendation()});
 $("confirmRecommendation").addEventListener("click",()=>{
-  if(!selectedTask || selectedProduct===null){toast("Please select one of the products.");return;}
-  const limits=getPlanLimits(),used=getLimits();
-  if(used.recommend.length>=limits.recommend || used.recommend.includes(selectedTask.id)){
-    closeRecommendation();toast("Daily recommendation limit reached. Upgrade your package to earn more.");return;
-  }
-  if(!creditDashboard(MT.RECOMMEND_REWARD,"earn-recommendation"))return;
-  used.recommend.push(selectedTask.id);saveLimits(used);
-  recordEarning("recommend",MT.RECOMMEND_REWARD,"Product Recommendation");
-  closeRecommendation();renderRecommendations();
-  toast("Recommendation completed! ₦1,050 added to your balance.");
+if(!selectedTask||selectedProduct===null){toast("Please select one of the products.");return}
+const limits=getPlanLimits(),used=getLimits();
+if(used.recommend.length>=limits.recommend||used.recommend.includes(selectedTask.id)){closeRecommendation();toast("Daily recommendation limit reached. Upgrade your package to earn more.");return}
+if(!creditDashboard(MT.RECOMMEND_REWARD,"earn-recommendation"))return;
+used.recommend.push(selectedTask.id);saveLimits(used);
+recordEarning("recommend",MT.RECOMMEND_REWARD,"Product Recommendation");
+closeRecommendation();renderRecommendations();toast("Recommendation completed! ₦1,050 added to your balance.");
 });
 
-/* UPDATED DASHBOARD NAVIGATION */
-function navigateMerrytask(page){
-  location.hash = "#" + page;
-
-  document.dispatchEvent(new CustomEvent("merrytask:navigate",{
-    detail:{page}
-  }));
-}
-
+/* Parent dashboard navigation bridge */
 $("backButton").addEventListener("click",()=>{
-  navigateMerrytask("dashboard");
+if(window.parent&&window.parent!==window)window.parent.postMessage("merrytask:earn-back",location.origin);
+else location.hash="#dashboard";
 });
-
 $("upgradeButton").addEventListener("click",()=>{
-  navigateMerrytask("activation");
+if(window.parent&&window.parent!==window)window.parent.postMessage("merrytask:earn-upgrade",location.origin);
+else location.hash="#activation";
 });
-
-$("viewAll").addEventListener("click",()=>{
-  renderHistory.expanded=!renderHistory.expanded;renderHistory();
-});
+$("viewAll").addEventListener("click",()=>{renderHistory.expanded=!renderHistory.expanded;renderHistory()});
 $("themeToggle").addEventListener("click",toggleTheme);
 
-window.addEventListener("storage",event=>{
-  if(MT.THEME_KEYS.includes(event.key))applyTheme();
-  if(event.key===MT.ACCOUNT_KEY || event.key===MT.REGISTERED_KEY)renderHeader();
+/* Receive theme changes from the dashboard parent */
+window.addEventListener("message",event=>{
+if(event.origin!==location.origin)return;
+const data=event.data;
+if(data&&data.type==="merrytask:theme-change"){
+syncTheme(data.theme);
+}
 });
-document.addEventListener("merrytask:theme-changed",applyTheme);
-document.addEventListener("liora:theme-changed",applyTheme);
+
+/* Also sync changes made in another same-origin page */
+window.addEventListener("storage",event=>{
+if(MT.THEME_KEYS.includes(event.key))applyTheme();
+if(event.key===MT.ACCOUNT_KEY||event.key===MT.REGISTERED_KEY)renderHeader();
+});
+document.addEventListener("merrytask:theme-changed",()=>applyTheme());
+document.addEventListener("liora:theme-changed",()=>applyTheme());
 
 applyTheme();
 renderHeader();
