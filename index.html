@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,20 +5,26 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#ffffff">
 <title>Merrytask — Create Account</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --ink:#111217;
-  --muted:#626879;
-  --gold:#f8bd3e;
-  --navy:#11113f;
-  --line:#e0e3e9;
-  --radius:24px;
+  --ink:#101116;
+  --muted:#596071;
+  --gold:#FFB900;
+  --navy:#11113F;
+  --line:#E0E3E9;
 }
 
-* { box-sizing:border-box; }
+* {
+  box-sizing:border-box;
+}
+
+html {
+  scroll-behavior:smooth;
+}
 
 body {
   margin:0;
@@ -27,89 +32,109 @@ body {
   color:var(--ink);
   font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
   -webkit-font-smoothing:antialiased;
+  font-size:14px;
+  letter-spacing:-.35px;
 }
 
-button,input,select { font:inherit; }
+button,input,select {
+  font-family:Inter,sans-serif;
+}
 
 .page {
-  width:min(100% - 48px,1120px);
+  width:100%;
+  max-width:900px;
   margin:0 auto;
-  padding:42px 0 72px;
+  padding:0 34px 35px;
 }
 
+/* HEADER */
+
 .topbar {
+  width:100%;
   display:flex;
   align-items:center;
   justify-content:space-between;
-  margin-bottom:64px;
+  padding:20px 0;
+  margin-bottom:14px;
 }
 
 .brand {
-  width:78px;
-  height:82px;
   display:block;
+  width:48px;
+  height:48px;
+  flex:0 0 48px;
 }
 
 .switch-btn {
-  min-height:64px;
-  padding:0 34px;
-  border:2px solid var(--line);
-  border-radius:16px;
+  height:42px;
+  padding:0 23px;
+  border:1px solid var(--line);
+  border-radius:10px;
   background:#fff;
-  color:#5c6270;
-  font-size:20px;
-  font-weight:700;
+  color:#555D6C;
+  font-size:14px;
+  font-weight:600;
+  box-shadow:0 1px 3px rgba(0,0,0,.08);
   cursor:pointer;
-  box-shadow:0 2px 7px rgba(17,24,39,.08);
 }
+
+/* HERO */
 
 .hero {
   position:relative;
+  width:100%;
+  min-height:225px;
+  aspect-ratio:1.83 / 1;
+  max-height:410px;
+  margin:14px 0 42px;
   overflow:hidden;
-  height:clamp(260px,39vw,450px);
-  border-radius:54px;
-  margin-bottom:76px;
+  border-radius:28px;
   isolation:isolate;
   background:
     repeating-conic-gradient(
-      from 247deg at 76% 50%,
-      rgba(255,255,255,.24) 0deg 10deg,
-      rgba(238,145,54,.08) 10deg 20deg
+      from -12deg at 76% 52%,
+      rgba(255,255,255,.27) 0deg 12deg,
+      rgba(255,255,255,0) 12deg 24deg
     ),
-    linear-gradient(115deg,#ffdc91 0%,#f7b96f 52%,#f4a65d 100%);
+    linear-gradient(135deg,#FFD16C 0%,#FFAD61 55%,#FF9842 100%);
 }
 
 .hero-copy {
   position:absolute;
-  left:6%;
-  top:27%;
   z-index:2;
-  max-width:65%;
+  left:6%;
+  top:28%;
+  width:68%;
+  max-width:68%;
 }
 
 .hero-pill {
   display:inline-flex;
   align-items:center;
-  gap:16px;
-  padding:17px 28px;
-  border-radius:22px;
+  gap:9px;
+  padding:10px 16px;
+  margin-bottom:19px;
+  border-radius:9px;
   background:var(--navy);
   color:var(--gold);
-  font-size:clamp(15px,2.2vw,24px);
-  font-weight:800;
-  margin-bottom:30px;
+  font-size:13px;
+  font-weight:750;
+  letter-spacing:.4px;
   white-space:nowrap;
 }
 
-.bolt { font-size:1.6em; line-height:1; }
+.bolt {
+  font-size:19px;
+  line-height:1;
+}
 
 .hero h2 {
   margin:0;
   color:var(--navy);
-  font-size:clamp(28px,5vw,54px);
-  line-height:1.14;
-  font-weight:900;
-  letter-spacing:-.055em;
+  font-size:clamp(23px,5vw,43px);
+  line-height:1.17;
+  font-weight:850;
+  letter-spacing:-2px;
 }
 
 .hero h2 span {
@@ -119,306 +144,511 @@ button,input,select { font:inherit; }
 
 .circle {
   position:absolute;
-  border-radius:50%;
-  background:#dedede;
-  border:12px solid #fff;
   display:grid;
   place-items:center;
+  border-radius:50%;
+  background:#dedede;
+  border:6px solid #fff;
   color:#999;
-  font-size:clamp(14px,2.4vw,25px);
+  font-size:clamp(12px,2.4vw,20px);
   font-weight:700;
 }
 
 .circle.big {
-  width:34%;
+  width:32%;
   aspect-ratio:1;
   right:1%;
-  top:17%;
+  top:13%;
 }
 
 .circle.small {
   width:19%;
   aspect-ratio:1;
-  right:22%;
-  bottom:6%;
-  border-width:10px;
-  font-size:clamp(10px,1.5vw,16px);
+  right:23%;
+  bottom:5%;
+  border-width:5px;
+  font-size:clamp(9px,1.5vw,13px);
 }
 
 .spark {
   position:absolute;
+  z-index:1;
   color:#fff;
-  font-size:46px;
+  font-size:25px;
   line-height:1;
 }
 
-.spark.one { right:39%; top:16%; }
-.spark.two { right:5%; bottom:12%; }
+.spark.one {
+  right:39%;
+  top:13%;
+}
 
-.intro { margin-bottom:60px; }
+.spark.two {
+  right:3%;
+  bottom:11%;
+  font-size:30px;
+}
+
+/* LOGIN HERO */
+
+body.login-mode .hero-copy {
+  top:28%;
+  left:6%;
+  width:68%;
+}
+
+body.login-mode .circle.big {
+  width:32%;
+  right:4%;
+  top:13%;
+}
+
+body.login-mode .circle.small {
+  width:19%;
+  right:31%;
+  bottom:7%;
+}
+
+/* INTRO */
+
+.intro {
+  width:100%;
+  margin-bottom:34px;
+}
 
 .intro h1 {
-  margin:0 0 24px;
-  font-size:clamp(34px,6vw,62px);
-  line-height:1.08;
-  font-weight:900;
-  letter-spacing:-.065em;
+  margin:0 0 12px;
+  color:#101116;
+  font-size:clamp(27px,5vw,39px);
+  line-height:1.15;
+  letter-spacing:-1.9px;
+  font-weight:850;
 }
 
 .intro p {
   margin:0;
   color:var(--muted);
-  font-size:clamp(18px,3vw,30px);
-  line-height:1.45;
+  font-size:clamp(15px,2.5vw,19px);
+  line-height:1.55;
+  letter-spacing:-.35px;
+}
+
+/* FORMS */
+
+.form-wrap {
+  width:100%;
+}
+
+form {
+  display:flex;
+  flex-direction:column;
+  width:100%;
+  gap:23px;
 }
 
 .fields {
   display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:38px 28px;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  width:100%;
+  gap:23px 18px;
 }
 
-.field { min-width:0; }
-.field.full { grid-column:1/-1; }
+.field {
+  position:relative;
+  min-width:0;
+  width:100%;
+}
+
+.field.full {
+  grid-column:1/-1;
+}
 
 label {
   display:block;
-  margin:0 0 13px;
-  font-size:clamp(16px,2.3vw,24px);
-  font-weight:600;
-  letter-spacing:-.035em;
+  margin:0 0 8px;
+  color:#17191F;
+  font-size:15px;
+  font-weight:550;
+  letter-spacing:-.45px;
 }
 
-.required { color:#f3b52f; }
+.required {
+  color:var(--gold);
+  margin-left:2px;
+}
+
+/* INPUTS */
 
 .control {
-  width:100%;
-  height:100px;
-  border:2px solid var(--line);
-  border-radius:24px;
-  background:#fff;
-  box-shadow:0 2px 7px rgba(17,24,39,.08);
   display:flex;
   align-items:center;
-  padding:0 28px;
-  gap:24px;
+  position:relative;
+  width:100%;
+  height:51px;
+  min-width:0;
+  padding:0 14px;
+  gap:12px;
+  border:1.3px solid var(--line);
+  border-radius:13px;
+  background:#fff;
+  box-shadow:0 1px 3px rgba(0,0,0,.045);
   transition:border-color .18s,box-shadow .18s;
 }
 
 .control:focus-within {
-  border-color:#e7b642;
-  box-shadow:0 0 0 4px rgba(248,189,62,.13);
+  border-color:var(--gold);
+  box-shadow:0 0 0 3px rgba(255,185,0,.13);
 }
 
 .control input,
 .control select {
+  display:block;
   width:100%;
   min-width:0;
-  height:100%;
+  height:48px;
+  padding:0;
   border:0;
   outline:0;
   background:transparent;
   color:var(--ink);
-  font-size:clamp(18px,3vw,30px);
-  font-weight:500;
+  font-size:16px;
+  font-weight:450;
+  letter-spacing:-.3px;
 }
 
 .control input::placeholder {
-  color:#9298a6;
+  color:#8B92A0;
   opacity:1;
 }
 
+/* ICONS */
+
 .field-icon {
-  width:32px;
-  height:32px;
-  flex:0 0 32px;
-  color:#626879;
+  width:21px;
+  height:21px;
+  flex:0 0 21px;
+  color:#596071;
 }
 
-.phone-control { gap:14px; }
+.eye-btn {
+  display:grid;
+  place-items:center;
+  flex:0 0 40px;
+  height:46px;
+  padding:0;
+  border:0;
+  background:transparent;
+  color:#89909C;
+  cursor:pointer;
+}
+
+.eye-btn svg {
+  width:21px;
+  height:21px;
+}
+
+/* PHONE AND COUNTRY */
+
+.phone-control {
+  padding-left:11px;
+  gap:8px;
+}
 
 .country-select {
   width:auto!important;
-  max-width:160px;
+  max-width:130px;
   flex:0 0 auto;
-  font-size:clamp(16px,2.6vw,25px)!important;
-  color:#22232a!important;
-  padding:0;
-  appearance:none;
+  padding:0 3px 0 0!important;
+  color:#17191F!important;
+  font-size:15px!important;
+  font-weight:500!important;
+  appearance:auto;
   cursor:pointer;
 }
 
-.phone-control input { flex:1; }
-
-.eye-btn {
-  border:0;
-  padding:4px;
-  background:none;
-  color:#9298a6;
-  cursor:pointer;
-  display:grid;
-  place-items:center;
+.phone-control input {
+  flex:1;
+  padding-left:3px;
 }
 
-.eye-btn svg { width:30px; height:30px; }
+.phone-control input::placeholder {
+  color:#8B92A0;
+}
+
+/* TERMS */
 
 .policy {
-  margin:48px 0 42px;
+  margin:0;
   color:var(--muted);
-  font-size:clamp(16px,2.5vw,26px);
-  line-height:1.7;
+  font-size:14px;
+  line-height:1.65;
+  letter-spacing:-.2px;
 }
 
-.policy a,
-.forgot {
+.policy a {
   color:var(--navy);
   font-weight:800;
   text-decoration:underline;
-  text-underline-offset:3px;
 }
 
-.submit {
-  width:100%;
-  min-height:104px;
-  border:0;
-  border-radius:16px;
-  background:var(--gold);
-  color:#111;
-  font-size:clamp(18px,2.8vw,28px);
-  font-weight:800;
-  cursor:pointer;
-  box-shadow:0 4px 9px rgba(0,0,0,.1);
-}
-
-.submit:active { transform:scale(.99); }
-
-.message {
-  min-height:24px;
-  margin:18px 0 0;
-  color:#c0392b;
-  font-size:15px;
-  font-weight:600;
-}
-
-.login-only { display:none; }
-
-body.login-mode .signup-only { display:none; }
-body.login-mode .login-only { display:block; }
+/* FORGOT PASSWORD */
 
 .forgot-row {
   display:flex;
   justify-content:flex-end;
-  margin:36px 0 42px;
-  font-size:clamp(16px,2.5vw,25px);
+  width:100%;
+  margin-top:-2px;
 }
 
-.forgot { cursor:pointer; }
+.forgot {
+  color:var(--navy);
+  font-size:15px;
+  font-weight:750;
+  letter-spacing:-.45px;
+  text-decoration:underline;
+  text-underline-offset:2px;
+  cursor:pointer;
+}
 
-@media(max-width:650px) {
+/* SUBMIT */
+
+.submit {
+  display:block;
+  width:100%;
+  min-height:51px;
+  padding:0 16px;
+  border:0;
+  border-radius:10px;
+  background:var(--gold);
+  color:#101116;
+  font-size:15px;
+  font-weight:650;
+  letter-spacing:-.3px;
+  box-shadow:0 2px 4px rgba(0,0,0,.08);
+  cursor:pointer;
+  transition:filter .18s,transform .18s;
+}
+
+.submit:hover {
+  filter:brightness(.97);
+}
+
+.submit:active {
+  transform:scale(.99);
+}
+
+.submit:disabled {
+  opacity:.65;
+  cursor:wait;
+}
+
+.message {
+  min-height:16px;
+  margin:0;
+  color:#DC2626;
+  font-size:12px;
+  font-weight:500;
+  line-height:1.4;
+}
+
+/* FORM SWITCHING */
+
+.login-only {
+  display:none;
+}
+
+body.login-mode .signup-only {
+  display:none;
+}
+
+body.login-mode .login-only {
+  display:block;
+}
+
+/* MOBILE */
+
+@media(max-width:540px) {
+
   .page {
-    width:calc(100% - 44px);
-    padding:38px 0 60px;
+    width:100%;
+    max-width:100%;
+    padding:0 20px 35px;
   }
 
-  .topbar { margin-bottom:66px; }
+  .topbar {
+    padding:17px 0;
+    margin-bottom:12px;
+  }
+
+  .brand {
+    width:42px;
+    height:42px;
+    flex-basis:42px;
+  }
+
+  .switch-btn {
+    height:39px;
+    padding:0 18px;
+    font-size:14px;
+    border-radius:10px;
+  }
 
   .hero {
-    height:clamp(270px,56vw,450px);
-    border-radius:52px;
-    margin-bottom:76px;
+    width:100%;
+    min-height:210px;
+    max-height:none;
+    aspect-ratio:1.83 / 1;
+    margin:12px 0 34px;
+    border-radius:25px;
   }
 
   .hero-copy {
     left:6%;
-    top:27%;
+    top:28%;
+    width:68%;
   }
 
   .hero-pill {
-    padding:16px 24px;
-    margin-bottom:32px;
-    border-radius:20px;
+    gap:9px;
+    padding:9px 13px;
+    margin-bottom:15px;
+    font-size:12px;
+  }
+
+  .hero h2 {
+    font-size:clamp(23px,6vw,34px);
+    letter-spacing:-1.5px;
   }
 
   .circle.big {
-    width:34%;
+    width:33%;
     right:1%;
-    top:17%;
-    border-width:11px;
+    top:15%;
+    border-width:5px;
   }
 
   .circle.small {
     width:19%;
     right:22%;
-    bottom:6%;
-    border-width:9px;
+    bottom:5%;
+    border-width:4px;
   }
 
-  .intro { margin-bottom:60px; }
+  body.login-mode .hero-copy {
+    left:6%;
+    top:28%;
+    width:68%;
+  }
+
+  body.login-mode .circle.big {
+    width:33%;
+    right:4%;
+    top:15%;
+  }
+
+  body.login-mode .circle.small {
+    width:19%;
+    right:31%;
+    bottom:7%;
+  }
+
+  .intro {
+    margin-bottom:28px;
+  }
 
   .intro h1 {
-    font-size:clamp(36px,7.4vw,58px);
-    margin-bottom:24px;
+    font-size:29px;
+    letter-spacing:-1.55px;
+    margin-bottom:12px;
   }
 
   .intro p {
-    font-size:clamp(18px,3.8vw,27px);
+    font-size:15px;
   }
 
-  .fields { gap:38px 26px; }
-
-  .control {
-    height:100px;
-    padding:0 26px;
-    gap:22px;
-    border-radius:24px;
+  form {
+    gap:21px;
   }
 
-  .policy { margin-top:48px; }
-}
-
-@media(max-width:430px) {
-  .page { width:calc(100% - 36px); }
-
-  .fields { gap:30px 14px; }
+  .fields {
+    gap:23px 14px;
+  }
 
   .control {
-    height:78px;
-    padding:0 17px;
-    gap:13px;
-    border-radius:20px;
+    height:51px;
+    padding:0 14px;
+    gap:10px;
+    border-radius:13px;
+  }
+
+  .control input,
+  .control select {
+    font-size:16px;
   }
 
   .field-icon {
-    width:25px;
-    height:25px;
-    flex-basis:25px;
+    width:21px;
+    height:21px;
+    flex-basis:21px;
   }
 
-  .country-select { max-width:115px; }
-
-  .hero { border-radius:38px; }
-
-  .hero-pill {
-    gap:10px;
-    padding:13px 17px;
+  .country-select {
+    max-width:120px;
+    font-size:15px!important;
   }
 
-  .hero-copy { top:29%; }
-
-  .circle { border-width:8px!important; }
-  .circle.small { border-width:7px!important; }
-
-  .spark { font-size:32px; }
+  .policy {
+    font-size:14px;
+  }
 
   .submit {
-    min-height:82px;
-    border-radius:14px;
+    min-height:51px;
+    border-radius:10px;
+  }
+
+  .spark {
+    font-size:25px;
+  }
+
+  .spark.two {
+    font-size:30px;
+  }
+}
+
+@media(max-width:380px) {
+
+  .page {
+    padding-left:17px;
+    padding-right:17px;
+  }
+
+  .fields {
+    gap:21px 12px;
+  }
+
+  .control {
+    padding:0 11px;
+    gap:8px;
+  }
+
+  .field label {
+    font-size:14px;
+  }
+
+  .country-select {
+    max-width:108px;
+    font-size:14px!important;
+  }
+
+  .intro h1 {
+    font-size:27px;
   }
 }
 </style>
 </head>
 
 <body>
+
 <main class="page">
 
 <header class="topbar">
@@ -431,32 +661,40 @@ body.login-mode .login-only { display:block; }
       <path d="M50 44 42 57h16Z" fill="#F4BD3E"/>
     </svg>
   </a>
+
   <button class="switch-btn" id="modeSwitch" type="button">LOG IN</button>
 </header>
 
 <section class="hero">
+
   <div class="hero-copy">
     <div class="hero-pill">
       <span class="bolt">ϟ</span>
       <span id="heroTag">ONE-TIME</span>
     </div>
+
     <h2 id="heroLine">Join in 2 minutes.<span>Play today.</span></h2>
   </div>
 
   <div class="circle big">300 × 300</div>
   <div class="circle small">200 × 200</div>
+
   <span class="spark one">✦</span>
   <span class="spark two">✦</span>
+
 </section>
 
-<!-- SIGNUP FORM -->
+<!-- SIGNUP -->
+
 <section class="form-wrap signup-only">
+
   <div class="intro">
     <h1>Create your free account</h1>
     <p>It takes about two minutes. Get started today.</p>
   </div>
 
   <form id="signupForm" novalidate>
+
     <div class="fields">
 
       <div class="field">
@@ -487,43 +725,73 @@ body.login-mode .login-only { display:block; }
       <div class="field full">
         <label for="phone">Phone number <span class="required">*</span></label>
         <div class="control phone-control">
+
           <select class="country-select" id="country" aria-label="Country and calling code">
-            <option value="+234" selected>🇳🇬　+234</option>
-            <option value="+233">🇬🇭　+233</option>
-            <option value="+254">🇰🇪　+254</option>
-            <option value="+27">🇿🇦　+27</option>
-            <option value="+1">🇺🇸　+1</option>
-            <option value="+44">🇬🇧　+44</option>
-            <option value="+91">🇮🇳　+91</option>
-            <option value="+255">🇹🇿　+255</option>
-            <option value="+256">🇺🇬　+256</option>
-            <option value="+237">🇨🇲　+237</option>
-            <option value="+225">🇨🇮　+225</option>
-            <option value="+221">🇸🇳　+221</option>
-            <option value="+228">🇹🇬　+228</option>
-            <option value="+229">🇧🇯　+229</option>
-            <option value="+231">🇱🇷　+231</option>
-            <option value="+232">🇸🇱　+232</option>
+            <option value="+234" selected>🇳🇬 +234</option>
+            <option value="+233">🇬🇭 +233</option>
+            <option value="+254">🇰🇪 +254</option>
+            <option value="+27">🇿🇦 +27</option>
+            <option value="+1">🇺🇸 +1</option>
+            <option value="+44">🇬🇧 +44</option>
+            <option value="+91">🇮🇳 +91</option>
+            <option value="+255">🇹🇿 +255</option>
+            <option value="+256">🇺🇬 +256</option>
+            <option value="+237">🇨🇲 +237</option>
+            <option value="+225">🇨🇮 +225</option>
+            <option value="+221">🇸🇳 +221</option>
+            <option value="+228">🇹🇬 +228</option>
+            <option value="+229">🇧🇯 +229</option>
+            <option value="+231">🇱🇷 +231</option>
+            <option value="+232">🇸🇱 +232</option>
           </select>
-          <input id="phone" name="phone" type="tel" inputmode="numeric" placeholder="000 000 0000" maxlength="11" autocomplete="tel-national" required>
+
+          <input
+            id="phone"
+            name="phone"
+            type="tel"
+            inputmode="numeric"
+            placeholder="000 000 0000"
+            maxlength="11"
+            autocomplete="tel-national"
+            required
+          >
+
         </div>
       </div>
 
       <div class="field full">
         <label for="username">Username</label>
         <div class="control">
-          <input id="username" name="username" placeholder="Choose a username" maxlength="10" autocomplete="username" required>
+          <input
+            id="username"
+            name="username"
+            placeholder="Choose a username"
+            maxlength="10"
+            autocomplete="username"
+            required
+          >
         </div>
       </div>
 
       <div class="field full">
         <label for="signupPassword">Create a password</label>
+
         <div class="control">
           <svg class="field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <rect x="4" y="10" width="16" height="12" rx="2"/>
             <path d="M8 10V6a4 4 0 0 1 8 0v4m-4 5v3"/>
           </svg>
-          <input id="signupPassword" name="password" type="password" placeholder="Minimum 6 characters" minlength="6" autocomplete="new-password" required>
+
+          <input
+            id="signupPassword"
+            name="password"
+            type="password"
+            placeholder="Minimum 6 characters"
+            minlength="6"
+            autocomplete="new-password"
+            required
+          >
+
           <button class="eye-btn" type="button" data-toggle="signupPassword" aria-label="Show password">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/>
@@ -541,39 +809,63 @@ body.login-mode .login-only { display:block; }
     </p>
 
     <button class="submit" type="submit">CREATE MY FREE ACCOUNT</button>
+
     <p class="message" id="signupMessage" role="status" aria-live="polite"></p>
+
   </form>
 </section>
 
-<!-- LOGIN FORM -->
+<!-- LOGIN -->
+
 <section class="form-wrap login-only">
+
   <div class="intro">
     <h1>Welcome back, champ!</h1>
     <p>Log in to pick up right where you left off.</p>
   </div>
 
   <form id="loginForm" novalidate>
+
     <div class="fields">
 
       <div class="field full">
         <label for="loginEmail">Email address</label>
+
         <div class="control">
           <svg class="field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <rect x="2" y="4" width="20" height="16" rx="1"/>
             <path d="m3 6 9 7 9-7"/>
           </svg>
-          <input id="loginEmail" name="email" type="email" placeholder="you@example.com" autocomplete="username" required>
+
+          <input
+            id="loginEmail"
+            name="email"
+            type="email"
+            placeholder="you@example.com"
+            autocomplete="username"
+            required
+          >
         </div>
       </div>
 
       <div class="field full">
         <label for="loginPassword">Password</label>
+
         <div class="control">
           <svg class="field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <rect x="4" y="10" width="16" height="12" rx="2"/>
             <path d="M8 10V6a4 4 0 0 1 8 0v4m-4 5v3"/>
           </svg>
-          <input id="loginPassword" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+
+          <input
+            id="loginPassword"
+            name="password"
+            type="password"
+            placeholder="Enter your password"
+            autocomplete="current-password"
+            required
+          >
+
           <button class="eye-btn" type="button" data-toggle="loginPassword" aria-label="Show password">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/>
@@ -590,7 +882,9 @@ body.login-mode .login-only { display:block; }
     </div>
 
     <button class="submit" type="submit">LOG IN AND PLAY</button>
+
     <p class="message" id="loginMessage" role="status" aria-live="polite"></p>
+
   </form>
 </section>
 
@@ -600,7 +894,7 @@ body.login-mode .login-only { display:block; }
 /*
   FUTURE BACKEND CONFIGURATION
 
-  Add the new login API endpoint here when it is ready.
+  Add the new login API endpoint here when ready.
 
   Expected POST body:
   { email, password }
@@ -615,11 +909,16 @@ const DASHBOARD_URL = "dashboard.html";
 const $ = selector => document.querySelector(selector);
 const modeSwitch = $("#modeSwitch");
 
+/* FORM MODE */
+
 function setMode(login) {
-  document.body.classList.toggle("login-mode", login);
+  document.body.classList.toggle("login-mode",login);
 
   modeSwitch.textContent = login ? "CREATE ACCOUNT" : "LOG IN";
-  $("#heroTag").textContent = login ? "WELCOME BACK" : "ONE-TIME";
+
+  $("#heroTag").textContent = login
+    ? "WELCOME BACK"
+    : "ONE-TIME";
 
   $("#heroLine").innerHTML = login
     ? "Your next win<span>is waiting.</span>"
@@ -628,30 +927,42 @@ function setMode(login) {
   window.scrollTo({top:0,behavior:"smooth"});
 }
 
-modeSwitch.addEventListener("click", () => {
+modeSwitch.addEventListener("click",() => {
   setMode(!document.body.classList.contains("login-mode"));
 });
 
-/* Password visibility */
+/* PASSWORD VISIBILITY */
+
 document.querySelectorAll("[data-toggle]").forEach(button => {
-  button.addEventListener("click", () => {
+  button.addEventListener("click",() => {
     const input = document.getElementById(button.dataset.toggle);
     input.type = input.type === "password" ? "text" : "password";
+    button.setAttribute(
+      "aria-label",
+      input.type === "password" ? "Show password" : "Hide password"
+    );
   });
 });
 
-/* Phone: digits only, maximum 11 */
-$("#phone").addEventListener("input", event => {
-  event.target.value = event.target.value.replace(/\D/g,"").slice(0,11);
+/* PHONE VALIDATION */
+
+$("#phone").addEventListener("input",event => {
+  event.target.value = event.target.value
+    .replace(/\D/g,"")
+    .slice(0,11);
 });
 
-/* Username: maximum 10 characters */
-$("#username").addEventListener("input", event => {
-  event.target.value = event.target.value.replace(/\s/g,"").slice(0,10);
+/* USERNAME VALIDATION */
+
+$("#username").addEventListener("input",event => {
+  event.target.value = event.target.value
+    .replace(/\s/g,"")
+    .slice(0,10);
 });
 
 /* FRONTEND-ONLY SIGNUP */
-$("#signupForm").addEventListener("submit", event => {
+
+$("#signupForm").addEventListener("submit",event => {
   event.preventDefault();
 
   const message = $("#signupMessage");
@@ -665,20 +976,30 @@ $("#signupForm").addEventListener("submit", event => {
   const username = $("#username").value.trim();
   const password = $("#signupPassword").value;
 
-  if (!firstName || !lastName)
-    return message.textContent = "Enter your first and last name.";
+  if (!firstName || !lastName) {
+    message.textContent = "Enter your first and last name.";
+    return;
+  }
 
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))
-    return message.textContent = "Enter a valid email address.";
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    message.textContent = "Enter a valid email address.";
+    return;
+  }
 
-  if (phone.length !== 11)
-    return message.textContent = "Phone number must contain exactly 11 digits.";
+  if (phone.length !== 11) {
+    message.textContent = "Phone number must contain exactly 11 digits.";
+    return;
+  }
 
-  if (!username || username.length > 10)
-    return message.textContent = "Username must be between 1 and 10 characters.";
+  if (!username || username.length > 10) {
+    message.textContent = "Username must be between 1 and 10 characters.";
+    return;
+  }
 
-  if (password.length < 6)
-    return message.textContent = "Password must be at least 6 characters.";
+  if (password.length < 6) {
+    message.textContent = "Password must be at least 6 characters.";
+    return;
+  }
 
   const account = {
     firstName,
@@ -694,7 +1015,7 @@ $("#signupForm").addEventListener("submit", event => {
 
   /*
     Demo signup only.
-    Password is deliberately not stored in localStorage.
+    Password is deliberately not stored.
     This is not yet a secure persistent account system.
   */
 
@@ -703,13 +1024,17 @@ $("#signupForm").addEventListener("submit", event => {
     JSON.stringify(account)
   );
 
-  sessionStorage.setItem("merrytask_frontend_session_v1","signup");
+  sessionStorage.setItem(
+    "merrytask_frontend_session_v1",
+    "signup"
+  );
 
   window.location.href = DASHBOARD_URL;
 });
 
-/* LOGIN — FUTURE BACKEND CONNECTION */
-$("#loginForm").addEventListener("submit", async event => {
+/* LOGIN — FUTURE BACKEND */
+
+$("#loginForm").addEventListener("submit",async event => {
   event.preventDefault();
 
   const message = $("#loginMessage");
@@ -718,8 +1043,10 @@ $("#loginForm").addEventListener("submit", async event => {
   const email = $("#loginEmail").value.trim().toLowerCase();
   const password = $("#loginPassword").value;
 
-  if (!email || !password)
-    return message.textContent = "Enter your email address and password.";
+  if (!email || !password) {
+    message.textContent = "Enter your email address and password.";
+    return;
+  }
 
   if (!LOGIN_API_URL) {
     message.textContent = "Login backend is not connected yet.";
@@ -741,7 +1068,9 @@ $("#loginForm").addEventListener("submit", async event => {
     const result = await response.json();
 
     if (!response.ok || result.success === false) {
-      throw new Error(result.message || "Unable to log in. Check your details.");
+      throw new Error(
+        result.message || "Unable to log in. Check your details."
+      );
     }
 
     if (result.user) {
@@ -752,7 +1081,10 @@ $("#loginForm").addEventListener("submit", async event => {
     }
 
     if (result.token) {
-      sessionStorage.setItem("merrytask_frontend_token_v1",result.token);
+      sessionStorage.setItem(
+        "merrytask_frontend_token_v1",
+        result.token
+      );
     }
 
     window.location.href = DASHBOARD_URL;
@@ -766,8 +1098,10 @@ $("#loginForm").addEventListener("submit", async event => {
 });
 
 /* FORGOT PASSWORD — FUTURE BACKEND */
+
 $("#forgotPassword").addEventListener("click",event => {
   event.preventDefault();
+
   $("#loginMessage").textContent =
     "Password recovery will be connected with the new backend.";
 });
