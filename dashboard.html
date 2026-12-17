@@ -650,6 +650,21 @@ window.MerrytaskDashboard={
   window.addEventListener('message', event => {
     if (event.origin !== location.origin) return;
 
+    /* RECEIVE THEME CHANGES FROM EARN PAGE */
+    if (
+      event.data &&
+      event.data.type === 'merrytask:theme-change'
+    ) {
+      const theme = event.data.theme === 'dark' ? 'dark' : 'light';
+
+      localStorage.setItem('merrytask_app_theme_v1', theme);
+      localStorage.setItem('merrytask_theme_v1', theme);
+
+      document.documentElement.dataset.theme = theme;
+      document.getElementById('theme').textContent =
+        theme === 'dark' ? '☾' : '☼';
+    }
+
     if (event.data === 'merrytask:earn-back') {
       location.hash = '#dashboard';
     }
