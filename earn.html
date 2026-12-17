@@ -21,7 +21,8 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;font-size:13px;letter-spacing:-.25px;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;font-size:13px;letter-spacing:-.25px;-webkit-font-smoothing:antialiased;visibility:hidden}
+body.mt-earn-ready{visibility:visible}
 button,input{font:inherit}
 button{cursor:pointer}
 .page{width:min(100%,900px);margin:auto;padding:0 28px 110px}
@@ -197,6 +198,7 @@ h1{font-size:20px}
 const MT={
 ACCOUNT_KEY:"merrytask_frontend_account_v1",
 PACKAGE_KEY:"merrytask_active_package_v1",
+LOGOUT_KEY:"merrytask_logged_out_v1",
 THEME_KEYS:["merrytask_app_theme_v1","merrytask_theme_v1"],
 EARNINGS_KEY:"merrytask_earn_page_earnings_v1",
 TASKS_KEY:"merrytask_earn_daily_tasks_v1",
@@ -213,8 +215,58 @@ const safeJSON=(value,fallback)=>{try{return value?JSON.parse(value):fallback}ca
 const money=value=>Number(value||0).toLocaleString("en-NG",{minimumFractionDigits:2,maximumFractionDigits:2});
 const dayKey=()=>new Intl.DateTimeFormat("en-CA",{timeZone:MT.TIME_ZONE,year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
 
+/* ACCESS CONTROL: match the dashboard's account, activation and logout state. */
 function getAccount(){
 return safeJSON(localStorage.getItem(MT.ACCOUNT_KEY),{})||{};
+}
+
+function isLoggedOut(){
+return sessionStorage.getItem(MT.LOGOUT_KEY)==="1";
+}
+
+function isActivated(){
+return getAccount().activated===true;
+}
+
+function hasAccess(){
+return !isLoggedOut()&&isActivated();
+}
+
+function requestParentNavigation(message){
+try{
+if(window.parent&&window.parent!==window){
+window.parent.postMessage(message,location.origin);
+return true;
+}
+}catch(_){}
+return false;
+}
+
+function lockEarnPage(){
+document.body.classList.remove("mt-earn-ready");
+$("recommendModal")?.classList.remove("open");
+
+if(isLoggedOut()){
+requestParentNavigation("merrytask:logout");
+}else{
+requestParentNavigation("merrytask:earn-upgrade");
+}
+return false;
+}
+
+function requireAccess(){
+if(hasAccess())return true;
+lockEarnPage();
+return false;
+}
+
+function initializeEarnAccess(){
+if(!hasAccess()){
+lockEarnPage();
+return false;
+}
+document.body.classList.add("mt-earn-ready");
+return true;
 }
 
 function getPackage(){
@@ -238,11 +290,20 @@ return data;
 
 function saveLimits(data){localStorage.setItem(MT.LIMITS_KEY,JSON.stringify(data))}
 function getEarned(){return Number(localStorage.getItem(MT.EARNINGS_KEY)||0)}
-function setEarned(value){localStorage.setItem(MT.EARNINGS_KEY,String(value));$("earningsTotal").textContent=money(value)}
+function setEarned(value){
+if(!requireAccess())return;
+localStorage.setItem(MT.EARNINGS_KEY,String(value));
+$("earningsTotal").textContent=money(value);
+}
 function getHistory(){const data=safeJSON(localStorage.getItem(MT.HISTORY_KEY),[]);return Array.isArray(data)?data.slice(0,100):[]}
-function saveHistory(items){localStorage.setItem(MT.HISTORY_KEY,JSON.stringify(items.slice(0,100)));renderHistory()}
+function saveHistory(items){
+if(!requireAccess())return;
+localStorage.setItem(MT.HISTORY_KEY,JSON.stringify(items.slice(0,100)));
+renderHistory();
+}
 
 function toast(message){
+if(!requireAccess())return;
 const el=$("toast");el.textContent=message;el.classList.add("show");
 clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.classList.remove("show"),2800);
 }
@@ -263,6 +324,7 @@ document.documentElement.dataset.theme=value;
 }
 
 function syncTheme(themeValue){
+if(!requireAccess())return;
 const value=themeValue==="dark"?"dark":"light";
 MT.THEME_KEYS.forEach(key=>localStorage.setItem(key,value));
 applyTheme(value);
@@ -270,6 +332,7 @@ document.dispatchEvent(new CustomEvent("merrytask:theme-changed",{detail:{theme:
 }
 
 function toggleTheme(){
+if(!requireAccess())return;
 const next=getTheme()==="dark"?"light":"dark";
 syncTheme(next);
 if(window.parent&&window.parent!==window){
@@ -278,16 +341,19 @@ window.parent.postMessage({type:"merrytask:theme-change",theme:next},location.or
 }
 
 function renderHeader(){
+if(!requireAccess())return;
 $("username").textContent=username();
 $("earningsTotal").textContent=money(getEarned());
 }
 
 function renderCounts(){
+if(!requireAccess())return;
 const limits=getPlanLimits(),used=getLimits();
 $("uploadCount").textContent=Math.max(0,limits.upload-used.upload);
 }
 
 function renderHistory(){
+if(!requireAccess())return;
 const items=getHistory(),expanded=!!renderHistory.expanded,shown=items.slice(0,expanded?5:1);
 $("viewAll").style.display=items.length>1?"":"none";
 $("viewAll").textContent=expanded?"Show Less":"View All";
@@ -304,6 +370,7 @@ return String(value).replace(/[&<>"']/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;
 }
 
 function creditDashboard(amount,source){
+if(!requireAccess())return false;
 const api=window.MerrytaskDashboardV1;
 if(api&&typeof api.addToBalance==="function"){api.addToBalance(amount,source);return true}
 const email=String(getAccount().email||"").trim().toLowerCase();
@@ -317,6 +384,7 @@ toast("Dashboard balance connection is not available yet.");return false;
 }
 
 function recordEarning(type,amount,description){
+if(!requireAccess())return;
 setEarned(getEarned()+amount);
 const history=getHistory();
 history.unshift({id:Date.now()+"-"+Math.random().toString(36).slice(2,7),type,amount,description,date:new Intl.DateTimeFormat("en-NG",{timeZone:MT.TIME_ZONE,dateStyle:"medium",timeStyle:"short"}).format(new Date())});
@@ -326,6 +394,7 @@ saveHistory(history);
 let selectedFile=null;
 
 $("uploadFile").addEventListener("change",event=>{
+if(!requireAccess())return;
 selectedFile=event.target.files&&event.target.files[0]||null;
 if(!selectedFile)return;
 $("fileTitle").textContent=selectedFile.name;
@@ -340,6 +409,7 @@ $("fileDrop").appendChild(preview);
 });
 
 $("uploadSubmit").addEventListener("click",()=>{
+if(!requireAccess())return;
 const limits=getPlanLimits(),used=getLimits();
 if(used.upload>=limits.upload){toast("Daily upload limit reached. Upgrade your package to earn more.");$("upgradeButton").classList.add("pulse");return}
 if(!selectedFile){toast("Please choose an image or video first.");return}
@@ -358,16 +428,20 @@ toast("Upload task completed! ₦1,090 added to your balance.");
 let recommendationTasks=[],selectedTask=null,selectedProduct=null;
 
 async function loadRecommendations(){
+if(!requireAccess())return;
 const container=$("recommendTasks");
 try{
 const response=await fetch(MT.RECOMMEND_API,{method:"GET",headers:{Accept:"application/json"},cache:"no-store"});
+if(!requireAccess())return;
 if(!response.ok)throw new Error("Unable to load today's recommendations.");
 const result=await response.json();
+if(!requireAccess())return;
 if(!result.success||!Array.isArray(result.tasks))throw new Error("Invalid recommendation response.");
 recommendationTasks=result.tasks;
 localStorage.setItem(MT.TASKS_KEY,JSON.stringify({date:result.date,tasks:recommendationTasks}));
 renderRecommendations();
 }catch(error){
+if(!requireAccess())return;
 const cached=safeJSON(localStorage.getItem(MT.TASKS_KEY),{});
 if(cached.date===dayKey()&&Array.isArray(cached.tasks)){
 recommendationTasks=cached.tasks;
@@ -379,6 +453,7 @@ container.innerHTML='<div class="empty" style="margin-top:14px">Unable to load t
 }
 
 function renderRecommendations(){
+if(!requireAccess())return;
 const limits=getPlanLimits(),used=getLimits(),completed=new Set(used.recommend);
 const available=recommendationTasks.filter(task=>!completed.has(task.id)).slice(0,limits.recommend);
 const container=$("recommendTasks");
@@ -406,6 +481,7 @@ container.querySelectorAll("[data-task-id]").forEach(button=>button.addEventList
 }
 
 function openRecommendation(taskId){
+if(!requireAccess())return;
 const limits=getPlanLimits(),used=getLimits();
 if(used.recommend.length>=limits.recommend){
 toast("Daily recommendation limit reached. Upgrade your package to earn more.");
@@ -422,6 +498,7 @@ $("modalProducts").innerHTML=[selectedTask.productA,selectedTask.productB].map((
 </div>`).join("");
 $("modalProducts").querySelectorAll(".modal-product").forEach(card=>{
 card.querySelector("button").addEventListener("click",()=>{
+if(!requireAccess())return;
 selectedProduct=Number(card.dataset.choice);
 $("modalProducts").querySelectorAll(".modal-product").forEach(item=>item.classList.toggle("selected",item===card));
 });
@@ -433,12 +510,17 @@ function closeRecommendation(){
 $("recommendModal").classList.remove("open");
 }
 
-$("closeModal").addEventListener("click",closeRecommendation);
+$("closeModal").addEventListener("click",()=>{
+if(!requireAccess())return;
+closeRecommendation();
+});
 $("recommendModal").addEventListener("click",event=>{
+if(!requireAccess())return;
 if(event.target===$("recommendModal"))closeRecommendation();
 });
 
 $("confirmRecommendation").addEventListener("click",()=>{
+if(!requireAccess())return;
 if(!selectedTask||selectedProduct===null){toast("Please select one of the products.");return}
 const limits=getPlanLimits(),used=getLimits();
 if(used.recommend.length>=limits.recommend||used.recommend.includes(selectedTask.id)){
@@ -457,6 +539,7 @@ toast("Recommendation completed! ₦1,050 added to your balance.");
 
 /* Parent dashboard navigation bridge */
 $("backButton").addEventListener("click",()=>{
+if(!requireAccess())return;
 if(window.parent&&window.parent!==window){
 window.parent.postMessage("merrytask:earn-back",location.origin);
 }else{
@@ -465,6 +548,7 @@ location.hash="#dashboard";
 });
 
 $("upgradeButton").addEventListener("click",()=>{
+if(!requireAccess())return;
 if(window.parent&&window.parent!==window){
 window.parent.postMessage("merrytask:earn-upgrade",location.origin);
 }else{
@@ -473,36 +557,54 @@ location.hash="#activation";
 });
 
 $("viewAll").addEventListener("click",()=>{
+if(!requireAccess())return;
 renderHistory.expanded=!renderHistory.expanded;
 renderHistory();
 });
 
 $("themeToggle").addEventListener("click",toggleTheme);
 
-/* Receive theme changes from the dashboard parent */
+/* Receive theme changes from the dashboard parent. */
 window.addEventListener("message",event=>{
 if(event.origin!==location.origin)return;
 const data=event.data;
 if(data&&data.type==="merrytask:theme-change"){
+if(!requireAccess())return;
 syncTheme(data.theme);
 }
 });
 
-/* Sync theme and account changes from other same-origin pages */
+/* Recheck access whenever account/session state changes. */
 window.addEventListener("storage",event=>{
+if(event.key===MT.ACCOUNT_KEY||event.key===null){
+if(!hasAccess()){lockEarnPage();return}
+renderHeader();
+renderCounts();
+renderHistory();
+renderRecommendations();
+}
+if(event.key===MT.PACKAGE_KEY){renderCounts();renderRecommendations()}
 if(MT.THEME_KEYS.includes(event.key))applyTheme();
-if(event.key===MT.ACCOUNT_KEY)renderHeader();
-if(event.key===MT.PACKAGE_KEY)renderCounts();
+});
+
+window.addEventListener("pageshow",()=>{
+if(!hasAccess()){lockEarnPage();return}
+document.body.classList.add("mt-earn-ready");
+renderHeader();
+renderCounts();
 });
 
 document.addEventListener("merrytask:theme-changed",()=>applyTheme());
 document.addEventListener("liora:theme-changed",()=>applyTheme());
 
+/* Do not expose the Earn page until the account passes the access check. */
+if(initializeEarnAccess()){
 applyTheme();
 renderHeader();
 renderHistory();
 renderCounts();
 loadRecommendations();
+}
 </script>
 </body>
 </html>
